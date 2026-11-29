@@ -1,5 +1,385 @@
 [
   {
+    "id": "lobsters:rybx0k",
+    "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+    "url": "https://danilafe.com/blog/verifiable_language/",
+    "source": "lobsters",
+    "score": 3.0,
+    "published_at": "2026-11-29T00:21:04.114-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:eyiwej",
+    "title": "AT Protocol Spaces: A Field Guide",
+    "url": "https://atproto.how/atproto-spaces-field-guide",
+    "source": "lobsters",
+    "score": 3.0,
+    "published_at": "2026-11-29T01:49:03.598-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:h1pcxa",
+    "title": "How I came to write THAT paper with Leslie Lamport",
+    "url": "https://lawrencecpaulson.github.io/2026/08/21/Lamport.html",
+    "source": "lobsters",
+    "score": 7.0,
+    "published_at": "2026-11-28T22:29:21.685-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:eri4yk",
+    "title": "BugStage - Git web server and discussions board for single-maintainers",
+    "url": "https://bugstage.dev",
+    "source": "lobsters",
+    "score": 17.0,
+    "published_at": "2026-11-28T21:00:00.020-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1260661",
+    "title": "iPhone 上小火箭里的节点不可用，在 WIN 电脑端却可用，这是为什么",
+    "url": "https://www.v2ex.com/t/1260661",
+    "source": "v2ex",
+    "score": 30.0,
+    "published_at": "2026-11-29T01:52:16+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1260648",
+    "title": "几个月没关注，GPT 已经跟国模坐一桌了吗？",
+    "url": "https://www.v2ex.com/t/1260648",
+    "source": "v2ex",
+    "score": 30.0,
+    "published_at": "2026-11-28T17:16:17+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1260691",
+    "title": "折腾了半天 Jellyfin 动漫刮削，发现我要看的动漫直接 B 站就能搜到，而且还不用会员直接就能看",
+    "url": "https://www.v2ex.com/t/1260691",
+    "source": "v2ex",
+    "score": 34.0,
+    "published_at": "2026-11-29T04:31:49+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1260636",
+    "title": "最近的 Codex 是不是越来越容易失焦：没规划、丢上下文，越改越偏？",
+    "url": "https://www.v2ex.com/t/1260636",
+    "source": "v2ex",
+    "score": 38.0,
+    "published_at": "2026-11-28T14:37:34+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1260689",
+    "title": "我用 agy 和 codex cli , 我如何一个问题让他们两个来回讨论? 现在是 来回 paste 好累",
+    "url": "https://www.v2ex.com/t/1260689",
+    "source": "v2ex",
+    "score": 44.0,
+    "published_at": "2026-11-29T04:26:57+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1260687",
+    "title": "Claude 付完款就弹 kyc～",
+    "url": "https://www.v2ex.com/t/1260687",
+    "source": "v2ex",
+    "score": 44.0,
+    "published_at": "2026-11-29T04:10:26+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1260684",
+    "title": "Claude 现在封号封到杀红眼，但说实话真不怪它......",
+    "url": "https://www.v2ex.com/t/1260684",
+    "source": "v2ex",
+    "score": 48.0,
+    "published_at": "2026-11-29T04:00:19+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1260659",
+    "title": "我感觉免费的 Gemini 蛮好用的么，为什么大家还要买收费版",
+    "url": "https://www.v2ex.com/t/1260659",
+    "source": "v2ex",
+    "score": 68.0,
+    "published_at": "2026-11-29T01:26:29+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7712450008260493347",
+    "title": "周涨星 3,229 的 ffmpeg-skill 实测：4 模型装与不装各跑 96 次",
+    "url": "https://juejin.cn/post/7712450008260493347",
+    "source": "juejin",
+    "score": 0.14199614,
+    "published_at": "2026-11-27T05:50:55+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7712514434610446387",
+    "title": "2026 流程图与架构图工具选型对比：draw.io、ProcessOn、Mermaid、Excalidraw、Archify 分别适合谁？",
+    "url": "https://juejin.cn/post/7712514434610446387",
+    "source": "juejin",
+    "score": 0.13108848,
+    "published_at": "2026-11-27T01:13:19+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7712880724412891177",
+    "title": "一个小小的颜色选择器，差点让我开发出一个组件库来",
+    "url": "https://juejin.cn/post/7712880724412891177",
+    "source": "juejin",
+    "score": 0.33173354,
+    "published_at": "2026-11-28T05:10:12+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7712535963541012490",
+    "title": "现代 Android 屏幕适配完全指南",
+    "url": "https://juejin.cn/post/7712535963541012490",
+    "source": "juejin",
+    "score": 0.14486685,
+    "published_at": "2026-11-27T03:22:35+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7712564916942962731",
+    "title": "Flutter 的FFI/JNI 插件终于能区分不同的 FlutterEngine 了",
+    "url": "https://juejin.cn/post/7712564916942962731",
+    "source": "juejin",
+    "score": 0.15578476,
+    "published_at": "2026-11-27T01:08:45+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7712334617722732587",
+    "title": "别再死背八股了：读完 Spring 7.0.8 源码，我学会了\"改\"框架",
+    "url": "https://juejin.cn/post/7712334617722732587",
+    "source": "juejin",
+    "score": 0.12600615,
+    "published_at": "2026-11-27T01:25:34+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7712381923053764617",
+    "title": "《HelloGitHub》第 128 期",
+    "url": "https://juejin.cn/post/7712381923053764617",
+    "source": "juejin",
+    "score": 0.15255661,
+    "published_at": "2026-11-27T00:21:20+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7712381923054583817",
+    "title": "谷歌又搞事情，Gemini 可以在 Claude Code/Codex 中带劲蹬了。",
+    "url": "https://juejin.cn/post/7712381923054583817",
+    "source": "juejin",
+    "score": 0.16208723,
+    "published_at": "2026-11-27T01:37:52+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7712535963520892938",
+    "title": "Agent 没有魔法，只有一个循环：自己写了个 DeepSeek 编码助手，拆开讲清它怎么干活",
+    "url": "https://juejin.cn/post/7712535963520892938",
+    "source": "juejin",
+    "score": 0.12701042,
+    "published_at": "2026-11-27T02:28:56+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7712880724432928809",
+    "title": "HarmonyOS ArkTS Canvas 画环形进度条 animateTo + @Watch 驱动重绘 120 行实现",
+    "url": "https://juejin.cn/post/7712880724432928809",
+    "source": "juejin",
+    "score": 50.87170289,
+    "published_at": "2026-11-28T11:06:21+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "github-trending:openvinotoolkit/openvino",
+    "title": "openvino",
+    "url": "https://github.com/openvinotoolkit/openvino",
+    "source": "github-trending",
+    "score": 50.0,
+    "published_at": "",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "github-trending:HKUDS/CLI-Anything",
+    "title": "CLI-Anything",
+    "url": "https://github.com/HKUDS/CLI-Anything",
+    "source": "github-trending",
+    "score": 50.0,
+    "published_at": "",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50685172",
+    "title": "An Update from Lapham's Quarterly",
+    "url": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
+    "source": "hackernews",
+    "score": 38.0,
+    "published_at": "2026-11-29T05:08:56+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50683945",
+    "title": "Cryptography Incident Review Group",
+    "url": "https://cirg.org/",
+    "source": "hackernews",
+    "score": 67.0,
+    "published_at": "2026-11-29T01:10:45+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50651289",
+    "title": "Doug Lea's Malloc",
+    "url": "https://gee.cs.oswego.edu/dl/html/malloc.html",
+    "source": "hackernews",
+    "score": 34.0,
+    "published_at": "2026-11-26T04:07:44+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50684792",
+    "title": "Hacker Laws",
+    "url": "https://github.com/dwmkerr/hacker-laws",
+    "source": "hackernews",
+    "score": 35.0,
+    "published_at": "2026-11-29T03:42:13+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50636799",
+    "title": "The Rise of Low Precision Floating Point",
+    "url": "https://arxiv.org/abs/2611.00301",
+    "source": "hackernews",
+    "score": 36.0,
+    "published_at": "2026-11-25T00:17:54+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50685105",
+    "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+    "url": "https://github.com/petabyt/clanker-rkqemu",
+    "source": "hackernews",
+    "score": 28.0,
+    "published_at": "2026-11-29T04:52:21+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50646798",
+    "title": "Guitar Hero, but for Hand Bells",
+    "url": "https://dingdonghero.com",
+    "source": "hackernews",
+    "score": 34.0,
+    "published_at": "2026-11-25T20:05:04+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50656350",
+    "title": "People who refuse to let their gadgets die",
+    "url": "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/",
+    "source": "hackernews",
+    "score": 64.0,
+    "published_at": "2026-11-26T15:34:06+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50683972",
+    "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+    "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+    "source": "hackernews",
+    "score": 103.0,
+    "published_at": "2026-11-29T01:14:32+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50629853",
+    "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+    "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+    "source": "hackernews",
+    "score": 30.0,
+    "published_at": "2026-11-24T15:43:52+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50641990",
+    "title": "Optimizing Rustc's next trait solver",
+    "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+    "source": "hackernews",
+    "score": 108.0,
+    "published_at": "2026-11-25T13:23:58+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50685334",
+    "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+    "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+    "source": "hackernews",
+    "score": 47.0,
+    "published_at": "2026-11-29T05:43:28+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50685643",
+    "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+    "url": "https://arxiv.org/abs/2609.37693",
+    "source": "hackernews",
+    "score": 48.0,
+    "published_at": "2026-11-29T06:58:25+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50684400",
+    "title": "Attention Kmart shoppers – music played over the store PA",
+    "url": "https://www.attentionshoppers.net/",
+    "source": "hackernews",
+    "score": 269.0,
+    "published_at": "2026-11-29T02:24:23+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:jmjpzz",
     "title": "Verified Garbage: An experimental formally verified cryptography library",
     "url": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
@@ -4616,386 +4996,6 @@
     "source": "juejin",
     "score": 3.24891883,
     "published_at": "2026-11-24T06:35:09+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7710893312785465387",
-    "title": "Gemini 4 Neon+Antigravity，干活真猛啊。",
-    "url": "https://juejin.cn/post/7710893312785465387",
-    "source": "juejin",
-    "score": 0.38004013,
-    "published_at": "2026-11-23T02:50:15+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7711308296166129698",
-    "title": "前端转全栈，要学会后端看项目的思维",
-    "url": "https://juejin.cn/post/7711308296166129698",
-    "source": "juejin",
-    "score": 1.68684072,
-    "published_at": "2026-11-24T02:05:11+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7711033019449262130",
-    "title": "A2UI 1.0：Agent 画的 UI，6 端都能原生渲染了！",
-    "url": "https://juejin.cn/post/7711033019449262130",
-    "source": "juejin",
-    "score": 0.3977823,
-    "published_at": "2026-11-23T02:52:48+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7710647322555760691",
-    "title": "workbuddy可以操控电脑！真的太省心了，AI博主利器啊",
-    "url": "https://juejin.cn/post/7710647322555760691",
-    "source": "juejin",
-    "score": 0.23810157,
-    "published_at": "2026-11-22T14:26:01+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7710975177655451683",
-    "title": "很多人想把《GTA 6》移植到 PC 上，这 4 个 GitHub 项目在努力。",
-    "url": "https://juejin.cn/post/7710975177655451683",
-    "source": "juejin",
-    "score": 0.52265565,
-    "published_at": "2026-11-23T07:15:00+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7711248788610727945",
-    "title": "四年前从大厂裸辞到进山修行， 我找到了另一个方向的版本答案。",
-    "url": "https://juejin.cn/post/7711248788610727945",
-    "source": "juejin",
-    "score": 1.01282373,
-    "published_at": "2026-11-23T11:51:18+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50625888",
-    "title": "Jevons Paradox in AI: Cheaper Tokens Won't Pay for Capex",
-    "url": "https://philippdubach.com/posts/cheaper-ai-tokens-wont-pay-for-capex/",
-    "source": "hackernews",
-    "score": 31.0,
-    "published_at": "2026-11-24T09:39:50+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50622804",
-    "title": "Rune: Rust VM for Emacs",
-    "url": "https://github.com/CeleritasCelery/rune",
-    "source": "hackernews",
-    "score": 48.0,
-    "published_at": "2026-11-24T02:30:47+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50582698",
-    "title": "How photos were transmitted by wire in the 1930s (2024)",
-    "url": "https://kottke.org/24/03/how-photos-were-transmitted-by-wire-in-the-1930s",
-    "source": "hackernews",
-    "score": 71.0,
-    "published_at": "2026-11-20T21:47:06+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50598679",
-    "title": "Del Casher–guitarist who was driving force behind the wah-wah pedal–dies at 88",
-    "url": "https://www.nytimes.com/2026/11/17/obituaries/del-casher-dead.html",
-    "source": "hackernews",
-    "score": 11.0,
-    "published_at": "2026-11-22T11:35:03+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50606611",
-    "title": "Becoming a Magician",
-    "url": "https://autotranslucence.wordpress.com/2018/03/30/becoming-a-magician/",
-    "source": "hackernews",
-    "score": 30.0,
-    "published_at": "2026-11-23T02:04:25+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50622934",
-    "title": "Making a dumb TV just smart enough",
-    "url": "https://qsantos.fr/2026/11/19/making-a-dumb-tv-just-smart-enough/",
-    "source": "hackernews",
-    "score": 98.0,
-    "published_at": "2026-11-24T02:46:54+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50607512",
-    "title": "Lowering Perplexity Without Scaling",
-    "url": "https://micjm.com/blog/lowering-perplexity-without-scaling/",
-    "source": "hackernews",
-    "score": 64.0,
-    "published_at": "2026-11-23T04:33:50+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50622774",
-    "title": "New York Bans Subscription and Post-Purchase Fees on Cars",
-    "url": "https://www.governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicle-subscription",
-    "source": "hackernews",
-    "score": 438.0,
-    "published_at": "2026-11-24T02:27:02+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50625953",
-    "title": "Just a Few Bugs",
-    "url": "https://www.justafewbugs.xyz/",
-    "source": "hackernews",
-    "score": 12.0,
-    "published_at": "2026-11-24T09:47:59+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50592307",
-    "title": "Arctic: A Practical Lock-Free Adaptive Radix Tree",
-    "url": "https://www.usenix.org/conference/osdi26/presentation/ni",
-    "source": "hackernews",
-    "score": 55.0,
-    "published_at": "2026-11-21T18:49:45+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50604710",
-    "title": "Modernizing iperf/iperf3 and introducing fireperf",
-    "url": "https://blog.daniel-baumann.ch/posts/20261122-1.html",
-    "source": "hackernews",
-    "score": 121.0,
-    "published_at": "2026-11-22T22:37:51+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50623515",
-    "title": "Drone Maps of Salvage Yards",
-    "url": "https://salvageyarddrone.wordpress.com/",
-    "source": "hackernews",
-    "score": 109.0,
-    "published_at": "2026-11-24T04:00:28+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50598094",
-    "title": "An anti-slavery sugar bowl (2024)",
-    "url": "https://www.vam.ac.uk/blog/museum-life/an-anti-slavery-sugar-bowl",
-    "source": "hackernews",
-    "score": 9.0,
-    "published_at": "2026-11-22T10:12:22+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50624061",
-    "title": "AMD EPYC Zen 6 vs. Zen 1 Performance: 12.1x Geo Mean in Less Than 10 Years",
-    "url": "https://www.phoronix.com/review/amd-epyc-9006-7601",
-    "source": "hackernews",
-    "score": 124.0,
-    "published_at": "2026-11-24T05:15:22+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50626413",
-    "title": "Worshipping at the Altar of Brendan Gregg",
-    "url": "https://fzakaria.com/2026/11/12/worshipping-at-the-altar-of-brendan-gregg",
-    "source": "hackernews",
-    "score": 28.0,
-    "published_at": "2026-11-24T10:50:14+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50624497",
-    "title": "2035 Came Early",
-    "url": "https://fzakaria.com/2026/11/23/2035-came-early",
-    "source": "hackernews",
-    "score": 363.0,
-    "published_at": "2026-11-24T06:30:33+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50626578",
-    "title": "Investigation of Polymarket Insider Trading on the Reinstatement of Jensen Huang",
-    "url": "https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/",
-    "source": "hackernews",
-    "score": 159.0,
-    "published_at": "2026-11-24T11:13:55+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:rz7m8a",
-    "title": "The Strength of the Record",
-    "url": "https://web.archive.org/web/20210329070928/https://opencrux.com/blog/crux-strength-of-the-record.html",
-    "source": "lobsters",
-    "score": 1.0,
-    "published_at": "2026-11-23T16:18:18.413-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:teifll",
-    "title": "homie: a local voice agent for macOS, 0.43s commands from a 4B model",
-    "url": "https://homie-mac.vercel.app/fast",
-    "source": "lobsters",
-    "score": 0.0,
-    "published_at": "2026-11-23T17:41:15.131-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:ewggds",
-    "title": "My Django on the Med 2026",
-    "url": "https://www.paulox.net/2026/11/23/my-django-on-the-med-2026/",
-    "source": "lobsters",
-    "score": 2.0,
-    "published_at": "2026-11-23T10:10:59.995-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:fgbvtt",
-    "title": "cgo's pointer check is all over the place",
-    "url": "https://theconsensus.dev/p/2026/11/15/cgos-pointer-check.html",
-    "source": "lobsters",
-    "score": 2.0,
-    "published_at": "2026-11-23T17:36:14.289-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:n2krd2",
-    "title": "the algebra of dependent types (2025)",
-    "url": "https://dotat.at/@/2025-05-28-types.html",
-    "source": "lobsters",
-    "score": 2.0,
-    "published_at": "2026-11-23T18:51:41.672-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:8g6qyx",
-    "title": "Reverse Engineering a Board Game",
-    "url": "https://wuemeli.com/blog/reversing-hitster-game/",
-    "source": "lobsters",
-    "score": 8.0,
-    "published_at": "2026-11-23T09:01:37.939-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:7fscqs",
-    "title": "Let's Meet in the Middle",
-    "url": "https://george.mand.is/2026/11/lets-meet-in-the-middle/",
-    "source": "lobsters",
-    "score": 14.0,
-    "published_at": "2026-11-23T11:59:14.961-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:xxgezw",
-    "title": "Illiterate Programming",
-    "url": "https://deadsimpletech.com/blog/illiterate-programming",
-    "source": "lobsters",
-    "score": 13.0,
-    "published_at": "2026-11-23T14:45:29.097-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:ezml41",
-    "title": "Lua for data representation",
-    "url": "https://citrons.xyz/journal/2025-07-23",
-    "source": "lobsters",
-    "score": 3.0,
-    "published_at": "2026-11-23T18:22:05.087-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:wv9nhw",
-    "title": "Swapping Jolt's sorted collections to a B+tree",
-    "url": "https://yogthos.net/posts/2026-11-23-b+trees.html",
-    "source": "lobsters",
-    "score": 6.0,
-    "published_at": "2026-11-23T11:15:02.472-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:fygpme",
-    "title": "Release: Roto v0.14.0",
-    "url": "https://community.nlnetlabs.nl/t/release-roto-v0-14-0/3511",
-    "source": "lobsters",
-    "score": 9.0,
-    "published_at": "2026-11-23T15:32:07.283-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:ht8v1g",
-    "title": "UQ researchers send an unblockable message using gravity",
-    "url": "https://news.uq.edu.au/2026-11-uq-researchers-send-unblockable-message-using-gravity",
-    "source": "lobsters",
-    "score": 14.0,
-    "published_at": "2026-11-23T14:01:46.598-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:pdecff",
-    "title": "Sneakernet",
-    "url": "https://sneakernet.eu/",
-    "source": "lobsters",
-    "score": 17.0,
-    "published_at": "2026-11-23T10:20:21.749-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:gtc9rg",
-    "title": "Held together by spare time: Reviving wiki.alpinelinux.org during PHP2Shell",
-    "url": "https://lambdacreate.com/posts/held-together-by-spare-time",
-    "source": "lobsters",
-    "score": 15.0,
-    "published_at": "2026-11-23T09:16:31.910-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:h6webg",
-    "title": "Ladybird is now in alpha",
-    "url": "https://ladybird.org/posts/alpha/",
-    "source": "lobsters",
-    "score": 73.0,
-    "published_at": "2026-11-23T10:13:03.376-06:00",
     "summary": "",
     "key_points": []
   }
