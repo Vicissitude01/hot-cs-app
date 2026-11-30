@@ -1,5 +1,275 @@
 [
   {
+    "id": "lobsters:ofk8po",
+    "title": "If you want failover to work, use it often",
+    "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+    "source": "lobsters",
+    "score": 3.0,
+    "published_at": "2026-11-29T12:55:41.362-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:fhlkud",
+    "title": "Donkey Sentences and ML Modules",
+    "url": "https://pithlessly.github.io/donkey-sentences-and-modules",
+    "source": "lobsters",
+    "score": 4.0,
+    "published_at": "2026-11-29T12:29:09.489-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:refvpj",
+    "title": "I ported my Vulkan game engine to macOS in one day",
+    "url": "https://gamesbymason.com/blog/2026/porting-nyc-to-macos/",
+    "source": "lobsters",
+    "score": 4.0,
+    "published_at": "2026-11-29T16:36:51.010-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:uxrpca",
+    "title": "A `fork(2)` in the road",
+    "url": "https://brandur.org/fragments/fork-in-the-road",
+    "source": "lobsters",
+    "score": 4.0,
+    "published_at": "2026-11-29T17:37:27.489-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:6eokxr",
+    "title": "Gram 3.6.1 released",
+    "url": "https://gram-editor.com/posts/release-3.6.1/",
+    "source": "lobsters",
+    "score": 4.0,
+    "published_at": "2026-11-29T17:39:30.479-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:jdzzdn",
+    "title": "A decades-old bug in Knuth's long division",
+    "url": "https://kolja.rs/algorithm-d/",
+    "source": "lobsters",
+    "score": 15.0,
+    "published_at": "2026-11-29T12:48:55.159-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:foohpo",
+    "title": "Why I can't sell you a €1 email inbox",
+    "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+    "source": "lobsters",
+    "score": 34.0,
+    "published_at": "2026-11-29T14:18:12.367-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7712765229256163379",
+    "title": "性能优化 - 列表分页查询的优化",
+    "url": "https://juejin.cn/post/7712765229256163379",
+    "source": "juejin",
+    "score": 0.12980116,
+    "published_at": "2026-11-27T15:57:38+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7712807993284640803",
+    "title": "T3 Code 用量、口碑与同类产品：开源 Agent 控制台的头部之争",
+    "url": "https://juejin.cn/post/7712807993284640803",
+    "source": "juejin",
+    "score": 0.13644996,
+    "published_at": "2026-11-27T14:17:07+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7712373269949841408",
+    "title": "CopyCraft 字帖工坊：React + Electron 做一个全平台本地字帖生成器",
+    "url": "https://juejin.cn/post/7712373269949841408",
+    "source": "juejin",
+    "score": 0.09372546,
+    "published_at": "2026-11-27T01:23:17+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50666051",
+    "title": "Marmot, an Alternative Go Compiler",
+    "url": "https://marmot.gaurav.zip/",
+    "source": "hackernews",
+    "score": 91.0,
+    "published_at": "2026-11-27T12:18:04+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50693631",
+    "title": "Porting Old Llamasoft Games to iOS",
+    "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+    "source": "hackernews",
+    "score": 6.0,
+    "published_at": "2026-11-29T23:37:49+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50670180",
+    "title": "A Completely Useless Instruction?",
+    "url": "https://www.os2museum.com/wp/a-completely-useless-instruction/",
+    "source": "hackernews",
+    "score": 35.0,
+    "published_at": "2026-11-27T18:36:01+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50680841",
+    "title": "\"This message has been on the screen for almost two hours now.\"",
+    "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+    "source": "hackernews",
+    "score": 212.0,
+    "published_at": "2026-11-28T18:57:47+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50690625",
+    "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+    "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+    "source": "hackernews",
+    "score": 201.0,
+    "published_at": "2026-11-29T18:28:11+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50690404",
+    "title": "Underrated reasons to be thankful VI",
+    "url": "https://dynomight.net/thanks-6/",
+    "source": "hackernews",
+    "score": 124.0,
+    "published_at": "2026-11-29T18:03:47+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50692592",
+    "title": "The End of Robot Learning and the Last Research Agenda",
+    "url": "https://vedder.io/misc/end_of_robot_learning.html",
+    "source": "hackernews",
+    "score": 31.0,
+    "published_at": "2026-11-29T21:48:10+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50693390",
+    "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
+    "url": "https://github.com/oxydizer/rediwm",
+    "source": "hackernews",
+    "score": 13.0,
+    "published_at": "2026-11-29T23:12:16+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50693574",
+    "title": "Increased Capacity Amplifies Direction",
+    "url": "https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html",
+    "source": "hackernews",
+    "score": 13.0,
+    "published_at": "2026-11-29T23:32:07+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50671342",
+    "title": "So, I rewrote my game in C3",
+    "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+    "source": "hackernews",
+    "score": 16.0,
+    "published_at": "2026-11-27T20:29:30+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50693617",
+    "title": "Self-hosted software development factory",
+    "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+    "source": "hackernews",
+    "score": 18.0,
+    "published_at": "2026-11-29T23:36:19+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50693569",
+    "title": "Post-Quantum Encryption Adoption",
+    "url": "https://radar.cloudflare.com/post-quantum",
+    "source": "hackernews",
+    "score": 14.0,
+    "published_at": "2026-11-29T23:31:48+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50693315",
+    "title": "Banned from Google?",
+    "url": "https://bannedfromgoogle.com/",
+    "source": "hackernews",
+    "score": 153.0,
+    "published_at": "2026-11-29T23:02:27+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50693623",
+    "title": "Cyanobacterium can adapt to simulated Martian conditions",
+    "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+    "source": "hackernews",
+    "score": 27.0,
+    "published_at": "2026-11-29T23:36:54+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50693649",
+    "title": "Claude and I Found a Dwarf Planet Candidate",
+    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+    "source": "hackernews",
+    "score": 37.0,
+    "published_at": "2026-11-29T23:39:37+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50693326",
+    "title": "Are atmospheric CO2 levels lowering our intelligence and making us anxious?",
+    "url": "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious",
+    "source": "hackernews",
+    "score": 71.0,
+    "published_at": "2026-11-29T23:03:10+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50690685",
+    "title": "Why I can't sell you a €1 email inbox",
+    "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+    "source": "hackernews",
+    "score": 636.0,
+    "published_at": "2026-11-29T18:35:02+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:lvmlc9",
     "title": "The Database Pin: Zero-Downtime Database Migrations with Strong Read-After-Write Consistency",
     "url": "https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency",
@@ -4726,276 +4996,6 @@
     "source": "hackernews",
     "score": 25.0,
     "published_at": "2026-11-25T03:04:46+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50626430",
-    "title": "New Rewritable Antimony Elenide Display Shows an Image for Months Without Power",
-    "url": "https://tmos.org.au/news/new-rewritable-displays-can-show-an-image-for-months-without-power/",
-    "source": "hackernews",
-    "score": 19.0,
-    "published_at": "2026-11-24T10:52:12+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50637888",
-    "title": "Lua for Data Representation",
-    "url": "https://citrons.xyz/journal/2025-07-23",
-    "source": "hackernews",
-    "score": 22.0,
-    "published_at": "2026-11-25T03:04:12+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50638070",
-    "title": "Serving Qwen via AWS Lambdas for fun and 80x negative profit",
-    "url": "https://noahbuilt.it/writing/qwen-on-5600-lambdas",
-    "source": "hackernews",
-    "score": 23.0,
-    "published_at": "2026-11-25T03:28:06+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50637890",
-    "title": "Bypassing iOS Safari's 60 FPS Limit to Build Web Applications That Feel Native",
-    "url": "https://rida.dev/blog/bypassing-ios-safari-60-fps-limit",
-    "source": "hackernews",
-    "score": 53.0,
-    "published_at": "2026-11-25T03:04:37+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50638220",
-    "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
-    "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
-    "source": "hackernews",
-    "score": 33.0,
-    "published_at": "2026-11-25T03:47:42+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50638523",
-    "title": "Show HN: U.S. Interstate Weather",
-    "url": "https://www.interstateweather.com/",
-    "source": "hackernews",
-    "score": 12.0,
-    "published_at": "2026-11-25T04:35:32+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50637056",
-    "title": "PenGPT: A Generative Transformer for Handwriting and Sketches",
-    "url": "https://greydanus.github.io/2026/11/12/pengpt/",
-    "source": "hackernews",
-    "score": 142.0,
-    "published_at": "2026-11-25T00:54:49+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50637686",
-    "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
-    "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
-    "source": "hackernews",
-    "score": 87.0,
-    "published_at": "2026-11-25T02:34:21+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50637874",
-    "title": "I've been drinking wine in my kitchen",
-    "url": "https://scottaaronson.blog/?p=10362",
-    "source": "hackernews",
-    "score": 84.0,
-    "published_at": "2026-11-25T03:02:10+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50638320",
-    "title": "Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
-    "url": "https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F",
-    "source": "hackernews",
-    "score": 36.0,
-    "published_at": "2026-11-25T04:03:33+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50638032",
-    "title": "Button Sounds – collection of professionally-recorded button clicks and presses",
-    "url": "https://buttons.joshwcomeau.com/",
-    "source": "hackernews",
-    "score": 97.0,
-    "published_at": "2026-11-25T03:23:07+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50637220",
-    "title": "Matrix Multiplication is Θ(n^2.25) [pdf]",
-    "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
-    "source": "hackernews",
-    "score": 343.0,
-    "published_at": "2026-11-25T01:19:26+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:mcrzxl",
-    "title": "Fund browser-grade certificate checking for every TLS client",
-    "url": "https://upki.rustls.dev/funding.html",
-    "source": "lobsters",
-    "score": 2.0,
-    "published_at": "2026-11-24T12:27:49.682-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:sv2flr",
-    "title": "Why there are still no non-WebKit browsers on iOS",
-    "url": "https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules/",
-    "source": "lobsters",
-    "score": 1.0,
-    "published_at": "2026-11-24T16:28:27.956-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:to5j9p",
-    "title": "metro: The Documentary on Microsoft's Boldest Design",
-    "url": "https://youtu.be/MYyyhAhHgT8",
-    "source": "lobsters",
-    "score": 2.0,
-    "published_at": "2026-11-24T14:01:07.570-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:w3zni2",
-    "title": "SeaStore: Redesigning Ceph’s Storage Backend for CPU-Efficient NVMe Performance",
-    "url": "https://dl.acm.org/doi/10.1145/3828523.3857112",
-    "source": "lobsters",
-    "score": 4.0,
-    "published_at": "2026-11-24T10:35:47.557-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:qrhnbc",
-    "title": "Go Without Wires: TinyGo on ESP32",
-    "url": "https://www.youtube.com/watch?v=Vi5M-uD2x_U",
-    "source": "lobsters",
-    "score": 5.0,
-    "published_at": "2026-11-24T11:19:10.765-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:xst6fv",
-    "title": "Nightmare mode: simulating disk failures",
-    "url": "https://antithesis.com/blog/2026/nightmare-mode/",
-    "source": "lobsters",
-    "score": 6.0,
-    "published_at": "2026-11-24T10:26:44.055-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:j66n8x",
-    "title": "iTerm2 Arbitrary Command Execution via Kitty Image Protocol APC Response Injection",
-    "url": "https://ii4gsp.github.io/iterm2-rce/",
-    "source": "lobsters",
-    "score": 6.0,
-    "published_at": "2026-11-24T08:06:14.135-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:y56k2b",
-    "title": "Beyond Linux: A Journey Through the Open Source Ecosystem",
-    "url": "https://it-notes.dragas.net/2026/11/17/beyond-linux-a-journey-through-the-open-source-ecosystem/",
-    "source": "lobsters",
-    "score": 9.0,
-    "published_at": "2026-11-24T11:45:29.085-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:vciex6",
-    "title": "9/UX: a Macintosh-inspired desktop for 9front",
-    "url": "https://progrium.github.io/9ux/",
-    "source": "lobsters",
-    "score": 10.0,
-    "published_at": "2026-11-24T12:37:29.366-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:m7gqr6",
-    "title": "Per Vognsen on the effect of AVX-512 on lexing and parsing",
-    "url": "https://mastodon.social/@pervognsen/117668394962974183",
-    "source": "lobsters",
-    "score": 20.0,
-    "published_at": "2026-11-24T12:11:49.469-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:yyktrz",
-    "title": "I checked Clojure's core with Lean and found 17 unreported bugs",
-    "url": "https://s.conao3.com/blog/2026/e4f733",
-    "source": "lobsters",
-    "score": 45.0,
-    "published_at": "2026-11-24T09:22:24.477-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:rfcgkx",
-    "title": "Security incident on Hex.pm",
-    "url": "https://hex.pm/blog/security-incident-on-hexpm",
-    "source": "lobsters",
-    "score": 42.0,
-    "published_at": "2026-11-24T08:52:19.552-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1259372",
-    "title": "难受啊！为什么我开不了 99.99 刀的 Gemini Ai Pro?",
-    "url": "https://www.v2ex.com/t/1259372",
-    "source": "v2ex",
-    "score": 106.0,
-    "published_at": "2026-11-24T02:56:19+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50627836",
-    "title": "Anthropic breaks below $83 IPO price",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
-    "source": "hackernews",
-    "score": 286.0,
-    "published_at": "2026-11-24T13:23:47+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50605361",
-    "title": "The new set of problems for engineers to solve",
-    "url": "https://www.katelynlesse.com/blog/new-problems-for-engineers-to-solve",
-    "source": "hackernews",
-    "score": 111.0,
-    "published_at": "2026-11-22T23:42:53+00:00",
     "summary": "",
     "key_points": []
   }
