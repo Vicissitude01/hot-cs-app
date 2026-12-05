@@ -1,5 +1,285 @@
 [
   {
+    "id": "lobsters:uir4sf",
+    "title": "A Statement on Replacing Ed25519, and on Quantum-Secure polyproto",
+    "url": "https://polyproto.org/blog/2026/12/04/pqc-situation",
+    "source": "lobsters",
+    "score": 1.0,
+    "published_at": "2026-12-04T15:51:50.511-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:cujf0y",
+    "title": "ZX Spectrum Next: why the Speccy still has a future",
+    "url": "https://www.spritefountain.com/zx-spectrum-next/",
+    "source": "lobsters",
+    "score": 1.0,
+    "published_at": "2026-12-04T17:18:19.852-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:vie7rg",
+    "title": "Introducing TanStack Oracles",
+    "url": "https://tanstack.com/blog/introducing-tanstack-oracles",
+    "source": "lobsters",
+    "score": 1.0,
+    "published_at": "2026-12-04T17:45:10.207-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:emsxni",
+    "title": "Towards Proof of Authorship",
+    "url": "https://evancz.dev/towards-proof-of-authorship",
+    "source": "lobsters",
+    "score": 2.0,
+    "published_at": "2026-12-04T14:27:31.897-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:ynzpcm",
+    "title": "luaj, an implementation of Lua for JVM/J2ME",
+    "url": "http://luaj.org/luaj/3.0/README.html",
+    "source": "lobsters",
+    "score": 4.0,
+    "published_at": "2026-12-04T15:08:11.455-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:3uef4o",
+    "title": "Easy Anti-Cheat for Linux v2 Brings Fortnite to Linux in Beta",
+    "url": "https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta",
+    "source": "lobsters",
+    "score": 2.0,
+    "published_at": "2026-12-04T15:30:04.423-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:nbq8tf",
+    "title": "The future of Lume",
+    "url": "https://lume.land/blog/posts/lume-4/",
+    "source": "lobsters",
+    "score": 4.0,
+    "published_at": "2026-12-04T12:05:06.151-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:m0ralg",
+    "title": "Package Conflict Management and Build System Documentation",
+    "url": "https://ziglang.org/devlog/2026/#2026-12-04",
+    "source": "lobsters",
+    "score": 5.0,
+    "published_at": "2026-12-04T15:50:51.409-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:xibh7v",
+    "title": "Post-Quantum GitHub SSH",
+    "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+    "source": "lobsters",
+    "score": 42.0,
+    "published_at": "2026-12-04T14:34:00.609-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7715045210581221416",
+    "title": "当 Harness 标准化后，工程师还剩什么？",
+    "url": "https://juejin.cn/post/7715045210581221416",
+    "source": "juejin",
+    "score": 0.25359055,
+    "published_at": "2026-12-03T13:32:24+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7714536746366566440",
+    "title": "基于踩过的坑，浅聊一下vh、svh、lvh、dvh",
+    "url": "https://juejin.cn/post/7714536746366566440",
+    "source": "juejin",
+    "score": 0.14512789,
+    "published_at": "2026-12-02T15:26:22+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50763626",
+    "title": "Icewind Dale",
+    "url": "https://www.filfre.net/2026/12/icewind-dale/",
+    "source": "hackernews",
+    "score": 164.0,
+    "published_at": "2026-12-04T17:08:25+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50767641",
+    "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+    "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+    "source": "hackernews",
+    "score": 48.0,
+    "published_at": "2026-12-04T22:12:40+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50763966",
+    "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
+    "url": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
+    "source": "hackernews",
+    "score": 62.0,
+    "published_at": "2026-12-04T17:31:39+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50766754",
+    "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+    "url": "https://offlaneai.com/",
+    "source": "hackernews",
+    "score": 17.0,
+    "published_at": "2026-12-04T20:58:12+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50767154",
+    "title": "Post-Quantum GitHub SSH",
+    "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+    "source": "hackernews",
+    "score": 20.0,
+    "published_at": "2026-12-04T21:29:43+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50765213",
+    "title": "Rust (game) is being rewritten in C#",
+    "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+    "source": "hackernews",
+    "score": 60.0,
+    "published_at": "2026-12-04T18:57:46+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50764816",
+    "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+    "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+    "source": "hackernews",
+    "score": 109.0,
+    "published_at": "2026-12-04T18:28:08+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50766453",
+    "title": "Minimax M4 Benchmarks on Artificial Analysis",
+    "url": "https://artificialanalysis.ai/models/minimax-m4",
+    "source": "hackernews",
+    "score": 29.0,
+    "published_at": "2026-12-04T20:35:27+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50765708",
+    "title": "C64 3D first person game written in assembly by an LLM",
+    "url": "https://github.com/needlestack/lest-c64",
+    "source": "hackernews",
+    "score": 90.0,
+    "published_at": "2026-12-04T19:33:25+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50764457",
+    "title": "Open Source Volumetric Capture",
+    "url": "https://ritmps.github.io/chumps/",
+    "source": "hackernews",
+    "score": 105.0,
+    "published_at": "2026-12-04T18:01:59+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50767100",
+    "title": "I just heard from a reliable source that ECC P-256 was broken",
+    "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+    "source": "hackernews",
+    "score": 201.0,
+    "published_at": "2026-12-04T21:25:29+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50767789",
+    "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+    "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+    "source": "hackernews",
+    "score": 42.0,
+    "published_at": "2026-12-04T22:28:51+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50765700",
+    "title": "Measuring model capabilities for pacing the frontier",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "source": "hackernews",
+    "score": 118.0,
+    "published_at": "2026-12-04T19:32:35+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50764602",
+    "title": "Our next chapter: Thunderbird Technologies Corporation",
+    "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+    "source": "hackernews",
+    "score": 153.0,
+    "published_at": "2026-12-04T18:12:51+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50764364",
+    "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+    "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+    "source": "hackernews",
+    "score": 189.0,
+    "published_at": "2026-12-04T17:56:12+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50764235",
+    "title": "Into which trinitarian heresy hath ye fallen?",
+    "url": "https://blesswrong.com",
+    "source": "hackernews",
+    "score": 315.0,
+    "published_at": "2026-12-04T17:48:54+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50764475",
+    "title": "Claude still falls for old jailbreak exploits",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "source": "hackernews",
+    "score": 266.0,
+    "published_at": "2026-12-04T18:03:19+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:wqttkg",
     "title": "Odin Just Broke Its ABI (On Purpose)",
     "url": "https://youtu.be/OC0j7A2hn3A",
@@ -4716,286 +4996,6 @@
     "source": "v2ex",
     "score": 44.0,
     "published_at": "2026-11-29T04:10:26+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1260684",
-    "title": "Claude 现在封号封到杀红眼，但说实话真不怪它......",
-    "url": "https://www.v2ex.com/t/1260684",
-    "source": "v2ex",
-    "score": 48.0,
-    "published_at": "2026-11-29T04:00:19+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1260659",
-    "title": "我感觉免费的 Gemini 蛮好用的么，为什么大家还要买收费版",
-    "url": "https://www.v2ex.com/t/1260659",
-    "source": "v2ex",
-    "score": 68.0,
-    "published_at": "2026-11-29T01:26:29+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7712450008260493347",
-    "title": "周涨星 3,229 的 ffmpeg-skill 实测：4 模型装与不装各跑 96 次",
-    "url": "https://juejin.cn/post/7712450008260493347",
-    "source": "juejin",
-    "score": 0.14199614,
-    "published_at": "2026-11-27T05:50:55+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7712514434610446387",
-    "title": "2026 流程图与架构图工具选型对比：draw.io、ProcessOn、Mermaid、Excalidraw、Archify 分别适合谁？",
-    "url": "https://juejin.cn/post/7712514434610446387",
-    "source": "juejin",
-    "score": 0.13108848,
-    "published_at": "2026-11-27T01:13:19+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7712880724412891177",
-    "title": "一个小小的颜色选择器，差点让我开发出一个组件库来",
-    "url": "https://juejin.cn/post/7712880724412891177",
-    "source": "juejin",
-    "score": 0.33173354,
-    "published_at": "2026-11-28T05:10:12+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7712535963541012490",
-    "title": "现代 Android 屏幕适配完全指南",
-    "url": "https://juejin.cn/post/7712535963541012490",
-    "source": "juejin",
-    "score": 0.14486685,
-    "published_at": "2026-11-27T03:22:35+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7712564916942962731",
-    "title": "Flutter 的FFI/JNI 插件终于能区分不同的 FlutterEngine 了",
-    "url": "https://juejin.cn/post/7712564916942962731",
-    "source": "juejin",
-    "score": 0.15578476,
-    "published_at": "2026-11-27T01:08:45+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7712334617722732587",
-    "title": "别再死背八股了：读完 Spring 7.0.8 源码，我学会了\"改\"框架",
-    "url": "https://juejin.cn/post/7712334617722732587",
-    "source": "juejin",
-    "score": 0.12600615,
-    "published_at": "2026-11-27T01:25:34+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7712381923053764617",
-    "title": "《HelloGitHub》第 128 期",
-    "url": "https://juejin.cn/post/7712381923053764617",
-    "source": "juejin",
-    "score": 0.15255661,
-    "published_at": "2026-11-27T00:21:20+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7712381923054583817",
-    "title": "谷歌又搞事情，Gemini 可以在 Claude Code/Codex 中带劲蹬了。",
-    "url": "https://juejin.cn/post/7712381923054583817",
-    "source": "juejin",
-    "score": 0.16208723,
-    "published_at": "2026-11-27T01:37:52+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7712535963520892938",
-    "title": "Agent 没有魔法，只有一个循环：自己写了个 DeepSeek 编码助手，拆开讲清它怎么干活",
-    "url": "https://juejin.cn/post/7712535963520892938",
-    "source": "juejin",
-    "score": 0.12701042,
-    "published_at": "2026-11-27T02:28:56+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7712880724432928809",
-    "title": "HarmonyOS ArkTS Canvas 画环形进度条 animateTo + @Watch 驱动重绘 120 行实现",
-    "url": "https://juejin.cn/post/7712880724432928809",
-    "source": "juejin",
-    "score": 50.87170289,
-    "published_at": "2026-11-28T11:06:21+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:openvinotoolkit/openvino",
-    "title": "openvino",
-    "url": "https://github.com/openvinotoolkit/openvino",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:HKUDS/CLI-Anything",
-    "title": "CLI-Anything",
-    "url": "https://github.com/HKUDS/CLI-Anything",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50685172",
-    "title": "An Update from Lapham's Quarterly",
-    "url": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
-    "source": "hackernews",
-    "score": 38.0,
-    "published_at": "2026-11-29T05:08:56+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50683945",
-    "title": "Cryptography Incident Review Group",
-    "url": "https://cirg.org/",
-    "source": "hackernews",
-    "score": 67.0,
-    "published_at": "2026-11-29T01:10:45+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50651289",
-    "title": "Doug Lea's Malloc",
-    "url": "https://gee.cs.oswego.edu/dl/html/malloc.html",
-    "source": "hackernews",
-    "score": 34.0,
-    "published_at": "2026-11-26T04:07:44+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50684792",
-    "title": "Hacker Laws",
-    "url": "https://github.com/dwmkerr/hacker-laws",
-    "source": "hackernews",
-    "score": 35.0,
-    "published_at": "2026-11-29T03:42:13+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50636799",
-    "title": "The Rise of Low Precision Floating Point",
-    "url": "https://arxiv.org/abs/2611.00301",
-    "source": "hackernews",
-    "score": 36.0,
-    "published_at": "2026-11-25T00:17:54+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50685105",
-    "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
-    "url": "https://github.com/petabyt/clanker-rkqemu",
-    "source": "hackernews",
-    "score": 28.0,
-    "published_at": "2026-11-29T04:52:21+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50646798",
-    "title": "Guitar Hero, but for Hand Bells",
-    "url": "https://dingdonghero.com",
-    "source": "hackernews",
-    "score": 34.0,
-    "published_at": "2026-11-25T20:05:04+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50656350",
-    "title": "People who refuse to let their gadgets die",
-    "url": "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/",
-    "source": "hackernews",
-    "score": 64.0,
-    "published_at": "2026-11-26T15:34:06+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50683972",
-    "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-    "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-    "source": "hackernews",
-    "score": 103.0,
-    "published_at": "2026-11-29T01:14:32+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50629853",
-    "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
-    "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
-    "source": "hackernews",
-    "score": 30.0,
-    "published_at": "2026-11-24T15:43:52+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50641990",
-    "title": "Optimizing Rustc's next trait solver",
-    "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-    "source": "hackernews",
-    "score": 108.0,
-    "published_at": "2026-11-25T13:23:58+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50685334",
-    "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-    "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-    "source": "hackernews",
-    "score": 47.0,
-    "published_at": "2026-11-29T05:43:28+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50685643",
-    "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-    "url": "https://arxiv.org/abs/2609.37693",
-    "source": "hackernews",
-    "score": 48.0,
-    "published_at": "2026-11-29T06:58:25+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50684400",
-    "title": "Attention Kmart shoppers – music played over the store PA",
-    "url": "https://www.attentionshoppers.net/",
-    "source": "hackernews",
-    "score": 269.0,
-    "published_at": "2026-11-29T02:24:23+00:00",
     "summary": "",
     "key_points": []
   }
