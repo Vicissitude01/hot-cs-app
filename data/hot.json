@@ -1,5 +1,245 @@
 [
   {
+    "id": "lobsters:e3jb0f",
+    "title": "How and when to guix pull like a pro",
+    "url": "https://mit.teil.space/how-and-when-to-guix-pull-like-a-pro.html",
+    "source": "lobsters",
+    "score": 1.0,
+    "published_at": "2026-12-17T04:05:45.012-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:fqsjuw",
+    "title": "Oracle24Shell",
+    "url": "https://oracle24shell.com/",
+    "source": "lobsters",
+    "score": 1.0,
+    "published_at": "2026-12-17T04:21:53.175-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:z7biov",
+    "title": "Exploring CPU Caches",
+    "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+    "source": "lobsters",
+    "score": 4.0,
+    "published_at": "2026-12-16T23:25:04.390-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:ofn27w",
+    "title": "RIP, Kovacs",
+    "url": "https://aphyr.com/posts/432-rip-kovacs",
+    "source": "lobsters",
+    "score": 8.0,
+    "published_at": "2026-12-17T00:02:31.099-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:mpr6jg",
+    "title": "The end of Anna's Archive",
+    "url": "https://annas-archive.gl/",
+    "source": "lobsters",
+    "score": 77.0,
+    "published_at": "2026-12-16T20:37:41.514-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1265454",
+    "title": "全民 AI 时代，为什么大厂反而裁员少了？",
+    "url": "https://www.v2ex.com/t/1265454",
+    "source": "v2ex",
+    "score": 90.0,
+    "published_at": "2026-12-17T06:36:18+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1265323",
+    "title": "美团外卖的抽成真的很高吗",
+    "url": "https://www.v2ex.com/t/1265323",
+    "source": "v2ex",
+    "score": 96.0,
+    "published_at": "2026-12-16T16:42:33+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1265357",
+    "title": "很快又要周末了，大家周末有啥计划吗",
+    "url": "https://www.v2ex.com/t/1265357",
+    "source": "v2ex",
+    "score": 118.0,
+    "published_at": "2026-12-17T02:02:32+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1265354",
+    "title": "真的只有程序员群体喜欢晒自己的工资吗？",
+    "url": "https://www.v2ex.com/t/1265354",
+    "source": "v2ex",
+    "score": 136.0,
+    "published_at": "2026-12-17T01:56:59+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1265318",
+    "title": "Bandizip 有替代品么？",
+    "url": "https://www.v2ex.com/t/1265318",
+    "source": "v2ex",
+    "score": 146.0,
+    "published_at": "2026-12-16T15:47:15+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1265343",
+    "title": "想知道以前古法编程大家在公司是怎么写代码的？",
+    "url": "https://www.v2ex.com/t/1265343",
+    "source": "v2ex",
+    "score": 244.0,
+    "published_at": "2026-12-17T01:30:37+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7719716624635723791",
+    "title": "一个人+AI真能做出一款游戏？于是我自己试了下...",
+    "url": "https://juejin.cn/post/7719716624635723791",
+    "source": "juejin",
+    "score": 0.75627013,
+    "published_at": "2026-12-16T15:04:40+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7719012921184157736",
+    "title": "为什么我们删掉了 Agent 80% 的工具",
+    "url": "https://juejin.cn/post/7719012921184157736",
+    "source": "juejin",
+    "score": 0.21077015,
+    "published_at": "2026-12-15T02:04:58+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7719435503520792591",
+    "title": "货拉拉自研热线：架构与落地实践",
+    "url": "https://juejin.cn/post/7719435503520792591",
+    "source": "juejin",
+    "score": 0.33945345,
+    "published_at": "2026-12-16T05:37:44+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7719695666502991935",
+    "title": "重写 vue-sell：24 个组件，又一次拷打ew-solid-ui",
+    "url": "https://juejin.cn/post/7719695666502991935",
+    "source": "juejin",
+    "score": 0.54543174,
+    "published_at": "2026-12-16T07:27:15+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7719437342503534618",
+    "title": "强！GitHub 7.2万 star 开源神器，一行命令让所有软件都能被AI接管！",
+    "url": "https://juejin.cn/post/7719437342503534618",
+    "source": "juejin",
+    "score": 0.41487198,
+    "published_at": "2026-12-16T02:22:08+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50933620",
+    "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+    "url": "https://news.ycombinator.com/item?id=50933620",
+    "source": "hackernews",
+    "score": 4.0,
+    "published_at": "2026-12-17T10:19:50+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50873453",
+    "title": "An Olive Harvest in England",
+    "url": "https://www.ft.com/content/534dc788-c4c5-4c9e-955c-afc022a756f9",
+    "source": "hackernews",
+    "score": 8.0,
+    "published_at": "2026-12-13T06:53:53+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50901811",
+    "title": "Bach and the Musical Möbius Strip",
+    "url": "https://plus.maths.org/topology-music-m-bius-strip",
+    "source": "hackernews",
+    "score": 20.0,
+    "published_at": "2026-12-15T07:01:50+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50900902",
+    "title": "FreeBSD 15.2",
+    "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+    "source": "hackernews",
+    "score": 109.0,
+    "published_at": "2026-12-15T04:20:48+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50933107",
+    "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+    "url": "https://news.ycombinator.com/item?id=50933107",
+    "source": "hackernews",
+    "score": 27.0,
+    "published_at": "2026-12-17T09:18:12+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50866380",
+    "title": "Typography of Neon Genesis Evangelion (2019)",
+    "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
+    "source": "hackernews",
+    "score": 80.0,
+    "published_at": "2026-12-12T15:31:38+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50877720",
+    "title": "2027 is prime year",
+    "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
+    "source": "hackernews",
+    "score": 98.0,
+    "published_at": "2026-12-13T15:43:51+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50932572",
+    "title": "Our buildings have grown uglier",
+    "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
+    "source": "hackernews",
+    "score": 59.0,
+    "published_at": "2026-12-17T08:09:41+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:j1j1k4",
     "title": "MariaDB Post-Auth RCE",
     "url": "https://brosu.dev/posts/mariadb-postauth-rce/",
@@ -4756,246 +4996,6 @@
     "source": "juejin",
     "score": 0.19201751,
     "published_at": "2026-12-10T01:10:06+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7717572795619442703",
-    "title": "人类的脑力劳动再也不值钱了。",
-    "url": "https://juejin.cn/post/7717572795619442703",
-    "source": "juejin",
-    "score": 0.44722796,
-    "published_at": "2026-12-11T03:35:58+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:xtool-org/xtool",
-    "title": "xtool",
-    "url": "https://github.com/xtool-org/xtool",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:PathOfBuildingCommunity/PathOfBuilding-PoE2",
-    "title": "PathOfBuilding-PoE2",
-    "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:weave-os/router",
-    "title": "router",
-    "url": "https://github.com/weave-os/router",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:DietrichGebert/ponytail",
-    "title": "ponytail",
-    "url": "https://github.com/DietrichGebert/ponytail",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:MervinPraison/PraisonAI",
-    "title": "PraisonAI",
-    "url": "https://github.com/MervinPraison/PraisonAI",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:KKKKhazix/khazix-skills",
-    "title": "khazix-skills",
-    "url": "https://github.com/KKKKhazix/khazix-skills",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:cloudflare/security-audit-skill",
-    "title": "security-audit-skill",
-    "url": "https://github.com/cloudflare/security-audit-skill",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50856305",
-    "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
-    "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
-    "source": "hackernews",
-    "score": 88.0,
-    "published_at": "2026-12-11T17:36:09+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50855390",
-    "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-    "url": "https://twitter.com/jcenters/status/2131159012800626885",
-    "source": "hackernews",
-    "score": 380.0,
-    "published_at": "2026-12-11T16:36:22+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50810960",
-    "title": "Show HN: Atlas of Spheres (homotopy groups, lean)",
-    "url": "https://spheres.konradvoelkel.com/",
-    "source": "hackernews",
-    "score": 4.0,
-    "published_at": "2026-12-08T17:03:27+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50858627",
-    "title": "IBM banning communications about HashiCorp incident",
-    "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
-    "source": "hackernews",
-    "score": 359.0,
-    "published_at": "2026-12-11T20:17:24+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50854365",
-    "title": "Drones that land on live power lines and recharge from the magnetic field",
-    "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
-    "source": "hackernews",
-    "score": 125.0,
-    "published_at": "2026-12-11T15:26:35+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50852005",
-    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-    "source": "hackernews",
-    "score": 1865.0,
-    "published_at": "2026-12-11T12:28:05+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50856949",
-    "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
-    "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
-    "source": "hackernews",
-    "score": 88.0,
-    "published_at": "2026-12-11T18:23:01+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50860741",
-    "title": "TensorFlow Enters Maintenance Mode",
-    "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
-    "source": "hackernews",
-    "score": 24.0,
-    "published_at": "2026-12-11T23:26:07+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50860362",
-    "title": "PostHog got attacked and what we're doing about it",
-    "url": "https://posthog.com/blog/posthog-attack-dec-2026",
-    "source": "hackernews",
-    "score": 106.0,
-    "published_at": "2026-12-11T22:46:00+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50854831",
-    "title": "Ask HN: Technical books for learning AI?",
-    "url": "https://news.ycombinator.com/item?id=50854831",
-    "source": "hackernews",
-    "score": 148.0,
-    "published_at": "2026-12-11T15:57:15+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50856392",
-    "title": "Lean is cool, but have you heard of Dafny?",
-    "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-    "source": "hackernews",
-    "score": 183.0,
-    "published_at": "2026-12-11T17:42:32+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50861843",
-    "title": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
-    "url": "https://blue-continuum.com/the-invention-of-immortality",
-    "source": "hackernews",
-    "score": 9.0,
-    "published_at": "2026-12-12T02:04:11+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50788801",
-    "title": "My bike was stolen. I tracked it down and got it back",
-    "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
-    "source": "hackernews",
-    "score": 125.0,
-    "published_at": "2026-12-06T22:56:38+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50853931",
-    "title": "Radius",
-    "url": "https://earendil.com/posts/radius/",
-    "source": "hackernews",
-    "score": 258.0,
-    "published_at": "2026-12-11T14:57:28+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50856761",
-    "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-    "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-    "source": "hackernews",
-    "score": 518.0,
-    "published_at": "2026-12-11T18:09:45+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50856699",
-    "title": "Crush v1.0",
-    "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-    "source": "hackernews",
-    "score": 191.0,
-    "published_at": "2026-12-11T18:05:42+00:00",
     "summary": "",
     "key_points": []
   }
