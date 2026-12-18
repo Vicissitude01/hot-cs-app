@@ -1,5 +1,195 @@
 [
   {
+    "id": "lobsters:dvpzf1",
+    "title": "Making a tiny FPGA + MCU SoM",
+    "url": "https://serd.es/2026/12/17/Making-a-tiny-FPGA-MCU-SoM.html",
+    "source": "lobsters",
+    "score": 2.0,
+    "published_at": "2026-12-17T22:34:22.171-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1265630",
+    "title": "想知道各位是怎么处理鼻毛的",
+    "url": "https://www.v2ex.com/t/1265630",
+    "source": "v2ex",
+    "score": 84.0,
+    "published_at": "2026-12-18T02:41:27+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1265602",
+    "title": "token 效率？我发现 deepseek 一直在干（toks 高），但是不出活。gpt 干着很慢（toks 低）但是很快就出活。",
+    "url": "https://www.v2ex.com/t/1265602",
+    "source": "v2ex",
+    "score": 90.0,
+    "published_at": "2026-12-18T01:34:13+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1265493",
+    "title": "大家体验 skydive 了吗，这么逆天但是站里好像没人聊",
+    "url": "https://www.v2ex.com/t/1265493",
+    "source": "v2ex",
+    "score": 100.0,
+    "published_at": "2026-12-17T08:23:47+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1265642",
+    "title": "早上跟同事讨论了手机上的云服务的问题. 大伙都开云服务了吗?",
+    "url": "https://www.v2ex.com/t/1265642",
+    "source": "v2ex",
+    "score": 108.0,
+    "published_at": "2026-12-18T02:57:17+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1265478",
+    "title": "下个月提车了，几个问题请教下大家",
+    "url": "https://www.v2ex.com/t/1265478",
+    "source": "v2ex",
+    "score": 132.0,
+    "published_at": "2026-12-17T07:49:57+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1265609",
+    "title": "一觉醒来，全公司的账号全部被封.....",
+    "url": "https://www.v2ex.com/t/1265609",
+    "source": "v2ex",
+    "score": 152.0,
+    "published_at": "2026-12-18T01:50:37+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1265537",
+    "title": "个人微信自动收款，终于跑通了！",
+    "url": "https://www.v2ex.com/t/1265537",
+    "source": "v2ex",
+    "score": 152.0,
+    "published_at": "2026-12-17T11:21:00+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7719503864631410723",
+    "title": "土豆姐带50个AI做游戏4.5小时，她却说还不好玩",
+    "url": "https://juejin.cn/post/7719503864631410723",
+    "source": "juejin",
+    "score": 0.23911222,
+    "published_at": "2026-12-16T07:19:28+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7719378244328341513",
+    "title": "2026 年 12 月 GitHub 热门 AI 项目盘点：8 个值得关注的开源新星",
+    "url": "https://juejin.cn/post/7719378244328341513",
+    "source": "juejin",
+    "score": 0.15799935,
+    "published_at": "2026-12-15T12:05:00+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7719149243932753929",
+    "title": "DeepSeek 1214实测：稳稳接住长任务",
+    "url": "https://juejin.cn/post/7719149243932753929",
+    "source": "juejin",
+    "score": 0.16204497,
+    "published_at": "2026-12-15T06:25:21+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7719813835267784755",
+    "title": "🤖Prompt、Context、Harness 之后，Goal Engineering 为什么成了新顶层？",
+    "url": "https://juejin.cn/post/7719813835267784755",
+    "source": "juejin",
+    "score": 0.7860602,
+    "published_at": "2026-12-17T02:43:21+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7720206215184007206",
+    "title": "同时跑 4 个 AI Agent 后，我才发现最先不够用的是屏幕",
+    "url": "https://juejin.cn/post/7720206215184007206",
+    "source": "juejin",
+    "score": 11.61812172,
+    "published_at": "2026-12-18T03:55:27+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50946046",
+    "title": "GCC, Clang and Rust string sorting is quadratically slow",
+    "url": "https://github.com/tczajka/slow-sort",
+    "source": "hackernews",
+    "score": 28.0,
+    "published_at": "2026-12-18T02:14:33+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50946994",
+    "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+    "url": "https://www.gr.inc/releases/relic",
+    "source": "hackernews",
+    "score": 15.0,
+    "published_at": "2026-12-18T04:32:10+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50946331",
+    "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+    "url": "https://arxiv.org/abs/2612.26424",
+    "source": "hackernews",
+    "score": 46.0,
+    "published_at": "2026-12-18T02:53:49+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50931799",
+    "title": "Gmail \"Send as\" for third-party accounts is staying",
+    "url": "https://support.google.com/mail/answer/17101213?hl=en",
+    "source": "hackernews",
+    "score": 202.0,
+    "published_at": "2026-12-17T06:42:36+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50947359",
+    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "url": "https://github.com/web-casa/divemakeup",
+    "source": "hackernews",
+    "score": 21.0,
+    "published_at": "2026-12-18T05:30:04+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50947153",
+    "title": "The Hacker News community in your city",
+    "url": "https://meet.hn",
+    "source": "hackernews",
+    "score": 96.0,
+    "published_at": "2026-12-18T04:55:30+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:kmf9sr",
     "title": "Enforcing causally-ordered message delivery on the sender’s side",
     "url": "https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/",
@@ -4806,196 +4996,6 @@
     "source": "hackernews",
     "score": 54.0,
     "published_at": "2026-12-13T02:51:43+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50865757",
-    "title": "Ask HN: What are your favorite niche books?",
-    "url": "https://news.ycombinator.com/item?id=50865757",
-    "source": "hackernews",
-    "score": 378.0,
-    "published_at": "2026-12-12T14:19:14+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50872758",
-    "title": "An Agreement with André, and What's Next",
-    "url": "https://rubycentral.org/news/an-agreement-and-whats-next/",
-    "source": "hackernews",
-    "score": 26.0,
-    "published_at": "2026-12-13T04:10:39+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50872481",
-    "title": "SSH-only operating system for the Macintosh SE",
-    "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
-    "source": "hackernews",
-    "score": 38.0,
-    "published_at": "2026-12-13T03:11:46+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50873021",
-    "title": "OriDomi – fold the DOM like paper",
-    "url": "https://oridomi.dmotz.net/",
-    "source": "hackernews",
-    "score": 29.0,
-    "published_at": "2026-12-13T05:05:25+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50873458",
-    "title": "Oxford Handbooks – OUP",
-    "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
-    "source": "hackernews",
-    "score": 14.0,
-    "published_at": "2026-12-13T06:54:47+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50869171",
-    "title": "Cat Petting Simulator",
-    "url": "https://pet-the-cat.pages.dev/",
-    "source": "hackernews",
-    "score": 268.0,
-    "published_at": "2026-12-12T20:19:27+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50871407",
-    "title": "Installing PWA just became way easier",
-    "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-    "source": "hackernews",
-    "score": 172.0,
-    "published_at": "2026-12-13T00:21:40+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50871717",
-    "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-    "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-    "source": "hackernews",
-    "score": 72.0,
-    "published_at": "2026-12-13T01:03:29+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50872883",
-    "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-    "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-    "source": "hackernews",
-    "score": 71.0,
-    "published_at": "2026-12-13T04:34:55+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50870672",
-    "title": "The extended Riemann hypothesis",
-    "url": "https://math.mit.edu/~drew/erh/",
-    "source": "hackernews",
-    "score": 345.0,
-    "published_at": "2026-12-12T22:48:46+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50870018",
-    "title": "I found re-used images in Alzheimer's papers",
-    "url": "https://science.caseyhandmer.com/alzheimers/",
-    "source": "hackernews",
-    "score": 494.0,
-    "published_at": "2026-12-12T21:44:48+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50873078",
-    "title": "Memory safe C and C++, checked at compile time",
-    "url": "https://safe-c-project.github.io/",
-    "source": "hackernews",
-    "score": 93.0,
-    "published_at": "2026-12-13T05:21:47+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:gfldx6",
-    "title": "How I compute: an opinionated nerd post for computer nerds",
-    "url": "https://carette.xyz/posts/how_do_i_compute/",
-    "source": "lobsters",
-    "score": 1.0,
-    "published_at": "2026-12-12T12:42:51.087-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:rqretg",
-    "title": "Advent of NT 4",
-    "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
-    "source": "lobsters",
-    "score": 1.0,
-    "published_at": "2026-12-12T13:49:52.730-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:cbgc4k",
-    "title": "WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?",
-    "url": "https://joshua.hu/chatgpt-fail-loading-firefox",
-    "source": "lobsters",
-    "score": 3.0,
-    "published_at": "2026-12-12T05:35:03.066-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:yatl0h",
-    "title": "A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm",
-    "url": "https://eprint.iacr.org/2026/3187",
-    "source": "lobsters",
-    "score": 14.0,
-    "published_at": "2026-12-11T18:24:54.716-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:lzmmd7",
-    "title": "There are two kinds of theorems",
-    "url": "https://blog.plover.com/math/two-kinds-of-theorems.html",
-    "source": "lobsters",
-    "score": 2.0,
-    "published_at": "2026-12-12T12:36:46.619-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:6cvngk",
-    "title": "We can do better than realloc",
-    "url": "https://belkadan.com/blog/2026/12/realloc/",
-    "source": "lobsters",
-    "score": 2.0,
-    "published_at": "2026-12-12T13:18:59.650-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:3uabp6",
-    "title": "An offline computer fed through a webcam data diode",
-    "url": "https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html",
-    "source": "lobsters",
-    "score": 4.0,
-    "published_at": "2026-12-12T11:39:19.969-06:00",
     "summary": "",
     "key_points": []
   }
