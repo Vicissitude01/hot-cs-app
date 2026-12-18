@@ -1,5 +1,205 @@
 [
   {
+    "id": "lobsters:tftalh",
+    "title": "Advancing CATALINK: A verifiable, secure crisis communications system",
+    "url": "https://tweedegolf.nl/en/blog/244/advancing-catalink-a-verifiable-secure-crisis-communications-system/",
+    "source": "lobsters",
+    "score": 5.0,
+    "published_at": "2026-12-18T07:25:10.852-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:irw4qu",
+    "title": "Git prepares for its 3.0 release",
+    "url": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/",
+    "source": "lobsters",
+    "score": 2.0,
+    "published_at": "2026-12-18T11:15:24.848-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:oazf8s",
+    "title": "With Zen 6, AMD remains the memory-level parallelism champion",
+    "url": "https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion/",
+    "source": "lobsters",
+    "score": 14.0,
+    "published_at": "2026-12-18T02:12:37.875-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:rdx7ps",
+    "title": "What are you doing this weekend?",
+    "url": "https://lobste.rs/s/rdx7ps",
+    "source": "lobsters",
+    "score": 9.0,
+    "published_at": "2026-12-18T07:14:33.331-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:iqgmqg",
+    "title": "The irony behind Anna's Archive shutdown",
+    "url": "https://carette.xyz/posts/money_vs_justice/",
+    "source": "lobsters",
+    "score": 71.0,
+    "published_at": "2026-12-18T07:50:31.976-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50950493",
+    "title": "The irony behind Anna's Archive shutdown",
+    "url": "https://carette.xyz/posts/money_vs_justice/",
+    "source": "hackernews",
+    "score": 232.0,
+    "published_at": "2026-12-18T12:27:33+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50953462",
+    "title": "Gemini Helium",
+    "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+    "source": "hackernews",
+    "score": 44.0,
+    "published_at": "2026-12-18T16:24:46+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50936608",
+    "title": "Surprise find of pristine galaxy promises insights into first star formation",
+    "url": "https://www.mpia.de/news/science/2026-12-pristine-galaxy",
+    "source": "hackernews",
+    "score": 35.0,
+    "published_at": "2026-12-17T14:52:32+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50942995",
+    "title": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
+    "url": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/",
+    "source": "hackernews",
+    "score": 46.0,
+    "published_at": "2026-12-17T21:25:56+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50954030",
+    "title": "Ask HN: What is the point of LICENCE in AI age?",
+    "url": "https://news.ycombinator.com/item?id=50954030",
+    "source": "hackernews",
+    "score": 31.0,
+    "published_at": "2026-12-18T16:59:32+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50951473",
+    "title": "Using Apple's foundation models in Wolfram Language sessions",
+    "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+    "source": "hackernews",
+    "score": 60.0,
+    "published_at": "2026-12-18T13:52:56+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50952346",
+    "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+    "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+    "source": "hackernews",
+    "score": 44.0,
+    "published_at": "2026-12-18T14:57:47+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50951802",
+    "title": "The Future of Libjpeg-Turbo",
+    "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+    "source": "hackernews",
+    "score": 101.0,
+    "published_at": "2026-12-18T14:18:32+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50953345",
+    "title": "Anthropic's Rattle Language",
+    "url": "https://github.com/anthropics/rattle",
+    "source": "hackernews",
+    "score": 244.0,
+    "published_at": "2026-12-18T16:15:01+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50951711",
+    "title": "Contabo got pwned. How bad is it? They'd like to know too",
+    "url": "https://chalmovsky.com/posts/contabo",
+    "source": "hackernews",
+    "score": 215.0,
+    "published_at": "2026-12-18T14:10:45+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50954298",
+    "title": "An attack with explosive drones in Colombia on Tuesday left more than 50 injured",
+    "url": "https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/",
+    "source": "hackernews",
+    "score": 41.0,
+    "published_at": "2026-12-18T17:14:45+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50953587",
+    "title": "Gemini Helium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "source": "hackernews",
+    "score": 267.0,
+    "published_at": "2026-12-18T16:33:12+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50953208",
+    "title": "GPT‑Live‑1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "source": "hackernews",
+    "score": 215.0,
+    "published_at": "2026-12-18T16:04:39+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50955002",
+    "title": "Anna's Archive Torrent Swarm Triage",
+    "url": "https://project-elyx.github.io/ATor/",
+    "source": "hackernews",
+    "score": 49.0,
+    "published_at": "2026-12-18T18:06:01+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50951237",
+    "title": "Long Live Anna's Archive",
+    "url": "https://murugappan.com/long-live-annas-archive/",
+    "source": "hackernews",
+    "score": 813.0,
+    "published_at": "2026-12-18T13:33:32+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:fqd4br",
     "title": "Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong",
     "url": "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
@@ -4796,206 +4996,6 @@
     "source": "hackernews",
     "score": 1.0,
     "published_at": "2026-12-13T21:00:31+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50872748",
-    "title": "A guide through civil court for people who show up alone",
-    "url": "https://free.law/justice-initiatives/litigant-portal/",
-    "source": "hackernews",
-    "score": 73.0,
-    "published_at": "2026-12-13T04:08:35+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50869724",
-    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-    "source": "hackernews",
-    "score": 366.0,
-    "published_at": "2026-12-12T21:18:38+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50853917",
-    "title": "The first week of 23/5 overnight trading",
-    "url": "https://massive.com/blog/inside-the-first-week-of-23-5-overnight-trading",
-    "source": "hackernews",
-    "score": 23.0,
-    "published_at": "2026-12-11T14:56:38+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50879862",
-    "title": "AI is writing the equivalent of the public internet every 15 days",
-    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-    "source": "hackernews",
-    "score": 303.0,
-    "published_at": "2026-12-13T19:06:06+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50876802",
-    "title": "First steps on a new server",
-    "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-    "source": "hackernews",
-    "score": 363.0,
-    "published_at": "2026-12-13T14:28:14+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50879762",
-    "title": "Google Fi adds Verizon as a second 5G network",
-    "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-    "source": "hackernews",
-    "score": 145.0,
-    "published_at": "2026-12-13T18:56:23+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50839932",
-    "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-    "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-    "source": "hackernews",
-    "score": 193.0,
-    "published_at": "2026-12-10T15:54:36+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50851402",
-    "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-    "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-    "source": "hackernews",
-    "score": 51.0,
-    "published_at": "2026-12-11T11:08:44+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50881180",
-    "title": "Native macOS on OnePlus Pad 2 Pro",
-    "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-    "source": "hackernews",
-    "score": 78.0,
-    "published_at": "2026-12-13T21:00:41+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50880426",
-    "title": "Ask HN: What are you working on? (December 2026)",
-    "url": "https://news.ycombinator.com/item?id=50880426",
-    "source": "hackernews",
-    "score": 122.0,
-    "published_at": "2026-12-13T19:58:37+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50880229",
-    "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-    "url": "https://gravitylinux.org/blog/m4-release/",
-    "source": "hackernews",
-    "score": 290.0,
-    "published_at": "2026-12-13T19:39:58+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:qaesxs",
-    "title": "A Proof Annotation Language for C#",
-    "url": "https://risemsr.github.io/blog/2026-12-12-palcs/",
-    "source": "lobsters",
-    "score": 3.0,
-    "published_at": "2026-12-12T17:11:01.289-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:enevyf",
-    "title": "SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers",
-    "url": "https://subjective.work/blog/saenguine/en.html",
-    "source": "lobsters",
-    "score": 3.0,
-    "published_at": "2026-12-12T17:29:40.418-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:kyod9r",
-    "title": "microecta: A lightweight library for enumerative program synthesis",
-    "url": "https://www.linkedin.com/posts/tritlo_haskell-programsynthesis-functionalprogramming-share-7470176258899841025-FBz1/",
-    "source": "lobsters",
-    "score": 4.0,
-    "published_at": "2026-12-12T15:53:13.314-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:jcu79h",
-    "title": "oss-security - MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more",
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-    "source": "lobsters",
-    "score": 2.0,
-    "published_at": "2026-12-13T01:51:39.707-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:uw6jqr",
-    "title": "Stop the STOP CSAM Act",
-    "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-    "source": "lobsters",
-    "score": 7.0,
-    "published_at": "2026-12-12T23:20:19.172-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:sc7ltz",
-    "title": "JXL Art Gallery – JPEG XL",
-    "url": "https://jpegxl.info/art/",
-    "source": "lobsters",
-    "score": 27.0,
-    "published_at": "2026-12-12T15:08:58.419-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264224",
-    "title": "这算规训吗",
-    "url": "https://www.v2ex.com/t/1264224",
-    "source": "v2ex",
-    "score": 38.0,
-    "published_at": "2026-12-13T00:41:47+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264164",
-    "title": "[开源自荐] NexusMail：macOS 和 iOS 原生邮箱客户端，邮件验证码自动复制、一键填入，支持 Apple 原生消息通道（APNs）",
-    "url": "https://www.v2ex.com/t/1264164",
-    "source": "v2ex",
-    "score": 38.0,
-    "published_at": "2026-12-12T12:34:08+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264143",
-    "title": "突发！Gemini 更新支持地区名单，中国大陆赫然在列！",
-    "url": "https://www.v2ex.com/t/1264143",
-    "source": "v2ex",
-    "score": 40.0,
-    "published_at": "2026-12-12T10:28:12+00:00",
     "summary": "",
     "key_points": []
   }
