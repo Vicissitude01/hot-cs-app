@@ -1,5 +1,185 @@
 [
   {
+    "id": "lobsters:efikb7",
+    "title": "The path from code to assistive technology",
+    "url": "https://lastcallmedia.com/blog/path-code-assistive-technology",
+    "source": "lobsters",
+    "score": 1.0,
+    "published_at": "2026-12-18T15:46:58.625-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:0xbxai",
+    "title": "Ultra-Portable Data Center: Part Three",
+    "url": "https://xn--gckvb8fzb.com/ultra-portable-data-center-part-three/",
+    "source": "lobsters",
+    "score": 1.0,
+    "published_at": "2026-12-18T16:11:08.382-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:dwawx9",
+    "title": "It took me 13 years to build a successor to Excel VBA",
+    "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+    "source": "lobsters",
+    "score": 2.0,
+    "published_at": "2026-12-18T15:14:25.742-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50920672",
+    "title": "Faster Monte Carlo with Rust's Algebraic Floats",
+    "url": "https://manualmeida.dev/articles/faster-monte-carlo-rust-algebraic/",
+    "source": "hackernews",
+    "score": 11.0,
+    "published_at": "2026-12-16T15:02:11+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50953555",
+    "title": "Ask HN: Intentional Typos on HN?",
+    "url": "https://news.ycombinator.com/item?id=50953555",
+    "source": "hackernews",
+    "score": 35.0,
+    "published_at": "2026-12-18T16:31:04+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50957129",
+    "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+    "url": "https://subjective.work/blog/piskuit/en.html",
+    "source": "hackernews",
+    "score": 7.0,
+    "published_at": "2026-12-18T20:51:03+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50957468",
+    "title": "Muse Glimmer 1.5",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "source": "hackernews",
+    "score": 16.0,
+    "published_at": "2026-12-18T21:21:31+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50955630",
+    "title": "M 7.1 – East of Hokkaido, Japan",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+    "source": "hackernews",
+    "score": 132.0,
+    "published_at": "2026-12-18T18:48:12+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50953837",
+    "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+    "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+    "source": "hackernews",
+    "score": 56.0,
+    "published_at": "2026-12-18T16:48:29+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50957659",
+    "title": "The Issue with Nvidia No One Is Talking About",
+    "url": "https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking",
+    "source": "hackernews",
+    "score": 22.0,
+    "published_at": "2026-12-18T21:36:10+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50903730",
+    "title": "I Love APL and Tacit Programming [video]",
+    "url": "https://www.youtube.com/watch?v=qE5JRyqj7Ck",
+    "source": "hackernews",
+    "score": 21.0,
+    "published_at": "2026-12-15T12:00:26+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50955223",
+    "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+    "source": "hackernews",
+    "score": 261.0,
+    "published_at": "2026-12-18T18:20:59+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50957554",
+    "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+    "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+    "source": "hackernews",
+    "score": 96.0,
+    "published_at": "2026-12-18T21:27:37+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50954980",
+    "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+    "url": "https://github.com/emberian/swarmholler",
+    "source": "hackernews",
+    "score": 146.0,
+    "published_at": "2026-12-18T18:04:36+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50957123",
+    "title": "New versions of CockroachDB are going to be closed source",
+    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+    "source": "hackernews",
+    "score": 87.0,
+    "published_at": "2026-12-18T20:50:26+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50957517",
+    "title": "Muse Glimmer 30B",
+    "url": "https://dev.meta.ai/models/muse-glimmer",
+    "source": "hackernews",
+    "score": 60.0,
+    "published_at": "2026-12-18T21:24:54+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50956530",
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "source": "hackernews",
+    "score": 123.0,
+    "published_at": "2026-12-18T19:57:18+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50957204",
+    "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+    "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+    "source": "hackernews",
+    "score": 78.0,
+    "published_at": "2026-12-18T20:56:56+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:tftalh",
     "title": "Advancing CATALINK: A verifiable, secure crisis communications system",
     "url": "https://tweedegolf.nl/en/blog/244/advancing-catalink-a-verifiable-secure-crisis-communications-system/",
@@ -4816,186 +4996,6 @@
     "source": "github-trending",
     "score": 50.0,
     "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50839509",
-    "title": "Lap: A Lisp Assembly Program for x86-64",
-    "url": "http://funcall.blogspot.com/2026/12/lap-lisp-assembly-program.html",
-    "source": "hackernews",
-    "score": 82.0,
-    "published_at": "2026-12-10T15:28:41+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50881179",
-    "title": "OpenDNS Service Unavailable to Users in Belgium",
-    "url": "https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519",
-    "source": "hackernews",
-    "score": 15.0,
-    "published_at": "2026-12-13T21:00:34+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50810823",
-    "title": "TldrTLS: TLS in Plain English",
-    "url": "https://tldrtls.com/",
-    "source": "hackernews",
-    "score": 18.0,
-    "published_at": "2026-12-08T16:54:49+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50812187",
-    "title": "An FSK radio on a tiny open-source chip",
-    "url": "https://zerotoasiccourse.com/fsk-radio/",
-    "source": "hackernews",
-    "score": 56.0,
-    "published_at": "2026-12-08T18:20:46+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50880412",
-    "title": "Global Azure Outage",
-    "url": "https://azure.status.microsoft/en-us/status",
-    "source": "hackernews",
-    "score": 143.0,
-    "published_at": "2026-12-13T19:57:19+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50878383",
-    "title": "A Language for Nobody",
-    "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
-    "source": "hackernews",
-    "score": 62.0,
-    "published_at": "2026-12-13T16:38:05+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50874752",
-    "title": "Disappearing White Christmas",
-    "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-    "source": "hackernews",
-    "score": 378.0,
-    "published_at": "2026-12-13T10:33:27+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50872677",
-    "title": "Opus and Sonnet keep breaking written rules in skills",
-    "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
-    "source": "hackernews",
-    "score": 81.0,
-    "published_at": "2026-12-13T03:53:26+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50875205",
-    "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
-    "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-    "source": "hackernews",
-    "score": 239.0,
-    "published_at": "2026-12-13T11:30:43+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50882876",
-    "title": "Why I Am Leaving Canonical",
-    "url": "https://vurt.org/articles/leaving-canonical/",
-    "source": "hackernews",
-    "score": 4.0,
-    "published_at": "2026-12-13T23:31:19+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50880582",
-    "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
-    "url": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
-    "source": "hackernews",
-    "score": 58.0,
-    "published_at": "2026-12-13T20:14:45+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50872798",
-    "title": "Ask HN: What are you optimistic about?",
-    "url": "https://news.ycombinator.com/item?id=50872798",
-    "source": "hackernews",
-    "score": 587.0,
-    "published_at": "2026-12-13T04:16:47+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50876782",
-    "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-    "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-    "source": "hackernews",
-    "score": 234.0,
-    "published_at": "2026-12-13T14:26:20+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50877748",
-    "title": "Rust Needs to Decentralize",
-    "url": "https://jyn.dev/rust-needs-to-decentralize/",
-    "source": "hackernews",
-    "score": 152.0,
-    "published_at": "2026-12-13T15:46:35+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50876124",
-    "title": "Ask HN: Best podcasts of 2026?",
-    "url": "https://news.ycombinator.com/item?id=50876124",
-    "source": "hackernews",
-    "score": 167.0,
-    "published_at": "2026-12-13T13:22:22+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50879699",
-    "title": "Consider the Lobster (2004) [pdf]",
-    "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
-    "source": "hackernews",
-    "score": 103.0,
-    "published_at": "2026-12-13T18:50:14+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50876644",
-    "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-    "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-    "source": "hackernews",
-    "score": 282.0,
-    "published_at": "2026-12-13T14:14:38+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50881178",
-    "title": "Bild AI (YC W25) Is a Founding Product Engineer",
-    "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
-    "source": "hackernews",
-    "score": 1.0,
-    "published_at": "2026-12-13T21:00:31+00:00",
     "summary": "",
     "key_points": []
   }
