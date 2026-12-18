@@ -1,5 +1,165 @@
 [
   {
+    "id": "lobsters:kmf9sr",
+    "title": "Enforcing causally-ordered message delivery on the sender’s side",
+    "url": "https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/",
+    "source": "lobsters",
+    "score": 1.0,
+    "published_at": "2026-12-17T17:59:52.189-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:qfliod",
+    "title": "macOS securityd hands the System keychain master key to any process",
+    "url": "https://seriot.ch/security/macos_securityd_system.html",
+    "source": "lobsters",
+    "score": 3.0,
+    "published_at": "2026-12-17T16:02:08.841-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:svsxo4",
+    "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
+    "url": "https://go.dev/blog/go-256ecc-pqc",
+    "source": "lobsters",
+    "score": 3.0,
+    "published_at": "2026-12-17T16:39:30.187-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:exmgsj",
+    "title": "Advent of Kludge",
+    "url": "https://aoeu.us/advent-of-kludge/",
+    "source": "lobsters",
+    "score": 4.0,
+    "published_at": "2026-12-17T15:36:31.709-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:u1kntt",
+    "title": "Renovate celebrates its 10th anniversary",
+    "url": "https://www.mend.io/blog/mend-renovate-10th-anniversary/",
+    "source": "lobsters",
+    "score": 2.0,
+    "published_at": "2026-12-17T16:54:07.338-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:fwhrhu",
+    "title": "5 years and 100Gb of offline web browsing",
+    "url": "https://ploum.net/2026-12-17-5years-offpunk.html",
+    "source": "lobsters",
+    "score": 5.0,
+    "published_at": "2026-12-17T16:07:05.824-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:q7ksw3",
+    "title": "Offpunk, an offline-first command-line browser",
+    "url": "https://offpunk.net/index.html",
+    "source": "lobsters",
+    "score": 11.0,
+    "published_at": "2026-12-17T14:06:27.244-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1265434",
+    "title": "我是大嘴，把你电脑中不需要的文件交给我！",
+    "url": "https://www.v2ex.com/t/1265434",
+    "source": "v2ex",
+    "score": 94.0,
+    "published_at": "2026-12-17T05:16:50+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7719435503519416335",
+    "title": "4.3MB两个小模型, 浏览器里认车牌, 不用服务器",
+    "url": "https://juejin.cn/post/7719435503519416335",
+    "source": "juejin",
+    "score": 0.19195166,
+    "published_at": "2026-12-16T02:18:30+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50945211",
+    "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
+    "url": "https://github.com/12123124/0prompt",
+    "source": "hackernews",
+    "score": 4.0,
+    "published_at": "2026-12-18T00:26:19+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50945268",
+    "title": "Π1: Expanding the Horizon of Physical Autonomy",
+    "url": "https://www.pi.website/blog/pi1",
+    "source": "hackernews",
+    "score": 4.0,
+    "published_at": "2026-12-18T00:32:18+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50943885",
+    "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+    "url": "https://lukstei.com/dsh-plugins/",
+    "source": "hackernews",
+    "score": 25.0,
+    "published_at": "2026-12-17T22:30:17+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50944080",
+    "title": "Pangram Bounty Claimed",
+    "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+    "source": "hackernews",
+    "score": 148.0,
+    "published_at": "2026-12-17T22:46:08+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50944081",
+    "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+    "url": "https://github.com/FedNazar/KittenRed",
+    "source": "hackernews",
+    "score": 33.0,
+    "published_at": "2026-12-17T22:46:15+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50942178",
+    "title": "Magnolia, a free post-quantum CA operated in Europe",
+    "url": "https://blog.magnolia-ca.eu/hello/",
+    "source": "hackernews",
+    "score": 143.0,
+    "published_at": "2026-12-17T20:30:57+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50945279",
+    "title": "Mathocalypse Tracker",
+    "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+    "source": "hackernews",
+    "score": 15.0,
+    "published_at": "2026-12-18T00:33:39+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:6hs1qz",
     "title": "Rendering mermaid diagrams with Lustre",
     "url": "https://blog.kacaii.dev/3n46vsd6u3k2t",
@@ -4836,166 +4996,6 @@
     "source": "lobsters",
     "score": 4.0,
     "published_at": "2026-12-12T11:39:19.969-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:afw8j0",
-    "title": "Software archaeology: a hard-coded check for Hyperterminal in WinExec",
-    "url": "http://joxeankoret.com/posts/the-winexec-hyperterminal-mystery/",
-    "source": "lobsters",
-    "score": 6.0,
-    "published_at": "2026-12-12T08:54:26.968-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:nfy9ny",
-    "title": "L4 In Small Pieces",
-    "url": "https://tk.inc/blog/l4-in-small-pieces/",
-    "source": "lobsters",
-    "score": 29.0,
-    "published_at": "2026-12-11T20:02:12.975-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:ocmtxq",
-    "title": "EmacsConf 2026",
-    "url": "https://www.emacsconf.org/2026/",
-    "source": "lobsters",
-    "score": 5.0,
-    "published_at": "2026-12-12T12:35:58.596-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:yopuze",
-    "title": "Reminder: London meetup tomorrow at 1pm",
-    "url": "https://lobste.rs/s/yopuze",
-    "source": "lobsters",
-    "score": 13.0,
-    "published_at": "2026-12-12T06:15:52.607-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:3pawso",
-    "title": "Common Lisp data structures",
-    "url": "https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/",
-    "source": "lobsters",
-    "score": 8.0,
-    "published_at": "2026-12-12T07:26:46.104-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:ya5mq2",
-    "title": "Miser: an economical Common Lisp",
-    "url": "https://www.stylewarning.com/posts/miser/",
-    "source": "lobsters",
-    "score": 10.0,
-    "published_at": "2026-12-12T11:16:35.583-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:z9qzw8",
-    "title": "Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond",
-    "url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
-    "source": "lobsters",
-    "score": 20.0,
-    "published_at": "2026-12-12T03:20:25.918-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264176",
-    "title": "大陆如何入金到港卡损耗最小？",
-    "url": "https://www.v2ex.com/t/1264176",
-    "source": "v2ex",
-    "score": 36.0,
-    "published_at": "2026-12-12T13:08:06+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264056",
-    "title": "[友提] 这次 6.3 发布还附带送一次重置",
-    "url": "https://www.v2ex.com/t/1264056",
-    "source": "v2ex",
-    "score": 40.0,
-    "published_at": "2026-12-12T01:29:53+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264068",
-    "title": "想在家架一个机房式服务器，朋友们有推荐的型号吗，要安静的",
-    "url": "https://www.v2ex.com/t/1264068",
-    "source": "v2ex",
-    "score": 42.0,
-    "published_at": "2026-12-12T02:34:10+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264062",
-    "title": "GPT-6.3 Astra 到底咋样啊",
-    "url": "https://www.v2ex.com/t/1264062",
-    "source": "v2ex",
-    "score": 52.0,
-    "published_at": "2026-12-12T01:57:52+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264095",
-    "title": "从我被喝茶 到闲鱼正式不允许境外 AI 服务 还不到一周",
-    "url": "https://www.v2ex.com/t/1264095",
-    "source": "v2ex",
-    "score": 58.0,
-    "published_at": "2026-12-12T04:52:36+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264097",
-    "title": "没有人觉得“数字游民”这个概念本身很骗局吗",
-    "url": "https://www.v2ex.com/t/1264097",
-    "source": "v2ex",
-    "score": 62.0,
-    "published_at": "2026-12-12T05:08:23+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264108",
-    "title": "GPT-6.3 Astra 这一波 直接真正拉开了与国模的差距",
-    "url": "https://www.v2ex.com/t/1264108",
-    "source": "v2ex",
-    "score": 92.0,
-    "published_at": "2026-12-12T06:31:16+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264131",
-    "title": "看看你的咪咪，想看谁就发给谁。",
-    "url": "https://www.v2ex.com/t/1264131",
-    "source": "v2ex",
-    "score": 92.0,
-    "published_at": "2026-12-12T09:08:14+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264100",
-    "title": "何去，何从",
-    "url": "https://www.v2ex.com/t/1264100",
-    "source": "v2ex",
-    "score": 160.0,
-    "published_at": "2026-12-12T05:28:20+00:00",
     "summary": "",
     "key_points": []
   }
