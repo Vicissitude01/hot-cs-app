@@ -1,5 +1,225 @@
 [
   {
+    "id": "lobsters:3miz8j",
+    "title": "Nitrokey is now  FIDO Level 2 certified",
+    "url": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
+    "source": "lobsters",
+    "score": 2.0,
+    "published_at": "2026-12-19T15:14:39.370-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:0tsgpr",
+    "title": "Deploying a payphone on a tiny Pacific Island for fun and zero profit",
+    "url": "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/",
+    "source": "lobsters",
+    "score": 5.0,
+    "published_at": "2026-12-19T13:15:33.259-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1265912",
+    "title": "AlDente 限制充电上限，在 2026 是否仍然有使用价值",
+    "url": "https://www.v2ex.com/t/1265912",
+    "source": "v2ex",
+    "score": 42.0,
+    "published_at": "2026-12-19T07:41:08+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "github-trending:mattpocock/skills",
+    "title": "skills",
+    "url": "https://github.com/mattpocock/skills",
+    "source": "github-trending",
+    "score": 50.0,
+    "published_at": "",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50966500",
+    "title": "Linux in the Land of LLMs [video]",
+    "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+    "source": "hackernews",
+    "score": 28.0,
+    "published_at": "2026-12-19T16:08:32+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50920046",
+    "title": "The Shoebox Mindset",
+    "url": "https://brennan.day/the-shoebox-mindset/",
+    "source": "hackernews",
+    "score": 25.0,
+    "published_at": "2026-12-16T14:20:15+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50968279",
+    "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+    "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+    "source": "hackernews",
+    "score": 113.0,
+    "published_at": "2026-12-19T18:23:30+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50936463",
+    "title": "HTC, the Haskell Typechecker",
+    "url": "https://artingh.com/posts/introducing-htc/index.html",
+    "source": "hackernews",
+    "score": 10.0,
+    "published_at": "2026-12-17T14:43:31+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50967415",
+    "title": "Precision Clock XL",
+    "url": "https://mitxela.com/projects/precision_clock_xl",
+    "source": "hackernews",
+    "score": 10.0,
+    "published_at": "2026-12-19T17:15:26+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50969015",
+    "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+    "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+    "source": "hackernews",
+    "score": 77.0,
+    "published_at": "2026-12-19T19:26:41+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50950740",
+    "title": "The Resurrection of StaLIn",
+    "url": "http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt",
+    "source": "hackernews",
+    "score": 11.0,
+    "published_at": "2026-12-18T12:51:37+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50957838",
+    "title": "Show HN: Assert – A new way to review software",
+    "url": "https://news.ycombinator.com/item?id=50957838",
+    "source": "hackernews",
+    "score": 11.0,
+    "published_at": "2026-12-18T21:51:21+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50958165",
+    "title": "Digital Watercolors Postcards",
+    "url": "https://postcards.olup.me/windward-point",
+    "source": "hackernews",
+    "score": 13.0,
+    "published_at": "2026-12-18T22:19:41+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50968901",
+    "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+    "url": "https://news.ycombinator.com/item?id=50968901",
+    "source": "hackernews",
+    "score": 192.0,
+    "published_at": "2026-12-19T19:18:21+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50951469",
+    "title": "Notes from atop the A.I. summit",
+    "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+    "source": "hackernews",
+    "score": 16.0,
+    "published_at": "2026-12-18T13:52:39+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50908720",
+    "title": "The law of leaky abstractions (2002)",
+    "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
+    "source": "hackernews",
+    "score": 55.0,
+    "published_at": "2026-12-15T18:30:12+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50945868",
+    "title": "FLAME: Modified LAME MP3 encoder",
+    "url": "https://github.com/marcoarment/flame",
+    "source": "hackernews",
+    "score": 18.0,
+    "published_at": "2026-12-18T01:47:45+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50965782",
+    "title": "1Password to stop using Linux devices after fake job interview led to breach",
+    "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+    "source": "hackernews",
+    "score": 177.0,
+    "published_at": "2026-12-19T15:15:45+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50961166",
+    "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+    "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+    "source": "hackernews",
+    "score": 36.0,
+    "published_at": "2026-12-19T03:48:35+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50955613",
+    "title": "City Wikis could make the internet kinda fun again",
+    "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+    "source": "hackernews",
+    "score": 25.0,
+    "published_at": "2026-12-18T18:47:10+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50965110",
+    "title": "What code looks like when you're blind",
+    "url": "https://quin.fyi/posts/what-code-looks-like.html",
+    "source": "hackernews",
+    "score": 44.0,
+    "published_at": "2026-12-19T14:10:05+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50968353",
+    "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+    "url": "https://news.ycombinator.com/item?id=50968353",
+    "source": "hackernews",
+    "score": 650.0,
+    "published_at": "2026-12-19T18:29:30+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:gigi1h",
     "title": "SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry",
     "url": "https://arxiv.org/abs/2612.22869",
@@ -4776,226 +4996,6 @@
     "source": "lobsters",
     "score": 9.0,
     "published_at": "2026-12-15T03:23:00.552-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:eyhqyo",
-    "title": "RFD 801 Technical Review at Oxide",
-    "url": "https://rfd.shared.oxide.computer/rfd/0801",
-    "source": "lobsters",
-    "score": 32.0,
-    "published_at": "2026-12-14T14:18:12.796-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:5ma13f",
-    "title": "Haiku Activity & Contract Report, November 2026",
-    "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/",
-    "source": "lobsters",
-    "score": 26.0,
-    "published_at": "2026-12-14T17:59:53.362-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:wmzyo6",
-    "title": "The Apparent End Of The Road For Oracle VirtualBox",
-    "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
-    "source": "lobsters",
-    "score": 39.0,
-    "published_at": "2026-12-14T22:13:52.135-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:3dxee8",
-    "title": "Go Contributions in the LLM Era",
-    "url": "https://go.dev/blog/llm-era",
-    "source": "lobsters",
-    "score": 54.0,
-    "published_at": "2026-12-14T20:56:49.280-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264795",
-    "title": "感觉人生没什么新鲜的事物",
-    "url": "https://www.v2ex.com/t/1264795",
-    "source": "v2ex",
-    "score": 108.0,
-    "published_at": "2026-12-15T03:49:22+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264741",
-    "title": "老铁们，早上骑自行车被开门杀了",
-    "url": "https://www.v2ex.com/t/1264741",
-    "source": "v2ex",
-    "score": 124.0,
-    "published_at": "2026-12-15T01:52:52+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264779",
-    "title": "临近年末突然被约谈了，被卡在试用期最后一个月，求助，要找律师么？",
-    "url": "https://www.v2ex.com/t/1264779",
-    "source": "v2ex",
-    "score": 134.0,
-    "published_at": "2026-12-15T03:16:27+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264768",
-    "title": "AI 时代已经没有人关注软件质量了吗？",
-    "url": "https://www.v2ex.com/t/1264768",
-    "source": "v2ex",
-    "score": 138.0,
-    "published_at": "2026-12-15T03:00:13+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264752",
-    "title": "我在杭州吃过的 32 家最好吃的店",
-    "url": "https://www.v2ex.com/t/1264752",
-    "source": "v2ex",
-    "score": 156.0,
-    "published_at": "2026-12-15T02:11:27+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264800",
-    "title": "上架 deepseek-v4.1-flash-1214，送 ¥10 测试，全天闲时价",
-    "url": "https://www.v2ex.com/t/1264800",
-    "source": "v2ex",
-    "score": 166.0,
-    "published_at": "2026-12-15T03:56:24+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264729",
-    "title": "AI 时代，人人都觉得自己行了感想",
-    "url": "https://www.v2ex.com/t/1264729",
-    "source": "v2ex",
-    "score": 210.0,
-    "published_at": "2026-12-15T01:20:55+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264727",
-    "title": "银河定投纳指和买红利低波 ETF 的神，抽鼠标迈从 A7 V3 Pro",
-    "url": "https://www.v2ex.com/t/1264727",
-    "source": "v2ex",
-    "score": 258.0,
-    "published_at": "2026-12-15T01:13:29+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264726",
-    "title": "家主要购买烘干机，钱不多但是很让人生气啊",
-    "url": "https://www.v2ex.com/t/1264726",
-    "source": "v2ex",
-    "score": 304.0,
-    "published_at": "2026-12-15T01:08:54+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264744",
-    "title": "又见食品安全问题",
-    "url": "https://www.v2ex.com/t/1264744",
-    "source": "v2ex",
-    "score": 326.0,
-    "published_at": "2026-12-15T01:58:13+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7718056763594375231",
-    "title": "我把 13 个 AI 客户端和 31 家模型，塞进了一个 9.9 MB 的 Go 二进制",
-    "url": "https://juejin.cn/post/7718056763594375231",
-    "source": "juejin",
-    "score": 0.09517258,
-    "published_at": "2026-12-13T04:17:12+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7719149243932852233",
-    "title": "别再给 AI Agent 安排产品经理、技术总监和程序员了",
-    "url": "https://juejin.cn/post/7719149243932852233",
-    "source": "juejin",
-    "score": 3.05542878,
-    "published_at": "2026-12-15T06:48:55+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7718594541162446891",
-    "title": "Kotlin 2.5.0：Swift Export 进入 Beta，Kotlin 与 Swift 终于可以这样协作了",
-    "url": "https://juejin.cn/post/7718594541162446891",
-    "source": "juejin",
-    "score": 0.19555627,
-    "published_at": "2026-12-13T13:27:29+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7719064515811295283",
-    "title": "开源项目|给 DeepSeek Harness 加一个创作工作台和一个精选插件面板",
-    "url": "https://juejin.cn/post/7719064515811295283",
-    "source": "juejin",
-    "score": 1.17500938,
-    "published_at": "2026-12-15T00:59:10+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7718794527990693926",
-    "title": "2026 JueJinXLab 年度大会｜AI 带来的新生意，12·26 深圳见",
-    "url": "https://juejin.cn/post/7718794527990693926",
-    "source": "juejin",
-    "score": 0.42364701,
-    "published_at": "2026-12-14T07:10:11+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7718214018808774666",
-    "title": "AI 都能写代码了，我们真的还需要自己敲、还需要学那一大堆技术吗？",
-    "url": "https://juejin.cn/post/7718214018808774666",
-    "source": "juejin",
-    "score": 0.18922884,
-    "published_at": "2026-12-12T13:17:12+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7718388156839968819",
-    "title": "AI 都快把软件做成白菜价了，为什么还有人愿意花钱买软件？",
-    "url": "https://juejin.cn/post/7718388156839968819",
-    "source": "juejin",
-    "score": 0.27373579,
-    "published_at": "2026-12-13T16:20:17+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7719030146166669339",
-    "title": "Tibo说的对，GPT6.3Astra建模真强！",
-    "url": "https://juejin.cn/post/7719030146166669339",
-    "source": "juejin",
-    "score": 0.71520479,
-    "published_at": "2026-12-14T14:47:25+00:00",
     "summary": "",
     "key_points": []
   }
