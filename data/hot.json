@@ -1,5 +1,195 @@
 [
   {
+    "id": "lobsters:vm4z4s",
+    "title": "byhand.website",
+    "url": "https://byhand.website/",
+    "source": "lobsters",
+    "score": 1.0,
+    "published_at": "2026-12-18T18:18:44.826-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:ooq2m6",
+    "title": "The Yugo Programming Language",
+    "url": "https://serjective.org/yugo/",
+    "source": "lobsters",
+    "score": 3.0,
+    "published_at": "2026-12-18T14:39:40.141-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:lyxdyo",
+    "title": "A Cascaded Approach to Duplex Problems",
+    "url": "https://avartha.ai/blog/cascaded-approach-to-duplex/",
+    "source": "lobsters",
+    "score": 1.0,
+    "published_at": "2026-12-18T17:29:52.493-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:tqjdmp",
+    "title": "What code looks like when you're blind",
+    "url": "https://quin.fyi/posts/what-code-looks-like.html",
+    "source": "lobsters",
+    "score": 11.0,
+    "published_at": "2026-12-18T17:15:58.132-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:22yiyc",
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "source": "lobsters",
+    "score": 15.0,
+    "published_at": "2026-12-18T17:19:45.451-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1265693",
+    "title": "野心勃勃的计划，我要做一个全新的移动端操作系统，做华为也没做到的事。",
+    "url": "https://www.v2ex.com/t/1265693",
+    "source": "v2ex",
+    "score": 106.0,
+    "published_at": "2026-12-18T05:36:15+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7719762375968112667",
+    "title": "Node.js手搓本地RAG，看懂检索增强生成完整链路",
+    "url": "https://juejin.cn/post/7719762375968112667",
+    "source": "juejin",
+    "score": 0.14845416,
+    "published_at": "2026-12-16T10:47:18+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7719444319359074342",
+    "title": "Gemini 允许三方接入了，但是没卵用",
+    "url": "https://juejin.cn/post/7719444319359074342",
+    "source": "juejin",
+    "score": 0.15127151,
+    "published_at": "2026-12-16T01:56:34+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7719715292876636194",
+    "title": "万字详解企业级 RAG 系统架构",
+    "url": "https://juejin.cn/post/7719715292876636194",
+    "source": "juejin",
+    "score": 0.17132279,
+    "published_at": "2026-12-16T10:47:17+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7719433322376658982",
+    "title": "一天 6.8 亿 Token，先修 4 处缓存失效",
+    "url": "https://juejin.cn/post/7719433322376658982",
+    "source": "juejin",
+    "score": 0.15716368,
+    "published_at": "2026-12-16T02:14:26+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50931992",
+    "title": "Once a year, millions of marine worms rise from American Samoa's reefs",
+    "url": "https://apnews.com/article/palolo-worms-american-samoa-spawning-coral-reefs-f05c504c7380094f20bb56196aea64a4",
+    "source": "hackernews",
+    "score": 18.0,
+    "published_at": "2026-12-17T07:04:24+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50921806",
+    "title": "DAWG – Generating transformer layers from scratch (interactive paper)",
+    "url": "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
+    "source": "hackernews",
+    "score": 9.0,
+    "published_at": "2026-12-16T16:23:24+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50919657",
+    "title": "Solution for Noita's eye messages puzzle",
+    "url": "https://github.com/Amon0x/noita-eyes",
+    "source": "hackernews",
+    "score": 26.0,
+    "published_at": "2026-12-16T13:52:53+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50957839",
+    "title": "Immich v4.0",
+    "url": "https://immich.app/blog/v4.0.0-release",
+    "source": "hackernews",
+    "score": 152.0,
+    "published_at": "2026-12-18T21:51:46+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50958793",
+    "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+    "url": "https://arxiv.org/abs/2612.14168",
+    "source": "hackernews",
+    "score": 17.0,
+    "published_at": "2026-12-18T23:14:46+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50958326",
+    "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+    "url": "https://arxiv.org/abs/2612.28930",
+    "source": "hackernews",
+    "score": 31.0,
+    "published_at": "2026-12-18T22:32:29+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50956647",
+    "title": "Bongo Cat",
+    "url": "https://bongo.cat/",
+    "source": "hackernews",
+    "score": 130.0,
+    "published_at": "2026-12-18T20:06:49+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50957790",
+    "title": "GTA VI Now Playable at 30 FPS on Linux",
+    "url": "https://portwatch-vi.xyz/",
+    "source": "hackernews",
+    "score": 214.0,
+    "published_at": "2026-12-18T21:47:17+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50958822",
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "source": "hackernews",
+    "score": 210.0,
+    "published_at": "2026-12-18T23:17:24+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:efikb7",
     "title": "The path from code to assistive technology",
     "url": "https://lastcallmedia.com/blog/path-code-assistive-technology",
@@ -4806,196 +4996,6 @@
     "source": "lobsters",
     "score": 17.0,
     "published_at": "2026-12-13T12:41:15.007-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:gt11rp",
-    "title": "Multiple Return Values, Without Boxing",
-    "url": "https://jnkr.tech/blog/unboxed-multiple-returns",
-    "source": "lobsters",
-    "score": 12.0,
-    "published_at": "2026-12-13T07:51:44.673-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:fo3c2p",
-    "title": "And now we are Rust",
-    "url": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
-    "source": "lobsters",
-    "score": 57.0,
-    "published_at": "2026-12-13T02:37:00.928-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264283",
-    "title": "为什么全是讨论 gpt 没有 Claude",
-    "url": "https://www.v2ex.com/t/1264283",
-    "source": "v2ex",
-    "score": 48.0,
-    "published_at": "2026-12-13T06:44:28+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264338",
-    "title": "[首发+送码] Mirror Hub：用手机远程控真机/模拟器，补齐 AI Coding 开发 App 的最后一步验收",
-    "url": "https://www.v2ex.com/t/1264338",
-    "source": "v2ex",
-    "score": 50.0,
-    "published_at": "2026-12-13T12:37:13+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264305",
-    "title": "超好看超好用的「免费」Jellyfin/Emby 播放器",
-    "url": "https://www.v2ex.com/t/1264305",
-    "source": "v2ex",
-    "score": 58.0,
-    "published_at": "2026-12-13T09:28:44+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264317",
-    "title": "学点什么面对以后的生活呢？",
-    "url": "https://www.v2ex.com/t/1264317",
-    "source": "v2ex",
-    "score": 64.0,
-    "published_at": "2026-12-13T10:29:40+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264289",
-    "title": "年初我还在嘲笑用 ai 剪辑视频的人",
-    "url": "https://www.v2ex.com/t/1264289",
-    "source": "v2ex",
-    "score": 78.0,
-    "published_at": "2026-12-13T07:40:04+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1264348",
-    "title": "首选密码管理器？2026",
-    "url": "https://www.v2ex.com/t/1264348",
-    "source": "v2ex",
-    "score": 82.0,
-    "published_at": "2026-12-13T13:07:52+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7718214018808512522",
-    "title": "GPT6.3Astra卖家秀和买家秀完整版！",
-    "url": "https://juejin.cn/post/7718214018808512522",
-    "source": "juejin",
-    "score": 0.22387893,
-    "published_at": "2026-12-12T11:21:14+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7717714933547712546",
-    "title": "47.8K Star 开源 AI 网关 Magpie 实测：多号 Free 额度池化、智能路由与云服务器部署全指南",
-    "url": "https://juejin.cn/post/7717714933547712546",
-    "source": "juejin",
-    "score": 0.12895852,
-    "published_at": "2026-12-11T08:52:30+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7717880615290716195",
-    "title": "Facebook 为什么要弃用 Git？",
-    "url": "https://juejin.cn/post/7717880615290716195",
-    "source": "juejin",
-    "score": 0.12568479,
-    "published_at": "2026-12-11T14:05:30+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7717963403164467250",
-    "title": "我不允许你还不知道：华为每天白送 5 亿 Token，DeepSeek V4.1 Flash 登录就能用",
-    "url": "https://juejin.cn/post/7717963403164467250",
-    "source": "juejin",
-    "score": 0.22451329,
-    "published_at": "2026-12-12T04:11:20+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7718345954395062287",
-    "title": "Codex + 6.3 Astra 干活实在太猛了！",
-    "url": "https://juejin.cn/post/7718345954395062287",
-    "source": "juejin",
-    "score": 1.54857022,
-    "published_at": "2026-12-13T11:59:18+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7718429092378542122",
-    "title": "实时数据同步怎么验新鲜度：看 KFS 目标端的业务水位",
-    "url": "https://juejin.cn/post/7718429092378542122",
-    "source": "juejin",
-    "score": 2.47380698,
-    "published_at": "2026-12-13T12:11:11+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:abhinavxd/libredesk",
-    "title": "libredesk",
-    "url": "https://github.com/abhinavxd/libredesk",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:antoniaci/blackbird",
-    "title": "blackbird",
-    "url": "https://github.com/antoniaci/blackbird",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:shiyu-coder/Kronos",
-    "title": "Kronos",
-    "url": "https://github.com/shiyu-coder/Kronos",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:AlexsJones/llmfit",
-    "title": "llmfit",
-    "url": "https://github.com/AlexsJones/llmfit",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:KeygraphHQ/shannon",
-    "title": "shannon",
-    "url": "https://github.com/KeygraphHQ/shannon",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
     "summary": "",
     "key_points": []
   }
