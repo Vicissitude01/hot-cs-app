@@ -1,5 +1,225 @@
 [
   {
+    "id": "lobsters:gigi1h",
+    "title": "SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry",
+    "url": "https://arxiv.org/abs/2612.22869",
+    "source": "lobsters",
+    "score": 1.0,
+    "published_at": "2026-12-19T08:36:44.422-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:pxroda",
+    "title": "Are we over Electron yet?",
+    "url": "https://areweoverelectronyet.com",
+    "source": "lobsters",
+    "score": 1.0,
+    "published_at": "2026-12-19T11:56:52.295-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:bc8opq",
+    "title": "Linear scan register allocation in Datalog",
+    "url": "https://bernsteinbear.com/blog/lsra-datalog/",
+    "source": "lobsters",
+    "score": 2.0,
+    "published_at": "2026-12-19T11:59:56.415-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:rzpbu5",
+    "title": "Semantic Versioning is Dead",
+    "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+    "source": "lobsters",
+    "score": 4.0,
+    "published_at": "2026-12-19T09:55:05.626-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1265956",
+    "title": "大家跑本地模型吗？",
+    "url": "https://www.v2ex.com/t/1265956",
+    "source": "v2ex",
+    "score": 42.0,
+    "published_at": "2026-12-19T11:56:02+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7720133947695530024",
+    "title": "太强了！狂揽18万Star，Orca这个开源工具同时让多AI Agent组队帮你干活！",
+    "url": "https://juejin.cn/post/7720133947695530024",
+    "source": "juejin",
+    "score": 0.20771904,
+    "published_at": "2026-12-18T01:25:41+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7720444547286056975",
+    "title": "不预测下一个词：JEPA 全景拆解，从 I-JEPA 到 H-JEPA",
+    "url": "https://juejin.cn/post/7720444547286056975",
+    "source": "juejin",
+    "score": 0.33901508,
+    "published_at": "2026-12-18T13:06:06+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7719736821845983273",
+    "title": "Skydive 真有 26 倍那么牛：最快档一周只够用 2.7 小时",
+    "url": "https://juejin.cn/post/7719736821845983273",
+    "source": "juejin",
+    "score": 0.10889746,
+    "published_at": "2026-12-17T00:19:27+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7720103820781436970",
+    "title": "从 17 到 88 tok/s：8GB 显卡跑 Qwen4-35B 的 Basalt 部署实录",
+    "url": "https://juejin.cn/post/7720103820781436970",
+    "source": "juejin",
+    "score": 0.19807027,
+    "published_at": "2026-12-17T13:51:51+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50967147",
+    "title": "Google releases an open-source tool that reduces coding agent token usage",
+    "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "source": "hackernews",
+    "score": 31.0,
+    "published_at": "2026-12-19T16:58:16+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50916991",
+    "title": "Encrypted WebRTC calls can still reveal when you are speaking (RFC 6464)",
+    "url": "https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak",
+    "source": "hackernews",
+    "score": 20.0,
+    "published_at": "2026-12-16T09:33:29+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50967788",
+    "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+    "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+    "source": "hackernews",
+    "score": 4.0,
+    "published_at": "2026-12-19T17:41:33+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50905771",
+    "title": "Linear scan register allocation in Datalog",
+    "url": "https://bernsteinbear.com/blog/lsra-datalog/",
+    "source": "hackernews",
+    "score": 9.0,
+    "published_at": "2026-12-15T15:00:07+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50967791",
+    "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
+    "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
+    "source": "hackernews",
+    "score": 22.0,
+    "published_at": "2026-12-19T17:41:49+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50952429",
+    "title": "Lisperati 1000 DIY handheld computer",
+    "url": "https://github.com/drcode/lisperati-1000-diy",
+    "source": "hackernews",
+    "score": 64.0,
+    "published_at": "2026-12-18T15:05:23+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50928980",
+    "title": "Disassembling a ThinkPad 220 from Japan",
+    "url": "https://justanotherelectronicsblog.com/?p=1331",
+    "source": "hackernews",
+    "score": 28.0,
+    "published_at": "2026-12-17T01:11:05+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50966333",
+    "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+    "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+    "source": "hackernews",
+    "score": 121.0,
+    "published_at": "2026-12-19T15:58:33+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50967977",
+    "title": "Brilliant Computer Chip Diné Weaving",
+    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+    "source": "hackernews",
+    "score": 6.0,
+    "published_at": "2026-12-19T17:58:06+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50966622",
+    "title": "Low Tech Webring Directory",
+    "url": "https://emreed.net/LowTech_Directory",
+    "source": "hackernews",
+    "score": 43.0,
+    "published_at": "2026-12-19T16:16:56+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50965083",
+    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "url": "https://twitter.com/mark_k/status/2134189805395120497",
+    "source": "hackernews",
+    "score": 928.0,
+    "published_at": "2026-12-19T14:06:24+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50928555",
+    "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
+    "url": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
+    "source": "hackernews",
+    "score": 202.0,
+    "published_at": "2026-12-17T00:35:08+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50966598",
+    "title": "Mitnc – MIT for everyone except Anthropic license",
+    "url": "https://github.com/the-shop/mitnc",
+    "source": "hackernews",
+    "score": 578.0,
+    "published_at": "2026-12-19T16:14:51+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:iz3or3",
     "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
     "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
@@ -4776,226 +4996,6 @@
     "source": "juejin",
     "score": 0.71520479,
     "published_at": "2026-12-14T14:47:25+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7719074274628042787",
-    "title": "DS1214顶风更新，勇气可嘉，实力...",
-    "url": "https://juejin.cn/post/7719074274628042787",
-    "source": "juejin",
-    "score": 2.83592185,
-    "published_at": "2026-12-15T04:23:52+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7718798343501971456",
-    "title": "GPT-6.3 Astra 重回巅峰，这 10 个玩法让我大开眼界。",
-    "url": "https://juejin.cn/post/7718798343501971456",
-    "source": "juejin",
-    "score": 0.55474312,
-    "published_at": "2026-12-14T06:09:17+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7719049794891071514",
-    "title": "用 GPT-6.3 Astra 做实时 3D，重现《江城子·密州出猎》",
-    "url": "https://juejin.cn/post/7719049794891071514",
-    "source": "juejin",
-    "score": 3.2967227,
-    "published_at": "2026-12-15T00:38:13+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7719040580436918313",
-    "title": "前端生成10000页矢量PDF耗时不到10秒，dompdf.js v2.0.9版本性能大提升",
-    "url": "https://juejin.cn/post/7719040580436918313",
-    "source": "juejin",
-    "score": 1.69213327,
-    "published_at": "2026-12-14T15:23:48+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:openai/plugins",
-    "title": "plugins",
-    "url": "https://github.com/openai/plugins",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:danieldaeschle/rusty-teams",
-    "title": "rusty-teams",
-    "url": "https://github.com/danieldaeschle/rusty-teams",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:mattpocock/skills",
-    "title": "skills",
-    "url": "https://github.com/mattpocock/skills",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:obra/superpowers",
-    "title": "superpowers",
-    "url": "https://github.com/obra/superpowers",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:BitterSecurity/Decepticon",
-    "title": "Decepticon",
-    "url": "https://github.com/BitterSecurity/Decepticon",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50899739",
-    "title": "Brazil's Nubank will provide an MCP server for AI agents",
-    "url": "https://nu-mcp.nubank.com.br/?lang=en",
-    "source": "hackernews",
-    "score": 64.0,
-    "published_at": "2026-12-15T01:24:02+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50894740",
-    "title": "Simulating iOS and Android",
-    "url": "https://peachsim.com/why",
-    "source": "hackernews",
-    "score": 230.0,
-    "published_at": "2026-12-14T18:45:56+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50892557",
-    "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-    "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-    "source": "hackernews",
-    "score": 199.0,
-    "published_at": "2026-12-14T16:41:25+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50891904",
-    "title": "LLM Memory Calculator",
-    "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-    "source": "hackernews",
-    "score": 127.0,
-    "published_at": "2026-12-14T16:01:18+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50891222",
-    "title": "Service Degradation on Microsoft 365",
-    "url": "https://status.cloud.microsoft/#2026-12-14",
-    "source": "hackernews",
-    "score": 302.0,
-    "published_at": "2026-12-14T15:21:29+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50867084",
-    "title": "Relativistic Ringworlds (2019)",
-    "url": "https://oikofuge.com/relativistic-ringworlds/",
-    "source": "hackernews",
-    "score": 21.0,
-    "published_at": "2026-12-12T16:49:21+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50899093",
-    "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-    "source": "hackernews",
-    "score": 113.0,
-    "published_at": "2026-12-15T00:05:28+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50893491",
-    "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-    "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-    "source": "hackernews",
-    "score": 265.0,
-    "published_at": "2026-12-14T17:30:31+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50899849",
-    "title": "Haiku Activity and Contract Report, November 2026",
-    "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
-    "source": "hackernews",
-    "score": 89.0,
-    "published_at": "2026-12-15T01:41:33+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50902382",
-    "title": "Beal's Conjecture Solved [pdf]",
-    "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
-    "source": "hackernews",
-    "score": 82.0,
-    "published_at": "2026-12-15T08:37:12+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50894458",
-    "title": "Permission received from Arm to keep running this site",
-    "url": "https://arm.jonpalmisc.com/?date=20261214",
-    "source": "hackernews",
-    "score": 837.0,
-    "published_at": "2026-12-14T18:28:49+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50894420",
-    "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-    "url": "https://twitter.com/paulg/status/2132515722815316160",
-    "source": "hackernews",
-    "score": 211.0,
-    "published_at": "2026-12-14T18:25:33+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50872717",
-    "title": "Puffin: A deterministic deflate re-compressor (for patching purposes)",
-    "url": "https://chromium.googlesource.com/chromium/src/third_party/puffin/",
-    "source": "hackernews",
-    "score": 5.0,
-    "published_at": "2026-12-13T04:01:36+00:00",
     "summary": "",
     "key_points": []
   }
