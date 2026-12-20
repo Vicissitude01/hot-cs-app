@@ -1,5 +1,145 @@
 [
   {
+    "id": "lobsters:prxzq7",
+    "title": "A 17 year old macOS bug",
+    "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+    "source": "lobsters",
+    "score": 5.0,
+    "published_at": "2026-12-20T11:59:44.304-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7720476973432733736",
+    "title": "用 GPT 6.3 Astra 和 Three.js 做一个 3D 太阳系，带孩子们逛一圈",
+    "url": "https://juejin.cn/post/7720476973432733736",
+    "source": "juejin",
+    "score": 0.14397732,
+    "published_at": "2026-12-18T15:36:20+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50977135",
+    "title": "Ask HN: Future of AI?",
+    "url": "https://news.ycombinator.com/item?id=50977135",
+    "source": "hackernews",
+    "score": 113.0,
+    "published_at": "2026-12-20T14:12:38+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50978800",
+    "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+    "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+    "source": "hackernews",
+    "score": 117.0,
+    "published_at": "2026-12-20T16:57:50+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50934262",
+    "title": "Valk Lang 0.11 Release",
+    "url": "https://valk-lang.dev/blog/valk-0-11",
+    "source": "hackernews",
+    "score": 13.0,
+    "published_at": "2026-12-17T11:34:49+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50960527",
+    "title": "The next version of Bluetooth will stream video",
+    "url": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
+    "source": "hackernews",
+    "score": 56.0,
+    "published_at": "2026-12-19T02:13:35+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50935846",
+    "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+    "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+    "source": "hackernews",
+    "score": 7.0,
+    "published_at": "2026-12-17T14:00:17+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50979374",
+    "title": "Lode Runner 2099 (now with online vs/coop play)",
+    "url": "https://loderunner2099.techpique.com",
+    "source": "hackernews",
+    "score": 29.0,
+    "published_at": "2026-12-20T17:41:43+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50979538",
+    "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+    "url": "https://luxir.org/",
+    "source": "hackernews",
+    "score": 41.0,
+    "published_at": "2026-12-20T17:54:24+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50980867",
+    "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "source": "hackernews",
+    "score": 31.0,
+    "published_at": "2026-12-20T19:52:05+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50977627",
+    "title": "Ask HN: What are your predictions for 2027?",
+    "url": "https://news.ycombinator.com/item?id=50977627",
+    "source": "hackernews",
+    "score": 170.0,
+    "published_at": "2026-12-20T15:06:01+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50979750",
+    "title": "A 17 year old macOS bug",
+    "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+    "source": "hackernews",
+    "score": 75.0,
+    "published_at": "2026-12-20T18:11:16+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50952276",
+    "title": "Mistral 5 Architecture Notes",
+    "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+    "source": "hackernews",
+    "score": 181.0,
+    "published_at": "2026-12-18T14:51:24+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50979897",
+    "title": "3FS: High Performance Distributed Filesystem",
+    "url": "https://github.com/deepseek-ai/3fs",
+    "source": "hackernews",
+    "score": 150.0,
+    "published_at": "2026-12-20T18:22:56+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:k8cwwf",
     "title": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
     "url": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling",
@@ -4856,146 +4996,6 @@
     "source": "juejin",
     "score": 2.37505826,
     "published_at": "2026-12-16T04:12:55+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7719451481528123392",
-    "title": "我做了个本地优先的在线工具箱：118 款工具，打开浏览器就能用",
-    "url": "https://juejin.cn/post/7719451481528123392",
-    "source": "juejin",
-    "score": 2.75583487,
-    "published_at": "2026-12-16T04:25:14+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7719435503519891471",
-    "title": "OpenAI 刚发布的 Skydive 是什么：用法、限制和优缺点一次讲清",
-    "url": "https://juejin.cn/post/7719435503519891471",
-    "source": "juejin",
-    "score": 3.38239759,
-    "published_at": "2026-12-16T03:11:01+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:gofiber/fiber",
-    "title": "fiber",
-    "url": "https://github.com/gofiber/fiber",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:aquasecurity/trivy",
-    "title": "trivy",
-    "url": "https://github.com/aquasecurity/trivy",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:vllm-project/vllm-ascend",
-    "title": "vllm-ascend",
-    "url": "https://github.com/vllm-project/vllm-ascend",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:jamwithai/production-agentic-rag-course",
-    "title": "production-agentic-rag-course",
-    "url": "https://github.com/jamwithai/production-agentic-rag-course",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:Zaneris/passenger",
-    "title": "passenger",
-    "url": "https://github.com/Zaneris/passenger",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:shanraisshan/claude-code-best-practice",
-    "title": "claude-code-best-practice",
-    "url": "https://github.com/shanraisshan/claude-code-best-practice",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50918608",
-    "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
-    "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
-    "source": "hackernews",
-    "score": 334.0,
-    "published_at": "2026-12-16T12:26:54+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50874877",
-    "title": "Mapping my living room with a toy drone",
-    "url": "https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html",
-    "source": "hackernews",
-    "score": 61.0,
-    "published_at": "2026-12-13T10:48:16+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50910889",
-    "title": "Computing an inverse modulo a power of two",
-    "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
-    "source": "hackernews",
-    "score": 21.0,
-    "published_at": "2026-12-15T21:20:18+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50880194",
-    "title": "New Number Theory Results",
-    "url": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
-    "source": "hackernews",
-    "score": 113.0,
-    "published_at": "2026-12-13T19:37:06+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50916849",
-    "title": "North Korea behind 83% of global crypto theft in 2026, report says",
-    "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
-    "source": "hackernews",
-    "score": 266.0,
-    "published_at": "2026-12-16T09:09:48+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50890734",
-    "title": "Wiki-numbers: Every number in English Wikipedia",
-    "url": "https://wiki-numbers.grahn.dev/#numbers=whole&where=prose,list,table,infobox,caption,other&what=year,other&how=bare,dashpair,isodate,slash,colon,glued,hyphenchain,ordinal,decade,percent,degree,prime,currency,negative",
-    "source": "hackernews",
-    "score": 16.0,
-    "published_at": "2026-12-14T14:49:08+00:00",
     "summary": "",
     "key_points": []
   }
