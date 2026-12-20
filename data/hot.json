@@ -1,5 +1,115 @@
 [
   {
+    "id": "lobsters:21rcfi",
+    "title": "Brilliant Computer Chip Diné Weaving",
+    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+    "source": "lobsters",
+    "score": 2.0,
+    "published_at": "2026-12-19T18:07:26.216-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7719770507373821992",
+    "title": "推荐一款桌面应用自动化开源项目：做自动化不需要再依赖截图和像素匹配了！",
+    "url": "https://juejin.cn/post/7719770507373821992",
+    "source": "juejin",
+    "score": 0.10388648,
+    "published_at": "2026-12-17T01:13:28+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7720563847578861606",
+    "title": "曾经的天才程序员，如今沦为了不会写代码的废物",
+    "url": "https://juejin.cn/post/7720563847578861606",
+    "source": "juejin",
+    "score": 0.70038893,
+    "published_at": "2026-12-19T07:40:59+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50934692",
+    "title": "Tektronix TDS3000(B) Rotary Encoder Repair",
+    "url": "https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html",
+    "source": "hackernews",
+    "score": 9.0,
+    "published_at": "2026-12-17T12:20:08+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50923027",
+    "title": "Fast Software Rendered 3D Graphics in an Interpreted Language",
+    "url": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
+    "source": "hackernews",
+    "score": 9.0,
+    "published_at": "2026-12-16T17:46:31+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50971585",
+    "title": "Finding a zero-day RCE in Zoom's custom video codec",
+    "url": "https://mrbruh.com/zoom/#exploitation",
+    "source": "hackernews",
+    "score": 5.0,
+    "published_at": "2026-12-19T23:40:53+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50970919",
+    "title": "SSHush – a policy-aware SSH agent",
+    "url": "https://sshu.sh/",
+    "source": "hackernews",
+    "score": 18.0,
+    "published_at": "2026-12-19T22:27:57+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50969998",
+    "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+    "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+    "source": "hackernews",
+    "score": 30.0,
+    "published_at": "2026-12-19T20:49:45+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50918178",
+    "title": "ADHD Simulator",
+    "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+    "source": "hackernews",
+    "score": 110.0,
+    "published_at": "2026-12-16T11:46:09+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50969462",
+    "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+    "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+    "source": "hackernews",
+    "score": 59.0,
+    "published_at": "2026-12-19T20:02:01+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50971112",
+    "title": "Don't pay Claude API rates",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "source": "hackernews",
+    "score": 275.0,
+    "published_at": "2026-12-19T22:47:07+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:3miz8j",
     "title": "Nitrokey is now  FIDO Level 2 certified",
     "url": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
@@ -4886,116 +4996,6 @@
     "source": "lobsters",
     "score": 4.0,
     "published_at": "2026-12-14T22:00:32.134-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:6rpqex",
-    "title": "Kill Your Darlings: Your Network Edge Needs to Go",
-    "url": "https://taggart-tech.com/edge/",
-    "source": "lobsters",
-    "score": 8.0,
-    "published_at": "2026-12-14T16:52:24.861-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:wagqkp",
-    "title": "Has TV firmware been optimised to illegitimately pass reviewer tests?",
-    "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-    "source": "lobsters",
-    "score": 3.0,
-    "published_at": "2026-12-15T03:34:54.291-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:6iodxx",
-    "title": "Open call: €10-€60 million programme for entrepreneurial tech and science leaders",
-    "url": "https://nadi.nl/open-call",
-    "source": "lobsters",
-    "score": 7.0,
-    "published_at": "2026-12-14T23:47:22.766-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:noud6m",
-    "title": "RUSTSEC-2026-0675: ecdsa: P-521 prehash signing reuses the RFC 6979 nonce and discloses the private key",
-    "url": "https://rustsec.org/advisories/RUSTSEC-2026-0675.html",
-    "source": "lobsters",
-    "score": 9.0,
-    "published_at": "2026-12-14T17:01:42.595-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:bbdwwj",
-    "title": "UTF-8 vs. ASCII validation in Rust",
-    "url": "https://gendx.dev/blog/2026/12/14/ascii-validation.html",
-    "source": "lobsters",
-    "score": 15.0,
-    "published_at": "2026-12-14T12:37:49.762-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:mksrel",
-    "title": "What are you doing this week?",
-    "url": "https://lobste.rs/s/mksrel",
-    "source": "lobsters",
-    "score": 19.0,
-    "published_at": "2026-12-14T09:53:06.738-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:cj2gt3",
-    "title": "apfmt: A Pretty Expressive Rust formatter",
-    "url": "https://spirali.github.io/blog/apfmt/",
-    "source": "lobsters",
-    "score": 11.0,
-    "published_at": "2026-12-14T20:49:59.857-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:fbk8hn",
-    "title": "Canvas: A New Foundation for Graphics in Emacs (EmacsConf 2026)",
-    "url": "https://emacsconf.org/2026/talks/canvas/",
-    "source": "lobsters",
-    "score": 22.0,
-    "published_at": "2026-12-14T13:51:49.314-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:ur8sep",
-    "title": "Cube-root attacks",
-    "url": "https://projectbullrun.org/statements/20261214-cuberoot.html",
-    "source": "lobsters",
-    "score": 35.0,
-    "published_at": "2026-12-14T10:12:57.545-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:o0mw1w",
-    "title": "I Spent the Weekend Cloning IRC to the Gemini Protocol",
-    "url": "https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol",
-    "source": "lobsters",
-    "score": 10.0,
-    "published_at": "2026-12-14T20:29:31.564-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:ag8brs",
-    "title": "I Already Had OpenSSH",
-    "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
-    "source": "lobsters",
-    "score": 9.0,
-    "published_at": "2026-12-15T03:23:00.552-06:00",
     "summary": "",
     "key_points": []
   }
