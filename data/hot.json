@@ -1,5 +1,295 @@
 [
   {
+    "id": "lobsters:o6plmd",
+    "title": "Freedom of Association counts for your forge",
+    "url": "https://dotart.blog/cobbles/freedom-of-association-counts-for-your-forge",
+    "source": "lobsters",
+    "score": 3.0,
+    "published_at": "2026-12-21T10:34:50.395-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:uxprvx",
+    "title": "A shallow dive into formal verification",
+    "url": "https://vitalik.eth.link/general/2026/05/18/fv.html",
+    "source": "lobsters",
+    "score": 1.0,
+    "published_at": "2026-12-21T16:36:17.021-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:ywqqj1",
+    "title": "Highlights from Git 2.98",
+    "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+    "source": "lobsters",
+    "score": 3.0,
+    "published_at": "2026-12-21T15:44:53.657-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:raco1t",
+    "title": "Lockfree Programming: A Mental Model (2023)",
+    "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+    "source": "lobsters",
+    "score": 3.0,
+    "published_at": "2026-12-21T15:50:17.394-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:lzkvgs",
+    "title": "The NetBSD Underneath Xen, NVMM and ZFS",
+    "url": "https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/",
+    "source": "lobsters",
+    "score": 10.0,
+    "published_at": "2026-12-21T10:32:04.672-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:pnzhai",
+    "title": "OpenWrt 25.12.7 - Service Release",
+    "url": "https://openwrt.org/releases/25.12/notes-25.12.7",
+    "source": "lobsters",
+    "score": 13.0,
+    "published_at": "2026-12-21T12:36:17.648-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7721565747106316323",
+    "title": "三年同事，一场离别，以及一份小小的礼物",
+    "url": "https://juejin.cn/post/7721565747106316323",
+    "source": "juejin",
+    "score": 0.85000436,
+    "published_at": "2026-12-21T10:16:29+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50959836",
+    "title": "A shallow dive into formal verification",
+    "url": "https://vitalik.eth.link/general/2026/05/18/fv.html",
+    "source": "hackernews",
+    "score": 75.0,
+    "published_at": "2026-12-19T00:45:48+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50998128",
+    "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+    "source": "hackernews",
+    "score": 33.0,
+    "published_at": "2026-12-21T22:00:36+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50962091",
+    "title": "The Secret Pipe Saving Europe's Most Fairytale Lake",
+    "url": "https://practical.engineering/blog/2026/12/15/the-secret-pipe-saving-europes-most-fairytale-lake",
+    "source": "hackernews",
+    "score": 55.0,
+    "published_at": "2026-12-19T06:11:28+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50983680",
+    "title": "Show HN: I built an HTML tool that decodes HN comment history",
+    "url": "https://abixb.github.io/hindsight/",
+    "source": "hackernews",
+    "score": 18.0,
+    "published_at": "2026-12-21T00:43:56+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50972899",
+    "title": "Computing matmul with exponent 9/4",
+    "url": "https://rdpc.ai/ComputingMatrixMultiplicationWithExponentNineFourths/",
+    "source": "hackernews",
+    "score": 19.0,
+    "published_at": "2026-12-20T02:48:30+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50997015",
+    "title": "GNM – Google's new open-source 3D digital human head engine",
+    "url": "https://google.github.io/GNM/",
+    "source": "hackernews",
+    "score": 29.0,
+    "published_at": "2026-12-21T20:41:55+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50994523",
+    "title": "Git 2.98.0 Released",
+    "url": "https://lwn.net/Articles/1115628/",
+    "source": "hackernews",
+    "score": 59.0,
+    "published_at": "2026-12-21T18:24:44+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50998337",
+    "title": "The unreasonable effectiveness of affine transformations",
+    "url": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
+    "source": "hackernews",
+    "score": 8.0,
+    "published_at": "2026-12-21T22:14:26+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50960488",
+    "title": "Vending-Bench 3",
+    "url": "https://andonlabs.com/evals/vending-bench-3",
+    "source": "hackernews",
+    "score": 63.0,
+    "published_at": "2026-12-19T02:07:57+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50994499",
+    "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+    "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+    "source": "hackernews",
+    "score": 83.0,
+    "published_at": "2026-12-21T18:23:27+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50969929",
+    "title": "Old Intel Datasheets Are a Mess",
+    "url": "https://www.os2museum.com/wp/learn-something-old-every-day-part-xxii-old-intel-datasheets-are-a-mess/",
+    "source": "hackernews",
+    "score": 10.0,
+    "published_at": "2026-12-19T20:42:17+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50997263",
+    "title": "macOS Golden Gate 27.3.1 Released",
+    "url": "https://support.apple.com/en-us/150285",
+    "source": "hackernews",
+    "score": 45.0,
+    "published_at": "2026-12-21T20:56:46+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50994244",
+    "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+    "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+    "source": "hackernews",
+    "score": 582.0,
+    "published_at": "2026-12-21T18:04:34+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50995231",
+    "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+    "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+    "source": "hackernews",
+    "score": 85.0,
+    "published_at": "2026-12-21T19:10:16+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50997945",
+    "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+    "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+    "source": "hackernews",
+    "score": 27.0,
+    "published_at": "2026-12-21T21:46:34+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50994007",
+    "title": "Google Antigravity on Android and iOS",
+    "url": "https://antigravity.google/blog/antigravity-mobile/",
+    "source": "hackernews",
+    "score": 301.0,
+    "published_at": "2026-12-21T17:48:14+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50993391",
+    "title": "Pi Roam",
+    "url": "https://pi.dev/roam",
+    "source": "hackernews",
+    "score": 601.0,
+    "published_at": "2026-12-21T17:05:56+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50997270",
+    "title": "Portugal's largest bank shuts website and app after cyberattack",
+    "url": "https://www.cgd.pt/",
+    "source": "hackernews",
+    "score": 110.0,
+    "published_at": "2026-12-21T20:57:27+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50997451",
+    "title": "Starship Flight 16",
+    "url": "https://www.spacex.com/launches/starship-flight-16",
+    "source": "hackernews",
+    "score": 158.0,
+    "published_at": "2026-12-21T21:10:34+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50996047",
+    "title": "Upload your agent logs to accelerate open-source LLM research",
+    "url": "https://commontraces.org/",
+    "source": "hackernews",
+    "score": 169.0,
+    "published_at": "2026-12-21T19:52:37+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50997088",
+    "title": "Don't cancel your subscriptions, open-source your traces",
+    "url": "https://www.jonat.li/writing/share-your-traces",
+    "source": "hackernews",
+    "score": 334.0,
+    "published_at": "2026-12-21T20:45:25+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50995718",
+    "title": "Opus 5.6 and Sonnet 5.6",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "source": "hackernews",
+    "score": 788.0,
+    "published_at": "2026-12-21T19:36:02+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:cjqfr9",
     "title": "Temporal v1.0: temporal_rs is now temporal",
     "url": "https://boajs.dev/blog/2026/12/21/temporal-release-1-0",
@@ -4706,296 +4996,6 @@
     "source": "hackernews",
     "score": 1072.0,
     "published_at": "2026-12-16T18:53:47+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50938897",
-    "title": "Go 1.28 Release Candidate is released",
-    "url": "https://go.dev/doc/go1.28",
-    "source": "hackernews",
-    "score": 113.0,
-    "published_at": "2026-12-17T17:08:18+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50940786",
-    "title": "Mojo v1.3.0",
-    "url": "https://mojolang.org/releases/v1.3.0/",
-    "source": "hackernews",
-    "score": 40.0,
-    "published_at": "2026-12-17T19:02:31+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50927911",
-    "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
-    "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
-    "source": "hackernews",
-    "score": 52.0,
-    "published_at": "2026-12-16T23:36:45+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50930817",
-    "title": "Unshredding the Epstein Files",
-    "url": "https://thijs.net/posts/epstein-files-unshredded",
-    "source": "hackernews",
-    "score": 150.0,
-    "published_at": "2026-12-17T04:44:07+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50939439",
-    "title": "1Password autofill leaked name, email and partial card numbers",
-    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-    "source": "hackernews",
-    "score": 164.0,
-    "published_at": "2026-12-17T17:43:42+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50942629",
-    "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-    "url": "https://www.workatastartup.com/jobs/131519",
-    "source": "hackernews",
-    "score": 1.0,
-    "published_at": "2026-12-17T21:00:10+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50928360",
-    "title": "Google Search now forcing login after 30 results",
-    "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-    "source": "hackernews",
-    "score": 81.0,
-    "published_at": "2026-12-17T00:17:40+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50938868",
-    "title": "Claude Conjectures",
-    "url": "https://www.anthropic.com/conjectures",
-    "source": "hackernews",
-    "score": 336.0,
-    "published_at": "2026-12-17T17:05:34+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50940325",
-    "title": "Mistral 5 Nano and Flash",
-    "url": "https://mistral.ai/news/mistral-5/",
-    "source": "hackernews",
-    "score": 459.0,
-    "published_at": "2026-12-17T18:33:57+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:f6wpaa",
-    "title": "Simple Sudoku Solver in z3",
-    "url": "https://blog.veitheller.de/Simple_Sudoku_Solvers_SIII%2C_EIV%3A_z3.html",
-    "source": "lobsters",
-    "score": 1.0,
-    "published_at": "2026-12-17T08:55:05.560-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:gbk6vu",
-    "title": "LSX - the first UNIX on a Microprocessor",
-    "url": "https://nemanjatrifunovic.substack.com/p/lsx-the-first-unix-on-a-microprocessor",
-    "source": "lobsters",
-    "score": 3.0,
-    "published_at": "2026-12-17T05:17:37.178-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:u5yevo",
-    "title": "Detailed View of iOS Storage, including System Data",
-    "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
-    "source": "lobsters",
-    "score": 6.0,
-    "published_at": "2026-12-17T00:57:16.403-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:5dlyjb",
-    "title": "Devine Lu Linvega - Computers in Amber | Øredev 2026",
-    "url": "https://www.youtube.com/watch?v=LctBimd4ewk",
-    "source": "lobsters",
-    "score": 2.0,
-    "published_at": "2026-12-17T10:31:14.160-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:7c6klc",
-    "title": "Correct Software II: What Went Wrong",
-    "url": "https://brooker.co.za/blog/2026/12/08/incorrectness.html",
-    "source": "lobsters",
-    "score": 5.0,
-    "published_at": "2026-12-17T08:30:04.689-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:epyska",
-    "title": "Introducing HTC, The Haskell Typechecker",
-    "url": "https://artingh.com/posts/introducing-htc/index.html",
-    "source": "lobsters",
-    "score": 24.0,
-    "published_at": "2026-12-17T06:36:56.096-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1265344",
-    "title": "已失业的程序员现在或者打算转行做什么？ 求分享一下",
-    "url": "https://www.v2ex.com/t/1265344",
-    "source": "v2ex",
-    "score": 94.0,
-    "published_at": "2026-12-17T01:31:46+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1265380",
-    "title": "GPT6.3 最新 prompt 焚决",
-    "url": "https://www.v2ex.com/t/1265380",
-    "source": "v2ex",
-    "score": 102.0,
-    "published_at": "2026-12-17T02:49:42+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1265458",
-    "title": "用 Rust、GPUI 写了一个 B 站桌面客户端",
-    "url": "https://www.v2ex.com/t/1265458",
-    "source": "v2ex",
-    "score": 108.0,
-    "published_at": "2026-12-17T06:53:47+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7719471274988470312",
-    "title": "医院一般有哪些系统",
-    "url": "https://juejin.cn/post/7719471274988470312",
-    "source": "juejin",
-    "score": 0.31474651,
-    "published_at": "2026-12-16T03:41:36+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7719517009505009674",
-    "title": " LangGraph 动态扇出与扇入：从并行拆分到结果汇合",
-    "url": "https://juejin.cn/post/7719517009505009674",
-    "source": "juejin",
-    "score": 0.46600573,
-    "published_at": "2026-12-16T06:33:59+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:commaai/openpilot",
-    "title": "openpilot",
-    "url": "https://github.com/commaai/openpilot",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:google-gemini/gemini-skills",
-    "title": "gemini-skills",
-    "url": "https://github.com/google-gemini/gemini-skills",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50937281",
-    "title": "New Mistral Model",
-    "url": "https://twitter.com/MistralAI/status/2133584867233268201",
-    "source": "hackernews",
-    "score": 74.0,
-    "published_at": "2026-12-17T15:30:01+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50932698",
-    "title": "The case of the bug that caused network cards to catch fire",
-    "url": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
-    "source": "hackernews",
-    "score": 73.0,
-    "published_at": "2026-12-17T08:25:49+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50935927",
-    "title": "The campaign to push Northstar web browser into Linux distributions",
-    "url": "https://lwn.net/Articles/1102738/",
-    "source": "hackernews",
-    "score": 31.0,
-    "published_at": "2026-12-17T14:06:34+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50938432",
-    "title": "I Miss My Humans",
-    "url": "https://www.parand.com/i-miss-my-humans.html",
-    "source": "hackernews",
-    "score": 5.0,
-    "published_at": "2026-12-17T16:38:20+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50936068",
-    "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
-    "url": "https://news.ycombinator.com/item?id=50936068",
-    "source": "hackernews",
-    "score": 79.0,
-    "published_at": "2026-12-17T14:18:13+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50938459",
-    "title": "WebKit Features for Safari 27.3",
-    "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
-    "source": "hackernews",
-    "score": 4.0,
-    "published_at": "2026-12-17T16:40:27+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50936494",
-    "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
-    "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
-    "source": "hackernews",
-    "score": 101.0,
-    "published_at": "2026-12-17T14:45:10+00:00",
     "summary": "",
     "key_points": []
   }
