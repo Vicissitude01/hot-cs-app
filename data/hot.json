@@ -1,5 +1,305 @@
 [
   {
+    "id": "lobsters:ipqvkv",
+    "title": "More Permissive Assignment Expression Grammar",
+    "url": "https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21",
+    "source": "lobsters",
+    "score": 1.0,
+    "published_at": "2026-12-21T20:30:02.542-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:3oijd0",
+    "title": "Dasher Project: Demonstrations",
+    "url": "https://www.inference.org.uk/dasher/Demonstrations.html",
+    "source": "lobsters",
+    "score": 1.0,
+    "published_at": "2026-12-21T20:32:20.561-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:m8pr2h",
+    "title": "C Appreciation: curl",
+    "url": "https://aartaka.me/curl.html",
+    "source": "lobsters",
+    "score": 2.0,
+    "published_at": "2026-12-21T20:51:18.801-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:xl2iuk",
+    "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
+    "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
+    "source": "lobsters",
+    "score": 11.0,
+    "published_at": "2026-12-21T18:26:47.807-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:e5wpnr",
+    "title": "The Death of Flash",
+    "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
+    "source": "lobsters",
+    "score": 13.0,
+    "published_at": "2026-12-21T17:11:01.739-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1266494",
+    "title": "感觉今年过得特别快，是年龄大了，还是社交媒体和 AI 的影响？",
+    "url": "https://www.v2ex.com/t/1266494",
+    "source": "v2ex",
+    "score": 112.0,
+    "published_at": "2026-12-22T00:53:42+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1266485",
+    "title": "去年送马币，今年送羊币！｜老倔驴大 A 开户巨靠谱赞助播出",
+    "url": "https://www.v2ex.com/t/1266485",
+    "source": "v2ex",
+    "score": 112.0,
+    "published_at": "2026-12-22T00:24:35+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1266316",
+    "title": "北京 vs 成都医疗资源差距",
+    "url": "https://www.v2ex.com/t/1266316",
+    "source": "v2ex",
+    "score": 114.0,
+    "published_at": "2026-12-21T06:59:51+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1266335",
+    "title": "公司想采购一批 Claude 账号，不考虑中转站，现在有什么好的办法搞到官方账号吗？",
+    "url": "https://www.v2ex.com/t/1266335",
+    "source": "v2ex",
+    "score": 126.0,
+    "published_at": "2026-12-21T07:38:43+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1266287",
+    "title": "闲鱼买 AirPods Pro 3 遇假，感叹现在的造假水平之高。",
+    "url": "https://www.v2ex.com/t/1266287",
+    "source": "v2ex",
+    "score": 134.0,
+    "published_at": "2026-12-21T05:56:29+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1266504",
+    "title": "为什么非要用顶级模型？",
+    "url": "https://www.v2ex.com/t/1266504",
+    "source": "v2ex",
+    "score": 150.0,
+    "published_at": "2026-12-22T01:18:55+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1266286",
+    "title": "如何表白",
+    "url": "https://www.v2ex.com/t/1266286",
+    "source": "v2ex",
+    "score": 176.0,
+    "published_at": "2026-12-21T05:56:27+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1266501",
+    "title": "年底最让人感动的 prompt",
+    "url": "https://www.v2ex.com/t/1266501",
+    "source": "v2ex",
+    "score": 200.0,
+    "published_at": "2026-12-22T01:14:06+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1266421",
+    "title": "20261221 WORLD",
+    "url": "https://www.v2ex.com/t/1266421",
+    "source": "v2ex",
+    "score": 300.0,
+    "published_at": "2026-12-21T11:41:05+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7720834968252284928",
+    "title": "从零设计一个AI漫剧生产平台：96个页面背后的技术思考",
+    "url": "https://juejin.cn/post/7720834968252284928",
+    "source": "juejin",
+    "score": 0.21397426,
+    "published_at": "2026-12-20T11:57:48+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7720858163885424703",
+    "title": " AI 工程师面试的 30 个核心概念：一条从 token 到生产的链路",
+    "url": "https://juejin.cn/post/7720858163885424703",
+    "source": "juejin",
+    "score": 0.20717315,
+    "published_at": "2026-12-20T08:58:57+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7721546107588050963",
+    "title": "Codex、Claude Code、DSH 省 Token 神器火了！暴涨至 4.3 万 Star。",
+    "url": "https://juejin.cn/post/7721546107588050963",
+    "source": "juejin",
+    "score": 0.76360963,
+    "published_at": "2026-12-21T09:24:56+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50976743",
+    "title": "How it works: time-based garbage collection triggering",
+    "url": "https://developer.android.com/blog/posts/time-based-garbage-collection-triggering",
+    "source": "hackernews",
+    "score": 14.0,
+    "published_at": "2026-12-20T13:31:56+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51000903",
+    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+    "url": "https://news.ycombinator.com/item?id=51000903",
+    "source": "hackernews",
+    "score": 16.0,
+    "published_at": "2026-12-22T02:25:42+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50998800",
+    "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+    "url": "https://iacr.org/policy/ai_statement.html",
+    "source": "hackernews",
+    "score": 53.0,
+    "published_at": "2026-12-21T22:56:11+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50919057",
+    "title": "A cheating scandal at the world stone skimming championship",
+    "url": "https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal",
+    "source": "hackernews",
+    "score": 53.0,
+    "published_at": "2026-12-16T13:05:58+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50999499",
+    "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+    "url": "https://twitter.com/littmath/status/2135122318204526837",
+    "source": "hackernews",
+    "score": 212.0,
+    "published_at": "2026-12-21T23:59:00+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50982424",
+    "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
+    "url": "https://github.com/vjeux/slean",
+    "source": "hackernews",
+    "score": 15.0,
+    "published_at": "2026-12-20T22:13:35+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50987780",
+    "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+    "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+    "source": "hackernews",
+    "score": 25.0,
+    "published_at": "2026-12-21T08:55:01+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51000025",
+    "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+    "url": "https://mesmer.tools/free-tools/tts-generator",
+    "source": "hackernews",
+    "score": 53.0,
+    "published_at": "2026-12-22T00:48:53+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50999318",
+    "title": "Apple Container (2025)",
+    "url": "https://github.com/apple/container",
+    "source": "hackernews",
+    "score": 145.0,
+    "published_at": "2026-12-21T23:42:42+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50999634",
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "source": "hackernews",
+    "score": 163.0,
+    "published_at": "2026-12-22T00:09:39+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51000839",
+    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+    "source": "hackernews",
+    "score": 121.0,
+    "published_at": "2026-12-22T02:18:16+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51000756",
+    "title": "Kimi K3.2 Flash",
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "source": "hackernews",
+    "score": 199.0,
+    "published_at": "2026-12-22T02:10:43+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50999227",
+    "title": "Opus 5.6 can't write a tokenizer",
+    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+    "source": "hackernews",
+    "score": 1100.0,
+    "published_at": "2026-12-21T23:34:20+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:o6plmd",
     "title": "Freedom of Association counts for your forge",
     "url": "https://dotart.blog/cobbles/freedom-of-association-counts-for-your-forge",
@@ -4696,306 +4996,6 @@
     "source": "lobsters",
     "score": 2.0,
     "published_at": "2026-12-17T16:54:07.338-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:fwhrhu",
-    "title": "5 years and 100Gb of offline web browsing",
-    "url": "https://ploum.net/2026-12-17-5years-offpunk.html",
-    "source": "lobsters",
-    "score": 5.0,
-    "published_at": "2026-12-17T16:07:05.824-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:q7ksw3",
-    "title": "Offpunk, an offline-first command-line browser",
-    "url": "https://offpunk.net/index.html",
-    "source": "lobsters",
-    "score": 11.0,
-    "published_at": "2026-12-17T14:06:27.244-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1265434",
-    "title": "我是大嘴，把你电脑中不需要的文件交给我！",
-    "url": "https://www.v2ex.com/t/1265434",
-    "source": "v2ex",
-    "score": 94.0,
-    "published_at": "2026-12-17T05:16:50+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7719435503519416335",
-    "title": "4.3MB两个小模型, 浏览器里认车牌, 不用服务器",
-    "url": "https://juejin.cn/post/7719435503519416335",
-    "source": "juejin",
-    "score": 0.19195166,
-    "published_at": "2026-12-16T02:18:30+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50945211",
-    "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
-    "url": "https://github.com/12123124/0prompt",
-    "source": "hackernews",
-    "score": 4.0,
-    "published_at": "2026-12-18T00:26:19+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50945268",
-    "title": "Π1: Expanding the Horizon of Physical Autonomy",
-    "url": "https://www.pi.website/blog/pi1",
-    "source": "hackernews",
-    "score": 4.0,
-    "published_at": "2026-12-18T00:32:18+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50943885",
-    "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-    "url": "https://lukstei.com/dsh-plugins/",
-    "source": "hackernews",
-    "score": 25.0,
-    "published_at": "2026-12-17T22:30:17+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50944080",
-    "title": "Pangram Bounty Claimed",
-    "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-    "source": "hackernews",
-    "score": 148.0,
-    "published_at": "2026-12-17T22:46:08+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50944081",
-    "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-    "url": "https://github.com/FedNazar/KittenRed",
-    "source": "hackernews",
-    "score": 33.0,
-    "published_at": "2026-12-17T22:46:15+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50942178",
-    "title": "Magnolia, a free post-quantum CA operated in Europe",
-    "url": "https://blog.magnolia-ca.eu/hello/",
-    "source": "hackernews",
-    "score": 143.0,
-    "published_at": "2026-12-17T20:30:57+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50945279",
-    "title": "Mathocalypse Tracker",
-    "url": "https://defensesindepth.bio/mathocalypse-tracker/",
-    "source": "hackernews",
-    "score": 15.0,
-    "published_at": "2026-12-18T00:33:39+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:6hs1qz",
-    "title": "Rendering mermaid diagrams with Lustre",
-    "url": "https://blog.kacaii.dev/3n46vsd6u3k2t",
-    "source": "lobsters",
-    "score": 2.0,
-    "published_at": "2026-12-17T12:25:58.221-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:fvgs0q",
-    "title": "Universal Pairing of Machines",
-    "url": "https://blog.cofree.coffee/2026-12-17-universal-pairing-of-machines/",
-    "source": "lobsters",
-    "score": 1.0,
-    "published_at": "2026-12-17T10:52:53.510-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:kzymf0",
-    "title": "Mojo v1.3.0",
-    "url": "https://mojolang.org/releases/v1.3.0/",
-    "source": "lobsters",
-    "score": 2.0,
-    "published_at": "2026-12-17T13:00:41.517-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:x7rr1o",
-    "title": "Stable ABI for Free-Threaded Builds",
-    "url": "https://blog.python.org/2026/12/abi3t/",
-    "source": "lobsters",
-    "score": 4.0,
-    "published_at": "2026-12-17T11:13:59.481-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:ww4um6",
-    "title": "Technical analysis of the November 2026 security incident",
-    "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
-    "source": "lobsters",
-    "score": 7.0,
-    "published_at": "2026-12-17T11:29:52.355-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:356p4z",
-    "title": "Former VirtualBox Developers Looking At Creating A Fork",
-    "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
-    "source": "lobsters",
-    "score": 15.0,
-    "published_at": "2026-12-17T11:19:20.807-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:bkiyn5",
-    "title": "Magnolia, a free post-quantum CA operated in Europe",
-    "url": "https://blog.magnolia-ca.eu/hello/",
-    "source": "lobsters",
-    "score": 21.0,
-    "published_at": "2026-12-17T14:21:14.363-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50931374",
-    "title": "Reflections on xkcd's “Internet Friends”",
-    "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
-    "source": "hackernews",
-    "score": 298.0,
-    "published_at": "2026-12-17T05:55:27+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50931295",
-    "title": "Crickets: Messages over Sound",
-    "url": "https://crickets.256.fi/",
-    "source": "hackernews",
-    "score": 12.0,
-    "published_at": "2026-12-17T05:46:36+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50936869",
-    "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
-    "url": "https://www.impulselabs.ai/",
-    "source": "hackernews",
-    "score": 15.0,
-    "published_at": "2026-12-17T15:08:05+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50890124",
-    "title": "Pixel art for an incompetent artist",
-    "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
-    "source": "hackernews",
-    "score": 169.0,
-    "published_at": "2026-12-14T14:03:28+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50936289",
-    "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-    "url": "https://openii.gs/",
-    "source": "hackernews",
-    "score": 12.0,
-    "published_at": "2026-12-17T14:31:16+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50926759",
-    "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
-    "url": "https://hexagonmath.org/2612.03048v1",
-    "source": "hackernews",
-    "score": 29.0,
-    "published_at": "2026-12-16T21:53:18+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50934614",
-    "title": "UK House of Lords to be replaced with elected Senate",
-    "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-    "source": "hackernews",
-    "score": 101.0,
-    "published_at": "2026-12-17T12:12:01+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50932152",
-    "title": "Bumbition – An alternative route to success in life",
-    "url": "https://www.noahpinion.blog/p/bumbition",
-    "source": "hackernews",
-    "score": 73.0,
-    "published_at": "2026-12-17T07:21:02+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50942394",
-    "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
-    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-    "source": "hackernews",
-    "score": 7.0,
-    "published_at": "2026-12-17T20:44:55+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50935913",
-    "title": "BX3D Engine for NES",
-    "url": "https://www.bxfoundry.com/bx3d/",
-    "source": "hackernews",
-    "score": 27.0,
-    "published_at": "2026-12-17T14:05:39+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50933214",
-    "title": "Sergey Brin's remaking of Google",
-    "url": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
-    "source": "hackernews",
-    "score": 45.0,
-    "published_at": "2026-12-17T09:30:01+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50924121",
-    "title": "Internet Friends",
-    "url": "https://xkcd.com/3338/",
-    "source": "hackernews",
-    "score": 1072.0,
-    "published_at": "2026-12-16T18:53:47+00:00",
     "summary": "",
     "key_points": []
   }
