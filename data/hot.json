@@ -1,5 +1,325 @@
 [
   {
+    "id": "lobsters:qnqjwa",
+    "title": "So, I rewrote my game in C3",
+    "url": "https://www.youtube.com/watch?v=Cz3uqZJfPNA",
+    "source": "lobsters",
+    "score": 2.0,
+    "published_at": "2026-12-23T06:49:15.170-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:7ksczq",
+    "title": "Tree biasing in the Fidget bytecode interpreter",
+    "url": "https://mattkeeter.com/blog/2026-12-22-tree-biasing",
+    "source": "lobsters",
+    "score": 2.0,
+    "published_at": "2026-12-23T06:54:55.716-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:wysxm4",
+    "title": "The Linn Rekursiv Story",
+    "url": "https://www.merlintec.com/old-self-interest/msg00259.html",
+    "source": "lobsters",
+    "score": 5.0,
+    "published_at": "2026-12-23T06:30:49.120-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:92kjv2",
+    "title": "What the hell happened to SkyMall's IP addresses?",
+    "url": "https://quin.fyi/posts/skymall.html",
+    "source": "lobsters",
+    "score": 1.0,
+    "published_at": "2026-12-23T11:31:31.250-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:wpz5w2",
+    "title": "Predictive store forwarding on Zen 3",
+    "url": "https://hexrat.cc/pages/blog/2026_12_23",
+    "source": "lobsters",
+    "score": 5.0,
+    "published_at": "2026-12-23T08:20:08.598-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:u6lrzv",
+    "title": "Please just email me security reports",
+    "url": "https://lobste.rs/s/u6lrzv",
+    "source": "lobsters",
+    "score": 61.0,
+    "published_at": "2026-12-23T08:38:59.012-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1266858",
+    "title": "[HyperAPI 中转站]的老友们来领鸡蛋了，评论留 ID，送$15 体验额度",
+    "url": "https://www.v2ex.com/t/1266858",
+    "source": "v2ex",
+    "score": 192.0,
+    "published_at": "2026-12-23T02:22:33+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1266936",
+    "title": "A6API：每天可领 1000 万 token，万家商家比价，留言 ID 再加 1000 万",
+    "url": "https://www.v2ex.com/t/1266936",
+    "source": "v2ex",
+    "score": 322.0,
+    "published_at": "2026-12-23T05:42:51+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7721559128947507209",
+    "title": "2026 JueJinXLab 年度大会将于 12 月 26 日在深圳举行，四大分会场议程公布",
+    "url": "https://juejin.cn/post/7721559128947507209",
+    "source": "juejin",
+    "score": 0.199377,
+    "published_at": "2026-12-21T09:21:41+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7722033861765382163",
+    "title": "Opus5.6卖家秀和买家秀完整版",
+    "url": "https://juejin.cn/post/7722033861765382163",
+    "source": "juejin",
+    "score": 1.02053862,
+    "published_at": "2026-12-23T02:52:52+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7722305708806176806",
+    "title": "为什么大厂前端出来，在小公司反而干不下去？",
+    "url": "https://juejin.cn/post/7722305708806176806",
+    "source": "juejin",
+    "score": 2.2915799,
+    "published_at": "2026-12-23T08:22:05+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51023701",
+    "title": "GLM-5.4 Weights Released",
+    "url": "https://huggingface.co/zai-org/GLM-5.4",
+    "source": "hackernews",
+    "score": 268.0,
+    "published_at": "2026-12-23T14:42:01+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51022771",
+    "title": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
+    "url": "https://sunfield.dev/alexandria",
+    "source": "hackernews",
+    "score": 29.0,
+    "published_at": "2026-12-23T13:25:58+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51025030",
+    "title": "Anthropic doesn't need you forever",
+    "url": "https://news.ycombinator.com/item?id=51025030",
+    "source": "hackernews",
+    "score": 42.0,
+    "published_at": "2026-12-23T16:13:27+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51021542",
+    "title": "Ask HN: What is your experience with DeepSeek harness?",
+    "url": "https://news.ycombinator.com/item?id=51021542",
+    "source": "hackernews",
+    "score": 136.0,
+    "published_at": "2026-12-23T11:29:39+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51024575",
+    "title": "The Economics of Shitposting",
+    "url": "https://artificialconfidence.com/p/the-economics-of-shitposting",
+    "source": "hackernews",
+    "score": 14.0,
+    "published_at": "2026-12-23T15:42:18+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51023585",
+    "title": "Calgary Compression Challenge",
+    "url": "https://mattmahoney.net/dc/calgary.html",
+    "source": "hackernews",
+    "score": 32.0,
+    "published_at": "2026-12-23T14:32:22+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51002242",
+    "title": "Rust Tokio Mutex vs. Std Mutex",
+    "url": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
+    "source": "hackernews",
+    "score": 66.0,
+    "published_at": "2026-12-22T05:37:13+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51002059",
+    "title": "Learn You Galois Fields for Great Good",
+    "url": "https://xorvoid.com/galois_fields_for_great_good_00.html",
+    "source": "hackernews",
+    "score": 113.0,
+    "published_at": "2026-12-22T05:10:47+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:50919927",
+    "title": "Finding Shakespeare in a Haystack",
+    "url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
+    "source": "hackernews",
+    "score": 56.0,
+    "published_at": "2026-12-16T14:11:47+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51003493",
+    "title": "The vet who bought a field near Mantua and turned it into a haven for waterbirds",
+    "url": "https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/",
+    "source": "hackernews",
+    "score": 33.0,
+    "published_at": "2026-12-22T08:37:11+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51001215",
+    "title": "C Appreciation: Curl",
+    "url": "https://aartaka.me/curl.html",
+    "source": "hackernews",
+    "score": 90.0,
+    "published_at": "2026-12-22T03:05:33+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51023153",
+    "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+    "url": "https://yle.fi/a/74-20263893",
+    "source": "hackernews",
+    "score": 136.0,
+    "published_at": "2026-12-23T14:00:19+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51022222",
+    "title": "Companies Race to Make Their Cochlear Implants Invisible",
+    "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+    "source": "hackernews",
+    "score": 74.0,
+    "published_at": "2026-12-23T12:36:47+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51022194",
+    "title": "The UK Web Archive: continuing our work behind the scenes",
+    "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+    "source": "hackernews",
+    "score": 87.0,
+    "published_at": "2026-12-23T12:33:51+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51022690",
+    "title": "Undocumented Hacker News Features",
+    "url": "https://github.com/minimaxir/hacker-news-undocumented",
+    "source": "hackernews",
+    "score": 385.0,
+    "published_at": "2026-12-23T13:18:34+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51025904",
+    "title": "Inference Engineering for Decision Models",
+    "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+    "source": "hackernews",
+    "score": 6.0,
+    "published_at": "2026-12-23T17:15:15+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51022703",
+    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "source": "hackernews",
+    "score": 437.0,
+    "published_at": "2026-12-23T13:19:20+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51025439",
+    "title": "OSS Scanner: Early results and updates",
+    "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+    "source": "hackernews",
+    "score": 27.0,
+    "published_at": "2026-12-23T16:41:44+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51022963",
+    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "url": "https://github.com/erfanzar/inferrex",
+    "source": "hackernews",
+    "score": 223.0,
+    "published_at": "2026-12-23T13:43:24+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51025260",
+    "title": "Beating optimized CUDA with ordinary Rust",
+    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+    "source": "hackernews",
+    "score": 97.0,
+    "published_at": "2026-12-23T16:29:20+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51025885",
+    "title": "Shellvetica",
+    "url": "https://eieio.games/shellvetica/",
+    "source": "hackernews",
+    "score": 188.0,
+    "published_at": "2026-12-23T17:13:48+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:hwzqbg",
     "title": "How fair is the lobste.rs' community regarding self-promo? (2025)",
     "url": "https://aneeshdurg.me/posts/2025/06/12-lobsters/",
@@ -4676,326 +4996,6 @@
     "source": "lobsters",
     "score": 7.0,
     "published_at": "2026-12-19T01:54:43.395-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:vvvp9q",
-    "title": "XMPP Channel Binding",
-    "url": "https://blog.prosody.im/channel-binding/",
-    "source": "lobsters",
-    "score": 3.0,
-    "published_at": "2026-12-19T04:50:04.257-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:ix3r0y",
-    "title": "Now you can change GNOME default terminal",
-    "url": "https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/",
-    "source": "lobsters",
-    "score": 5.0,
-    "published_at": "2026-12-19T05:16:40.355-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1265904",
-    "title": "有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？",
-    "url": "https://www.v2ex.com/t/1265904",
-    "source": "v2ex",
-    "score": 34.0,
-    "published_at": "2026-12-19T07:02:41+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1265865",
-    "title": "购买美区礼品卡不用的时候不要兑换在 apple 账号中，因为账号被封，钱就没了",
-    "url": "https://www.v2ex.com/t/1265865",
-    "source": "v2ex",
-    "score": 38.0,
-    "published_at": "2026-12-19T02:51:13+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1265929",
-    "title": "尊界 V800 S800 等召回",
-    "url": "https://www.v2ex.com/t/1265929",
-    "source": "v2ex",
-    "score": 38.0,
-    "published_at": "2026-12-19T09:05:30+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1265867",
-    "title": "参考 https://edge.v2ex.com/t/1259198 规范做了个 ios 的液态玻璃",
-    "url": "https://www.v2ex.com/t/1265867",
-    "source": "v2ex",
-    "score": 50.0,
-    "published_at": "2026-12-19T03:06:38+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1265863",
-    "title": "你们的 Claude 日常够用嘛",
-    "url": "https://www.v2ex.com/t/1265863",
-    "source": "v2ex",
-    "score": 52.0,
-    "published_at": "2026-12-19T02:45:14+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1265888",
-    "title": "@88.com 完美邮箱即将停止运营",
-    "url": "https://www.v2ex.com/t/1265888",
-    "source": "v2ex",
-    "score": 64.0,
-    "published_at": "2026-12-19T05:20:11+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7719770507374002216",
-    "title": "Vue3 实现输入框 AI 灰色补全（Ghost Text）：防抖、AbortController 取消与 Tab 采纳",
-    "url": "https://juejin.cn/post/7719770507374002216",
-    "source": "juejin",
-    "score": 0.11548681,
-    "published_at": "2026-12-17T01:39:33+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7719736821846163497",
-    "title": " 前端大文件上传别再直接 `new FormData` 了：分片、秒传、断点续传一次讲透",
-    "url": "https://juejin.cn/post/7719736821846163497",
-    "source": "juejin",
-    "score": 0.1250703,
-    "published_at": "2026-12-17T00:56:00+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7720477902139965480",
-    "title": "刚刚，Gemini Helium正式发布， 免费使用！",
-    "url": "https://juejin.cn/post/7720477902139965480",
-    "source": "juejin",
-    "score": 1.20304963,
-    "published_at": "2026-12-19T02:31:26+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7720116681594830863",
-    "title": "谷歌AI家庭组和Antigravity地区问题终解！",
-    "url": "https://juejin.cn/post/7720116681594830863",
-    "source": "juejin",
-    "score": 0.17659764,
-    "published_at": "2026-12-17T13:49:13+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7719818138444103720",
-    "title": "从 ¥4.80 到 ¥0.024，差价 200 倍：彻底讲透大模型计费里的输入、输出与缓存命中",
-    "url": "https://juejin.cn/post/7719818138444103720",
-    "source": "juejin",
-    "score": 0.14828397,
-    "published_at": "2026-12-17T05:59:05+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7720049581874724898",
-    "title": "qiankun 3.0：面向现代浏览器的微前端运行时",
-    "url": "https://juejin.cn/post/7720049581874724898",
-    "source": "juejin",
-    "score": 0.18005419,
-    "published_at": "2026-12-17T09:40:58+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7720206324656357410",
-    "title": "AI 写代码越来越快，我反而更需要统一的架构：开源 kdev，让四端代码长成一个样",
-    "url": "https://juejin.cn/post/7720206324656357410",
-    "source": "juejin",
-    "score": 0.22103457,
-    "published_at": "2026-12-18T06:56:04+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7720318537223340032",
-    "title": "估值 75 亿美元的 Jev，才 3 个月就不火了？",
-    "url": "https://juejin.cn/post/7720318537223340032",
-    "source": "juejin",
-    "score": 0.39605186,
-    "published_at": "2026-12-18T08:23:23+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:HKUDS/Vibe-Trading",
-    "title": "Vibe-Trading",
-    "url": "https://github.com/HKUDS/Vibe-Trading",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:immich-app/immich",
-    "title": "immich",
-    "url": "https://github.com/immich-app/immich",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:seemoo-lab/openhaystack",
-    "title": "openhaystack",
-    "url": "https://github.com/seemoo-lab/openhaystack",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:0x4m4/hexstrike-ai",
-    "title": "hexstrike-ai",
-    "url": "https://github.com/0x4m4/hexstrike-ai",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:antirez/ds4",
-    "title": "ds4",
-    "url": "https://github.com/antirez/ds4",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:HiveForensics-AI/knolo-core",
-    "title": "knolo-core",
-    "url": "https://github.com/HiveForensics-AI/knolo-core",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:sickn33/agentic-awesome-skills",
-    "title": "agentic-awesome-skills",
-    "url": "https://github.com/sickn33/agentic-awesome-skills",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:google/GNM",
-    "title": "GNM",
-    "url": "https://github.com/google/GNM",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50962553",
-    "title": "Show HN: ML News – Hacker News for machine learning related content",
-    "url": "https://mlnews.fyi/",
-    "source": "hackernews",
-    "score": 23.0,
-    "published_at": "2026-12-19T07:25:36+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50964854",
-    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-    "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-    "source": "hackernews",
-    "score": 5.0,
-    "published_at": "2026-12-19T13:39:22+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50924597",
-    "title": "Making Firecracker Deterministic",
-    "url": "https://trigger.dev/blog/deterministic-firecracker-vms",
-    "source": "hackernews",
-    "score": 73.0,
-    "published_at": "2026-12-16T19:22:23+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50912203",
-    "title": "Big Boy's eReader on an ESP32",
-    "url": "https://calmpilot.ink/",
-    "source": "hackernews",
-    "score": 12.0,
-    "published_at": "2026-12-15T23:11:29+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50923654",
-    "title": "Is This a Pigeon? (×300)",
-    "url": "https://johnlian.net/posts/wingdex/",
-    "source": "hackernews",
-    "score": 4.0,
-    "published_at": "2026-12-16T18:25:25+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50931450",
-    "title": "The Interactive Guide to Unicycling",
-    "url": "https://vale.rocks/posts/unicycle-guide",
-    "source": "hackernews",
-    "score": 17.0,
-    "published_at": "2026-12-17T06:03:55+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50964485",
-    "title": "Pwning the Wii: Contentbomb",
-    "url": "https://layle.me/posts/contentbomb/",
-    "source": "hackernews",
-    "score": 3.0,
-    "published_at": "2026-12-19T12:47:13+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50915267",
-    "title": "PureDarwin 2026.12: A Fresh Start",
-    "url": "https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html",
-    "source": "hackernews",
-    "score": 61.0,
-    "published_at": "2026-12-16T05:21:34+00:00",
     "summary": "",
     "key_points": []
   }
