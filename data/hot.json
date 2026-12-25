@@ -1,5 +1,305 @@
 [
   {
+    "id": "lobsters:qfsoht",
+    "title": "Writing an ASan Runtime in Zig #0",
+    "url": "https://dzfrias.dev/blog/asan-zig-0/",
+    "source": "lobsters",
+    "score": 4.0,
+    "published_at": "2026-12-24T22:55:09.562-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:rov17e",
+    "title": "Scheme Index (R7RS large + SRFIs)",
+    "url": "https://scheme-index.aartaka.me/r7rs_all.html",
+    "source": "lobsters",
+    "score": 5.0,
+    "published_at": "2026-12-24T21:20:52.380-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:folnqa",
+    "title": "ZeroTier data security incident",
+    "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+    "source": "lobsters",
+    "score": 5.0,
+    "published_at": "2026-12-25T01:32:57.189-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:bbzmrx",
+    "title": "My vibe-coded Go WiFi supplicant gets me online",
+    "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+    "source": "lobsters",
+    "score": 3.0,
+    "published_at": "2026-12-25T02:41:55.519-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:zkkjzg",
+    "title": "IRC docs and links",
+    "url": "https://ircdocs.horse/",
+    "source": "lobsters",
+    "score": 10.0,
+    "published_at": "2026-12-24T23:03:31.052-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1267452",
+    "title": "情绪价值到底是什么？",
+    "url": "https://www.v2ex.com/t/1267452",
+    "source": "v2ex",
+    "score": 138.0,
+    "published_at": "2026-12-25T01:12:18+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1267446",
+    "title": "壮男夏天都觉得冷，听劝去测了维生素 D，才 11 点多",
+    "url": "https://www.v2ex.com/t/1267446",
+    "source": "v2ex",
+    "score": 142.0,
+    "published_at": "2026-12-25T01:00:17+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1267535",
+    "title": "有人看过那个东大校长办公室爆炸的帖子吗",
+    "url": "https://www.v2ex.com/t/1267535",
+    "source": "v2ex",
+    "score": 156.0,
+    "published_at": "2026-12-25T04:04:28+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1267570",
+    "title": "明年可能真的是软件公司的生死之年了，锻炼身体吧各位。",
+    "url": "https://www.v2ex.com/t/1267570",
+    "source": "v2ex",
+    "score": 166.0,
+    "published_at": "2026-12-25T06:01:02+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1267469",
+    "title": "你有没有那些之前一个人想做但做不到, 现在有了 AI 实现的东西?",
+    "url": "https://www.v2ex.com/t/1267469",
+    "source": "v2ex",
+    "score": 180.0,
+    "published_at": "2026-12-25T01:49:58+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1267540",
+    "title": "你知道为什么华为无法给职场霸凌踩刹车吗？",
+    "url": "https://www.v2ex.com/t/1267540",
+    "source": "v2ex",
+    "score": 196.0,
+    "published_at": "2026-12-25T04:32:01+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1267393",
+    "title": "有多少兄弟已经靠独立开发或者 OPC，稳定月入 1w+ 了？",
+    "url": "https://www.v2ex.com/t/1267393",
+    "source": "v2ex",
+    "score": 214.0,
+    "published_at": "2026-12-24T14:32:08+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7722265167367045183",
+    "title": "订单 30 分钟未支付自动关闭：RabbitMQ、RocketMQ、Kafka 三套方案与幂等实战",
+    "url": "https://juejin.cn/post/7722265167367045183",
+    "source": "juejin",
+    "score": 0.18481791,
+    "published_at": "2026-12-23T05:38:50+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7722347206410289202",
+    "title": "我懂个锤子，你看着办",
+    "url": "https://juejin.cn/post/7722347206410289202",
+    "source": "juejin",
+    "score": 0.19218285,
+    "published_at": "2026-12-23T09:48:50+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7722382025471541299",
+    "title": "写了 4 年 Rust，我感觉回不去了",
+    "url": "https://juejin.cn/post/7722382025471541299",
+    "source": "juejin",
+    "score": 0.36030846,
+    "published_at": "2026-12-24T01:00:02+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7722404239179726898",
+    "title": "既然有组件了，尤雨溪为什么还要设计插槽？",
+    "url": "https://juejin.cn/post/7722404239179726898",
+    "source": "juejin",
+    "score": 0.26082931,
+    "published_at": "2026-12-23T14:31:09+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7722398317083394057",
+    "title": "C 盘爆红半年，用了电脑管家也没用，直到我在 GitHub 挖到这个开源神器",
+    "url": "https://juejin.cn/post/7722398317083394057",
+    "source": "juejin",
+    "score": 0.36979384,
+    "published_at": "2026-12-24T00:25:28+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7722320860983820339",
+    "title": "彻底成功！我用 WorkBuddy + Obsidian 搭了一套个人专属知识库",
+    "url": "https://juejin.cn/post/7722320860983820339",
+    "source": "juejin",
+    "score": 0.26058969,
+    "published_at": "2026-12-23T08:39:15+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7722742431653740570",
+    "title": "团队用上 AI 半年，加班时长没降反升！",
+    "url": "https://juejin.cn/post/7722742431653740570",
+    "source": "juejin",
+    "score": 0.7475679,
+    "published_at": "2026-12-24T10:00:09+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7722299701261729846",
+    "title": "为什么越来越多人用 OpenIDEA？",
+    "url": "https://juejin.cn/post/7722299701261729846",
+    "source": "juejin",
+    "score": 0.36147298,
+    "published_at": "2026-12-23T07:10:48+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7722698251677925391",
+    "title": "失业半月谈",
+    "url": "https://juejin.cn/post/7722698251677925391",
+    "source": "juejin",
+    "score": 1.60182182,
+    "published_at": "2026-12-24T14:33:23+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "github-trending:DenisSergeevitch/ex-ussr-kinship-research",
+    "title": "ex-ussr-kinship-research",
+    "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
+    "source": "github-trending",
+    "score": 50.0,
+    "published_at": "",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51046210",
+    "title": "Windows 3.1 source code from OS/2 leaked",
+    "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+    "source": "hackernews",
+    "score": 77.0,
+    "published_at": "2026-12-25T04:43:34+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51045657",
+    "title": "Anacron was backdoored, what now",
+    "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+    "source": "hackernews",
+    "score": 67.0,
+    "published_at": "2026-12-25T03:05:17+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51046929",
+    "title": "CollectWise (YC F24) Is Hiring",
+    "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+    "source": "hackernews",
+    "score": 1.0,
+    "published_at": "2026-12-25T07:01:20+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51045551",
+    "title": "Zerotier Data Security Incident",
+    "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+    "source": "hackernews",
+    "score": 112.0,
+    "published_at": "2026-12-25T02:49:27+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51046821",
+    "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+    "url": "https://regolith-desktop.com/",
+    "source": "hackernews",
+    "score": 38.0,
+    "published_at": "2026-12-25T06:44:12+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51046539",
+    "title": "Evenlab, a new color space",
+    "url": "https://meetevenlab.vercel.app/",
+    "source": "hackernews",
+    "score": 51.0,
+    "published_at": "2026-12-25T05:54:30+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51045612",
+    "title": "What's New in Ruby 4.1",
+    "url": "https://nithinbekal.com/posts/ruby-4-1/",
+    "source": "hackernews",
+    "score": 163.0,
+    "published_at": "2026-12-25T02:58:54+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51046440",
+    "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+    "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+    "source": "hackernews",
+    "score": 607.0,
+    "published_at": "2026-12-25T05:34:38+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:lawhyh",
     "title": "The day mathematics changed: the AI crisis - Alain Goriely",
     "url": "https://www.youtube.com/watch?v=gnOr9TbViPk",
@@ -4696,306 +4996,6 @@
     "source": "hackernews",
     "score": 254.0,
     "published_at": "2026-12-21T13:58:01+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50988103",
-    "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-    "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-    "source": "hackernews",
-    "score": 950.0,
-    "published_at": "2026-12-21T09:32:34+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50989370",
-    "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
-    "url": "https://actionmeshv2.rsabathier.com/",
-    "source": "hackernews",
-    "score": 91.0,
-    "published_at": "2026-12-21T12:01:44+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50988234",
-    "title": "Working on Servo and improving the web platform for everyone",
-    "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-    "source": "hackernews",
-    "score": 285.0,
-    "published_at": "2026-12-21T09:47:28+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50991037",
-    "title": "Darktable 5.8.0 Released",
-    "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
-    "source": "hackernews",
-    "score": 56.0,
-    "published_at": "2026-12-21T14:25:54+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50991498",
-    "title": "The Anti-Singularity",
-    "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
-    "source": "hackernews",
-    "score": 40.0,
-    "published_at": "2026-12-21T14:56:45+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50989948",
-    "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-    "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-    "source": "hackernews",
-    "score": 157.0,
-    "published_at": "2026-12-21T12:54:46+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50990663",
-    "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-    "url": "https://openai.com/index/gpt-ada-physics/",
-    "source": "hackernews",
-    "score": 102.0,
-    "published_at": "2026-12-21T13:56:21+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50991112",
-    "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
-    "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-    "source": "hackernews",
-    "score": 72.0,
-    "published_at": "2026-12-21T14:31:34+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50991352",
-    "title": "Anthropic Wants to End Humanity's Good Fortunes",
-    "url": "https://simmsreeve.com/blog/lucky/",
-    "source": "hackernews",
-    "score": 248.0,
-    "published_at": "2026-12-21T14:47:45+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:zorod5",
-    "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
-    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-    "source": "lobsters",
-    "score": 0.0,
-    "published_at": "2026-12-20T21:16:20.269-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:y0iwmd",
-    "title": "We're probably looking at the end of running \"stable versions\"",
-    "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
-    "source": "lobsters",
-    "score": 4.0,
-    "published_at": "2026-12-20T20:13:03.715-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:kwsiyu",
-    "title": "The Invisible Prison",
-    "url": "https://www.youtube.com/watch?v=8v0lqe8j58Y",
-    "source": "lobsters",
-    "score": 2.0,
-    "published_at": "2026-12-20T22:19:21.997-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:v42p9p",
-    "title": "Pattern Matching for C++29",
-    "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
-    "source": "lobsters",
-    "score": 2.0,
-    "published_at": "2026-12-20T23:25:36.825-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:l1bhmq",
-    "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
-    "url": "https://words.filippo.io/yubikey-agent-pqc/",
-    "source": "lobsters",
-    "score": 12.0,
-    "published_at": "2026-12-20T19:56:05.121-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1266111",
-    "title": "让 Astra 审核一个大型代码库，每一轮都可以找出新的 P2 P3 问题，你遇到这种情况你怎么办？",
-    "url": "https://www.v2ex.com/t/1266111",
-    "source": "v2ex",
-    "score": 94.0,
-    "published_at": "2026-12-20T14:43:04+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1266141",
-    "title": "做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了",
-    "url": "https://www.v2ex.com/t/1266141",
-    "source": "v2ex",
-    "score": 98.0,
-    "published_at": "2026-12-21T00:10:50+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1266229",
-    "title": "为什么有人觉得 DeepSeek 行？",
-    "url": "https://www.v2ex.com/t/1266229",
-    "source": "v2ex",
-    "score": 120.0,
-    "published_at": "2026-12-21T03:07:15+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1266158",
-    "title": "v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下",
-    "url": "https://www.v2ex.com/t/1266158",
-    "source": "v2ex",
-    "score": 122.0,
-    "published_at": "2026-12-21T01:14:12+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1266150",
-    "title": "银河定投纳指和买红利低波 ETF 的神，股票也有免 5 的",
-    "url": "https://www.v2ex.com/t/1266150",
-    "source": "v2ex",
-    "score": 128.0,
-    "published_at": "2026-12-21T01:03:50+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1266173",
-    "title": "找了三个月的工作，发现不止是互联网寒冬 而是互联网冰河时代",
-    "url": "https://www.v2ex.com/t/1266173",
-    "source": "v2ex",
-    "score": 132.0,
-    "published_at": "2026-12-21T01:41:28+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1266151",
-    "title": "哪怕是奔往铁人三项的路上，也要开心的度过，第二个游戏上线，继续前 100 给铜",
-    "url": "https://www.v2ex.com/t/1266151",
-    "source": "v2ex",
-    "score": 186.0,
-    "published_at": "2026-12-21T01:04:51+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1266256",
-    "title": "坐在工位上，眼泪止不住",
-    "url": "https://www.v2ex.com/t/1266256",
-    "source": "v2ex",
-    "score": 206.0,
-    "published_at": "2026-12-21T03:32:21+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7720484966560579593",
-    "title": "Skydive：把智能体带入实时语音时代，背后的原理是什么？",
-    "url": "https://juejin.cn/post/7720484966560579593",
-    "source": "juejin",
-    "score": 0.10668454,
-    "published_at": "2026-12-18T14:18:59+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7720948298132504614",
-    "title": "Claude Code 连发两大工程升级：Skills over MCP 正式版与 /eval-builder 评测闭环拆解",
-    "url": "https://juejin.cn/post/7720948298132504614",
-    "source": "juejin",
-    "score": 0.59547028,
-    "published_at": "2026-12-20T13:39:32+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7721000411995144235",
-    "title": "栗子前端技术周刊第 159 期 - 2026 JavaScript 现状调查结果、pnpm 13 Alpha...",
-    "url": "https://juejin.cn/post/7721000411995144235",
-    "source": "juejin",
-    "score": 2.63989587,
-    "published_at": "2026-12-21T00:49:08+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7720444547285499919",
-    "title": "开源 3 天狂揽 2.6 万 Star！用嘴就能让 AI 操作电脑，开源版 Skydive",
-    "url": "https://juejin.cn/post/7720444547285499919",
-    "source": "juejin",
-    "score": 0.13205529,
-    "published_at": "2026-12-18T09:55:52+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7721175831317970995",
-    "title": "Flutter 官方要把 Android 和 iOS 也做成可插拔平台了，这对鸿蒙意味着什么？",
-    "url": "https://juejin.cn/post/7721175831317970995",
-    "source": "juejin",
-    "score": 3.33976867,
-    "published_at": "2026-12-21T01:05:56+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7720503508432453672",
-    "title": "为什么有的程序员一直在做需求，而有的人却主导大型项目？",
-    "url": "https://juejin.cn/post/7720503508432453672",
-    "source": "juejin",
-    "score": 0.12800928,
-    "published_at": "2026-12-18T13:56:54+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7720607429013454886",
-    "title": "Bun 1.5 发布：TypeScript 能编译成原生程序，启动快 4.7 倍",
-    "url": "https://juejin.cn/post/7720607429013454886",
-    "source": "juejin",
-    "score": 0.25477136,
-    "published_at": "2026-12-19T12:49:30+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7720206324656685090",
-    "title": "看完 Skydive 这 10 个玩法，第一次见到 ChatGPT 的感觉又回来了。。。",
-    "url": "https://juejin.cn/post/7720206324656685090",
-    "source": "juejin",
-    "score": 0.14279867,
-    "published_at": "2026-12-18T07:53:39+00:00",
     "summary": "",
     "key_points": []
   }
