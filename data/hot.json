@@ -1,5 +1,265 @@
 [
   {
+    "id": "lobsters:qhu8j9",
+    "title": "What makes a Quantum Programming Language?",
+    "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+    "source": "lobsters",
+    "score": 2.0,
+    "published_at": "2026-12-25T11:32:22.434-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:psr9vz",
+    "title": "Dev Mystery Hunt",
+    "url": "https://www.youtube.com/watch?v=GLnhonvVacE",
+    "source": "lobsters",
+    "score": 3.0,
+    "published_at": "2026-12-25T12:02:55.971-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7722149196346310710",
+    "title": "Anthropic 不让人研究预训练，7000 个仓库把它拉黑",
+    "url": "https://juejin.cn/post/7722149196346310710",
+    "source": "juejin",
+    "score": 0.13349152,
+    "published_at": "2026-12-23T04:10:00+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51051388",
+    "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+    "url": "https://microsprite.com/",
+    "source": "hackernews",
+    "score": 38.0,
+    "published_at": "2026-12-25T17:03:56+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51049564",
+    "title": "A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker",
+    "url": "https://progklub.si/news/programmable-christmas-tree/",
+    "source": "hackernews",
+    "score": 22.0,
+    "published_at": "2026-12-25T13:50:14+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51047663",
+    "title": "C-Portify: USB-B to USB-C conversion kit",
+    "url": "https://github.com/1c3d1v3r/C-Portify",
+    "source": "hackernews",
+    "score": 72.0,
+    "published_at": "2026-12-25T09:12:35+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51048204",
+    "title": "A V.92 software modem that connects to real modems, plus the BBS",
+    "url": "https://github.com/D-Modem",
+    "source": "hackernews",
+    "score": 23.0,
+    "published_at": "2026-12-25T10:52:14+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51051835",
+    "title": "Leonard Bernstein – What is a Melody? [video]",
+    "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+    "source": "hackernews",
+    "score": 18.0,
+    "published_at": "2026-12-25T17:44:51+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51052017",
+    "title": "What makes a quantum programming language?",
+    "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+    "source": "hackernews",
+    "score": 29.0,
+    "published_at": "2026-12-25T17:59:16+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51052794",
+    "title": "Jev 1.16",
+    "url": "https://typesafe.ai/blog/jev-1-16",
+    "source": "hackernews",
+    "score": 101.0,
+    "published_at": "2026-12-25T19:15:02+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51051727",
+    "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+    "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+    "source": "hackernews",
+    "score": 28.0,
+    "published_at": "2026-12-25T17:35:19+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51051252",
+    "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+    "url": "https://rejigged.app/",
+    "source": "hackernews",
+    "score": 51.0,
+    "published_at": "2026-12-25T16:49:28+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51046184",
+    "title": "A proposal for a new KDE design system",
+    "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+    "source": "hackernews",
+    "score": 42.0,
+    "published_at": "2026-12-25T04:38:21+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51052555",
+    "title": "Why does England have green belts?",
+    "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
+    "source": "hackernews",
+    "score": 20.0,
+    "published_at": "2026-12-25T18:49:05+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51053701",
+    "title": "Recreation of the EIM-1 wedding alignment incident",
+    "url": "https://heartofthelake.art/",
+    "source": "hackernews",
+    "score": 11.0,
+    "published_at": "2026-12-25T20:44:57+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51053113",
+    "title": "Hy4.1 Flash",
+    "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+    "source": "hackernews",
+    "score": 70.0,
+    "published_at": "2026-12-25T19:50:33+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51048642",
+    "title": "The Teletext Museum",
+    "url": "https://teletext.mb21.co.uk/",
+    "source": "hackernews",
+    "score": 25.0,
+    "published_at": "2026-12-25T12:03:11+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51051890",
+    "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+    "url": "https://github.com/italianconcerto/roguelm",
+    "source": "hackernews",
+    "score": 46.0,
+    "published_at": "2026-12-25T17:48:18+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51052301",
+    "title": "Challenging projects every programmer should try (2019)",
+    "url": "https://austinhenley.com/blog/challengingprojects.html",
+    "source": "hackernews",
+    "score": 83.0,
+    "published_at": "2026-12-25T18:26:27+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51051998",
+    "title": "World's largest telescope dome perform its first half-turn",
+    "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+    "source": "hackernews",
+    "score": 26.0,
+    "published_at": "2026-12-25T17:57:49+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51053511",
+    "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+    "url": "https://github.com/daedlock/hyperbox",
+    "source": "hackernews",
+    "score": 30.0,
+    "published_at": "2026-12-25T20:26:59+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51052363",
+    "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+    "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+    "source": "hackernews",
+    "score": 51.0,
+    "published_at": "2026-12-25T18:32:19+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51049767",
+    "title": "Post-Millennium Problem 1",
+    "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+    "source": "hackernews",
+    "score": 44.0,
+    "published_at": "2026-12-25T14:11:51+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51053961",
+    "title": "/visualize (open-source skill to visualize anything)",
+    "url": "https://aaryan1524.github.io/Visualize/",
+    "source": "hackernews",
+    "score": 29.0,
+    "published_at": "2026-12-25T21:11:10+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51053272",
+    "title": "I Built a Ruby Compiler",
+    "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+    "source": "hackernews",
+    "score": 48.0,
+    "published_at": "2026-12-25T20:05:39+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51052051",
+    "title": "Freenet 1.0",
+    "url": "https://freenet.org/about/news/freenet-1-0/",
+    "source": "hackernews",
+    "score": 436.0,
+    "published_at": "2026-12-25T18:01:56+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:oyfp7p",
     "title": "I built a live commentator for my kids' table hockey game",
     "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
@@ -4736,266 +4996,6 @@
     "source": "hackernews",
     "score": 29.0,
     "published_at": "2026-12-21T20:41:55+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50994523",
-    "title": "Git 2.98.0 Released",
-    "url": "https://lwn.net/Articles/1115628/",
-    "source": "hackernews",
-    "score": 59.0,
-    "published_at": "2026-12-21T18:24:44+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50998337",
-    "title": "The unreasonable effectiveness of affine transformations",
-    "url": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
-    "source": "hackernews",
-    "score": 8.0,
-    "published_at": "2026-12-21T22:14:26+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50960488",
-    "title": "Vending-Bench 3",
-    "url": "https://andonlabs.com/evals/vending-bench-3",
-    "source": "hackernews",
-    "score": 63.0,
-    "published_at": "2026-12-19T02:07:57+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50994499",
-    "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
-    "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
-    "source": "hackernews",
-    "score": 83.0,
-    "published_at": "2026-12-21T18:23:27+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50969929",
-    "title": "Old Intel Datasheets Are a Mess",
-    "url": "https://www.os2museum.com/wp/learn-something-old-every-day-part-xxii-old-intel-datasheets-are-a-mess/",
-    "source": "hackernews",
-    "score": 10.0,
-    "published_at": "2026-12-19T20:42:17+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50997263",
-    "title": "macOS Golden Gate 27.3.1 Released",
-    "url": "https://support.apple.com/en-us/150285",
-    "source": "hackernews",
-    "score": 45.0,
-    "published_at": "2026-12-21T20:56:46+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50994244",
-    "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-    "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
-    "source": "hackernews",
-    "score": 582.0,
-    "published_at": "2026-12-21T18:04:34+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50995231",
-    "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-    "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-    "source": "hackernews",
-    "score": 85.0,
-    "published_at": "2026-12-21T19:10:16+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50997945",
-    "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
-    "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
-    "source": "hackernews",
-    "score": 27.0,
-    "published_at": "2026-12-21T21:46:34+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50994007",
-    "title": "Google Antigravity on Android and iOS",
-    "url": "https://antigravity.google/blog/antigravity-mobile/",
-    "source": "hackernews",
-    "score": 301.0,
-    "published_at": "2026-12-21T17:48:14+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50993391",
-    "title": "Pi Roam",
-    "url": "https://pi.dev/roam",
-    "source": "hackernews",
-    "score": 601.0,
-    "published_at": "2026-12-21T17:05:56+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50997270",
-    "title": "Portugal's largest bank shuts website and app after cyberattack",
-    "url": "https://www.cgd.pt/",
-    "source": "hackernews",
-    "score": 110.0,
-    "published_at": "2026-12-21T20:57:27+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50997451",
-    "title": "Starship Flight 16",
-    "url": "https://www.spacex.com/launches/starship-flight-16",
-    "source": "hackernews",
-    "score": 158.0,
-    "published_at": "2026-12-21T21:10:34+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50996047",
-    "title": "Upload your agent logs to accelerate open-source LLM research",
-    "url": "https://commontraces.org/",
-    "source": "hackernews",
-    "score": 169.0,
-    "published_at": "2026-12-21T19:52:37+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50997088",
-    "title": "Don't cancel your subscriptions, open-source your traces",
-    "url": "https://www.jonat.li/writing/share-your-traces",
-    "source": "hackernews",
-    "score": 334.0,
-    "published_at": "2026-12-21T20:45:25+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50995718",
-    "title": "Opus 5.6 and Sonnet 5.6",
-    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-    "source": "hackernews",
-    "score": 788.0,
-    "published_at": "2026-12-21T19:36:02+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:cjqfr9",
-    "title": "Temporal v1.0: temporal_rs is now temporal",
-    "url": "https://boajs.dev/blog/2026/12/21/temporal-release-1-0",
-    "source": "lobsters",
-    "score": 1.0,
-    "published_at": "2026-12-21T06:20:06.101-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:ov89nc",
-    "title": "GitHub Apps now trust Actions workflows as credentials",
-    "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
-    "source": "lobsters",
-    "score": 5.0,
-    "published_at": "2026-12-21T06:23:37.471-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:vcymlg",
-    "title": "Migrating from HCP Terraform to OpenTofu: What We Learned",
-    "url": "https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/",
-    "source": "lobsters",
-    "score": 8.0,
-    "published_at": "2026-12-21T03:56:42.867-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:fi3g6k",
-    "title": "How well does your favorite database simplify a WHERE filter?",
-    "url": "https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1",
-    "source": "lobsters",
-    "score": 3.0,
-    "published_at": "2026-12-21T08:10:09.241-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:pp8kbt",
-    "title": "What are you doing this week?",
-    "url": "https://lobste.rs/s/pp8kbt",
-    "source": "lobsters",
-    "score": 7.0,
-    "published_at": "2026-12-21T04:33:52.730-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:vz2uyr",
-    "title": "Guix deployed on Top-500 supercomputer Adastra",
-    "url": "https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/",
-    "source": "lobsters",
-    "score": 14.0,
-    "published_at": "2026-12-21T04:47:39.081-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:widi4g",
-    "title": "Working on Servo and improving the web platform for everyone",
-    "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-    "source": "lobsters",
-    "score": 33.0,
-    "published_at": "2026-12-21T04:14:58.706-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:ptiq4n",
-    "title": "I want to write good documentation, how do I become a better technical writer?",
-    "url": "https://lobste.rs/s/ptiq4n",
-    "source": "lobsters",
-    "score": 43.0,
-    "published_at": "2026-12-21T04:44:11.821-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1266222",
-    "title": "2026 年最值得购买的电子产品: OPPO Pad Mini",
-    "url": "https://www.v2ex.com/t/1266222",
-    "source": "v2ex",
-    "score": 168.0,
-    "published_at": "2026-12-21T02:54:13+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1266312",
-    "title": "考研失败了,我该怎么办",
-    "url": "https://www.v2ex.com/t/1266312",
-    "source": "v2ex",
-    "score": 174.0,
-    "published_at": "2026-12-21T06:53:23+00:00",
     "summary": "",
     "key_points": []
   }
