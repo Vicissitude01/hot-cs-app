@@ -1,5 +1,135 @@
 [
   {
+    "id": "lobsters:5zcxj3",
+    "title": "Vistara: Making CXL Real",
+    "url": "https://assets.kad8.com/vistara_camera_ready.pdf",
+    "source": "lobsters",
+    "score": 1.0,
+    "published_at": "2026-12-27T15:23:09.106-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:0cdj7u",
+    "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+    "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+    "source": "lobsters",
+    "score": 3.0,
+    "published_at": "2026-12-27T12:10:59.371-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:8skmvv",
+    "title": "Dither Programming Language",
+    "url": "https://dither-lang.netlify.app/",
+    "source": "lobsters",
+    "score": 2.0,
+    "published_at": "2026-12-27T15:14:02.320-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:vbndef",
+    "title": "ARMing Java: digging into an obscure hardware JVM",
+    "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+    "source": "lobsters",
+    "score": 7.0,
+    "published_at": "2026-12-27T12:09:04.835-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51018813",
+    "title": "The Vindication of Ernst Mach?",
+    "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+    "source": "hackernews",
+    "score": 14.0,
+    "published_at": "2026-12-23T05:39:38+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51042938",
+    "title": "Frequency Modulation Synthesis",
+    "url": "https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/",
+    "source": "hackernews",
+    "score": 9.0,
+    "published_at": "2026-12-24T21:23:17+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51075782",
+    "title": "Windows 3.1 source code leaked",
+    "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+    "source": "hackernews",
+    "score": 103.0,
+    "published_at": "2026-12-27T16:58:30+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51077295",
+    "title": "The anime girl blocking bots from websites",
+    "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+    "source": "hackernews",
+    "score": 62.0,
+    "published_at": "2026-12-27T19:34:00+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51076992",
+    "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+    "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+    "source": "hackernews",
+    "score": 16.0,
+    "published_at": "2026-12-27T19:02:55+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51024725",
+    "title": "Predictive store forwarding on Zen 3",
+    "url": "https://hexrat.cc/pages/blog/2026_12_23",
+    "source": "hackernews",
+    "score": 42.0,
+    "published_at": "2026-12-23T15:53:17+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51077249",
+    "title": "AI debt insurance cost surges to record level",
+    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+    "source": "hackernews",
+    "score": 93.0,
+    "published_at": "2026-12-27T19:28:49+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51076855",
+    "title": "New stool test detects 90% of colorectal cancer cases",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+    "source": "hackernews",
+    "score": 150.0,
+    "published_at": "2026-12-27T18:46:34+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51045308",
+    "title": "Everything I know about arithmetic tensor geometry",
+    "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+    "source": "hackernews",
+    "score": 47.0,
+    "published_at": "2026-12-25T02:05:02+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:jtabwc",
     "title": "Adventures in hipsterland: trying out JJ",
     "url": "https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/",
@@ -4866,136 +4996,6 @@
     "source": "hackernews",
     "score": 105.0,
     "published_at": "2026-12-23T20:02:11+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51026332",
-    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-    "source": "hackernews",
-    "score": 297.0,
-    "published_at": "2026-12-23T17:46:50+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50999769",
-    "title": "We are entering the software singularity",
-    "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-    "source": "hackernews",
-    "score": 202.0,
-    "published_at": "2026-12-22T00:22:44+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:qnqjwa",
-    "title": "So, I rewrote my game in C3",
-    "url": "https://www.youtube.com/watch?v=Cz3uqZJfPNA",
-    "source": "lobsters",
-    "score": 2.0,
-    "published_at": "2026-12-23T06:49:15.170-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:7ksczq",
-    "title": "Tree biasing in the Fidget bytecode interpreter",
-    "url": "https://mattkeeter.com/blog/2026-12-22-tree-biasing",
-    "source": "lobsters",
-    "score": 2.0,
-    "published_at": "2026-12-23T06:54:55.716-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:wysxm4",
-    "title": "The Linn Rekursiv Story",
-    "url": "https://www.merlintec.com/old-self-interest/msg00259.html",
-    "source": "lobsters",
-    "score": 5.0,
-    "published_at": "2026-12-23T06:30:49.120-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:92kjv2",
-    "title": "What the hell happened to SkyMall's IP addresses?",
-    "url": "https://quin.fyi/posts/skymall.html",
-    "source": "lobsters",
-    "score": 1.0,
-    "published_at": "2026-12-23T11:31:31.250-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:wpz5w2",
-    "title": "Predictive store forwarding on Zen 3",
-    "url": "https://hexrat.cc/pages/blog/2026_12_23",
-    "source": "lobsters",
-    "score": 5.0,
-    "published_at": "2026-12-23T08:20:08.598-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:u6lrzv",
-    "title": "Please just email me security reports",
-    "url": "https://lobste.rs/s/u6lrzv",
-    "source": "lobsters",
-    "score": 61.0,
-    "published_at": "2026-12-23T08:38:59.012-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1266858",
-    "title": "[HyperAPI 中转站]的老友们来领鸡蛋了，评论留 ID，送$15 体验额度",
-    "url": "https://www.v2ex.com/t/1266858",
-    "source": "v2ex",
-    "score": 192.0,
-    "published_at": "2026-12-23T02:22:33+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1266936",
-    "title": "A6API：每天可领 1000 万 token，万家商家比价，留言 ID 再加 1000 万",
-    "url": "https://www.v2ex.com/t/1266936",
-    "source": "v2ex",
-    "score": 322.0,
-    "published_at": "2026-12-23T05:42:51+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7721559128947507209",
-    "title": "2026 JueJinXLab 年度大会将于 12 月 26 日在深圳举行，四大分会场议程公布",
-    "url": "https://juejin.cn/post/7721559128947507209",
-    "source": "juejin",
-    "score": 0.199377,
-    "published_at": "2026-12-21T09:21:41+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7722033861765382163",
-    "title": "Opus5.6卖家秀和买家秀完整版",
-    "url": "https://juejin.cn/post/7722033861765382163",
-    "source": "juejin",
-    "score": 1.02053862,
-    "published_at": "2026-12-23T02:52:52+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7722305708806176806",
-    "title": "为什么大厂前端出来，在小公司反而干不下去？",
-    "url": "https://juejin.cn/post/7722305708806176806",
-    "source": "juejin",
-    "score": 2.2915799,
-    "published_at": "2026-12-23T08:22:05+00:00",
     "summary": "",
     "key_points": []
   }
