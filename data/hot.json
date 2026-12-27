@@ -1,5 +1,355 @@
 [
   {
+    "id": "lobsters:e7py4w",
+    "title": "Rust’s LLM policy doesn’t work",
+    "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+    "source": "lobsters",
+    "score": 11.0,
+    "published_at": "2026-12-27T02:19:01.995-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:sis64k",
+    "title": "Self-study - CMU Intro to Database Systems Project 2 BPlusTree",
+    "url": "https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/",
+    "source": "lobsters",
+    "score": 1.0,
+    "published_at": "2026-12-27T03:41:57.807-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:v3eafa",
+    "title": "conflagrate.software",
+    "url": "https://conflagrate.software",
+    "source": "lobsters",
+    "score": 4.0,
+    "published_at": "2026-12-27T04:43:16.492-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:ms8hdi",
+    "title": "Asahi Linux Progress Report: Linux 7.4",
+    "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "source": "lobsters",
+    "score": 13.0,
+    "published_at": "2026-12-27T03:33:17.051-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1267865",
+    "title": "广电的宽带真的很差吗？",
+    "url": "https://www.v2ex.com/t/1267865",
+    "source": "v2ex",
+    "score": 38.0,
+    "published_at": "2026-12-26T14:21:12+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1267950",
+    "title": "为啥 b 站一直不优化视频播放音画不同步的问题？",
+    "url": "https://www.v2ex.com/t/1267950",
+    "source": "v2ex",
+    "score": 40.0,
+    "published_at": "2026-12-27T07:15:39+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1267965",
+    "title": "36 岁程序员，远程开发，认真找对象（男找女）",
+    "url": "https://www.v2ex.com/t/1267965",
+    "source": "v2ex",
+    "score": 48.0,
+    "published_at": "2026-12-27T09:23:41+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1267890",
+    "title": "现在感觉车漆被磕碰越来越多了",
+    "url": "https://www.v2ex.com/t/1267890",
+    "source": "v2ex",
+    "score": 50.0,
+    "published_at": "2026-12-27T00:43:10+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1267951",
+    "title": "总结一下 claude 被封后，这半个月的损失",
+    "url": "https://www.v2ex.com/t/1267951",
+    "source": "v2ex",
+    "score": 62.0,
+    "published_at": "2026-12-27T07:31:36+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7722734622572003362",
+    "title": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测",
+    "url": "https://juejin.cn/post/7722734622572003362",
+    "source": "juejin",
+    "score": 0.08923617,
+    "published_at": "2026-12-24T14:27:54+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7722741374047502351",
+    "title": "Canvas 命中检测：几何计算、isPointInPath 与颜色拾取 3 种方案对比",
+    "url": "https://juejin.cn/post/7722741374047502351",
+    "source": "juejin",
+    "score": 0.10148333,
+    "published_at": "2026-12-25T02:15:02+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7722800244233240576",
+    "title": "Claude Code 作者一年前后的 12 条变化：哪些习惯他自己都不用了？（附实测）",
+    "url": "https://juejin.cn/post/7722800244233240576",
+    "source": "juejin",
+    "score": 0.11011219,
+    "published_at": "2026-12-25T03:29:53+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7722848380545531923",
+    "title": "AI 写底层算子常见的 20 类评测作弊与失真：子进程沙箱裁判与 HMAC 验签实践（KernelForge v0.8.0）",
+    "url": "https://juejin.cn/post/7722848380545531923",
+    "source": "juejin",
+    "score": 0.122782,
+    "published_at": "2026-12-25T08:32:07+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7723090322436374578",
+    "title": "技术总结|十分钟了解 Agent 驱动软件工程的20种模式",
+    "url": "https://juejin.cn/post/7723090322436374578",
+    "source": "juejin",
+    "score": 0.14415643,
+    "published_at": "2026-12-25T14:16:51+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7722734622571905058",
+    "title": "不接模型，我把 NVIDIA 开源的 computer-use agent 跑通了：它的安全控制全在模型外面",
+    "url": "https://juejin.cn/post/7722734622571905058",
+    "source": "juejin",
+    "score": 0.08032233,
+    "published_at": "2026-12-24T14:01:37+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7722795138578169906",
+    "title": "很多人学了 Go 这么久，还是没真正搞懂管道",
+    "url": "https://juejin.cn/post/7722795138578169906",
+    "source": "juejin",
+    "score": 0.11443901,
+    "published_at": "2026-12-25T02:47:57+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7722831957390950441",
+    "title": "JDK 28 结构化并发转正：它到底补齐了 CompletableFuture 的哪块短板？",
+    "url": "https://juejin.cn/post/7722831957390950441",
+    "source": "juejin",
+    "score": 0.11284068,
+    "published_at": "2026-12-25T05:51:58+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7722698251677827087",
+    "title": "ew-solid-ui 0.0.13:表格溢出提示、表单自动绑定与一批一致性修正",
+    "url": "https://juejin.cn/post/7722698251677827087",
+    "source": "juejin",
+    "score": 0.05880063,
+    "published_at": "2026-12-24T13:55:28+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7723059665290739731",
+    "title": "【年度特别活动】AI 记录了我的 2026",
+    "url": "https://juejin.cn/post/7723059665290739731",
+    "source": "juejin",
+    "score": 0.1940139,
+    "published_at": "2026-12-25T12:03:57+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "github-trending:NVIDIA/warp",
+    "title": "warp",
+    "url": "https://github.com/NVIDIA/warp",
+    "source": "github-trending",
+    "score": 50.0,
+    "published_at": "",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "github-trending:lusor-ai/lusor",
+    "title": "lusor",
+    "url": "https://github.com/lusor-ai/lusor",
+    "source": "github-trending",
+    "score": 50.0,
+    "published_at": "",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "github-trending:HeyPuter/everything",
+    "title": "everything",
+    "url": "https://github.com/HeyPuter/everything",
+    "source": "github-trending",
+    "score": 50.0,
+    "published_at": "",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "github-trending:openai/whisper",
+    "title": "whisper",
+    "url": "https://github.com/openai/whisper",
+    "source": "github-trending",
+    "score": 50.0,
+    "published_at": "",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "github-trending:Panniantong/Agent-Reach",
+    "title": "Agent-Reach",
+    "url": "https://github.com/Panniantong/Agent-Reach",
+    "source": "github-trending",
+    "score": 50.0,
+    "published_at": "",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51027089",
+    "title": "Experimental Rust verifier for the SHRINCS signature scheme",
+    "url": "https://github.com/yuvadm/shrincs",
+    "source": "hackernews",
+    "score": 16.0,
+    "published_at": "2026-12-23T18:42:58+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51070459",
+    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "source": "hackernews",
+    "score": 61.0,
+    "published_at": "2026-12-27T04:46:00+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51071138",
+    "title": "Stryker – What is mutation testing?",
+    "url": "https://stryker-mutator.io/docs/",
+    "source": "hackernews",
+    "score": 54.0,
+    "published_at": "2026-12-27T06:47:44+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51044613",
+    "title": "ClassicTraffic – traffic camera timelapses from across the United States",
+    "url": "https://classictraffic.fyi/",
+    "source": "hackernews",
+    "score": 7.0,
+    "published_at": "2026-12-25T00:23:52+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51023882",
+    "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
+    "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+    "source": "hackernews",
+    "score": 24.0,
+    "published_at": "2026-12-23T14:53:05+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51035138",
+    "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+    "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+    "source": "hackernews",
+    "score": 70.0,
+    "published_at": "2026-12-24T09:07:27+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51035710",
+    "title": "I spent 4 days trying to fake a human mouse",
+    "url": "https://sylvestre.dev/blog/human-mouse-movement",
+    "source": "hackernews",
+    "score": 33.0,
+    "published_at": "2026-12-24T10:27:21+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51072023",
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "url": "https://www.nippon.com/en/articles/-/58275",
+    "source": "hackernews",
+    "score": 130.0,
+    "published_at": "2026-12-27T09:16:39+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51071146",
+    "title": "Dav1d 1.6.0 Concorde",
+    "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+    "source": "hackernews",
+    "score": 153.0,
+    "published_at": "2026-12-27T06:48:48+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51072336",
+    "title": "Asahi Linux Progress Linux 7.4",
+    "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "source": "hackernews",
+    "score": 73.0,
+    "published_at": "2026-12-27T10:13:54+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51072633",
+    "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+    "url": "https://eprint.iacr.org/2026/3595",
+    "source": "hackernews",
+    "score": 55.0,
+    "published_at": "2026-12-27T11:10:56+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:bpgvoc",
     "title": "[sic] is by humans, for humans and about humans - statement of purpose",
     "url": "https://sic.pm/about/purpose/",
@@ -4646,356 +4996,6 @@
     "source": "juejin",
     "score": 0.34589746,
     "published_at": "2026-12-22T00:59:00+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7721330782039752746",
-    "title": "我把项目里的 `v-if=\"role === 'admin'\"` 全删了：中后台权限系统，别让 AI 给你写成一锅粥",
-    "url": "https://juejin.cn/post/7721330782039752746",
-    "source": "juejin",
-    "score": 0.2123886,
-    "published_at": "2026-12-21T03:19:58+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51019509",
-    "title": "Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell",
-    "url": "https://github.com/otthe/elda",
-    "source": "hackernews",
-    "score": 31.0,
-    "published_at": "2026-12-23T07:13:13+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50984879",
-    "title": "We're probably looking at the end of running “stable versions”",
-    "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
-    "source": "hackernews",
-    "score": 93.0,
-    "published_at": "2026-12-21T03:05:02+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50999095",
-    "title": "Curling Particles – Procedural GPU Patterns",
-    "url": "https://catlikecoding.com/godot/procedural-gpu-patterns/12-curling-particles/",
-    "source": "hackernews",
-    "score": 11.0,
-    "published_at": "2026-12-21T23:23:01+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51019266",
-    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-    "source": "hackernews",
-    "score": 150.0,
-    "published_at": "2026-12-23T06:40:37+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51008513",
-    "title": "Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth",
-    "url": "https://random.earth/",
-    "source": "hackernews",
-    "score": 27.0,
-    "published_at": "2026-12-22T15:53:07+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51004801",
-    "title": "WebAssembly components define a canonical ABI for cross-language values",
-    "url": "https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md",
-    "source": "hackernews",
-    "score": 45.0,
-    "published_at": "2026-12-22T10:58:09+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51017768",
-    "title": "The bitter lesson is still upon us",
-    "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-    "source": "hackernews",
-    "score": 194.0,
-    "published_at": "2026-12-23T02:59:09+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51019090",
-    "title": "Happy Birthday, London Underground",
-    "url": "https://plus.maths.org/happy-birthday-london-underground",
-    "source": "hackernews",
-    "score": 54.0,
-    "published_at": "2026-12-23T06:14:19+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51019239",
-    "title": "Targeted model compression leads to compute multipliers",
-    "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
-    "source": "hackernews",
-    "score": 58.0,
-    "published_at": "2026-12-23T06:36:28+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51019417",
-    "title": "Using GitHub from IPv6-only hosts",
-    "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
-    "source": "hackernews",
-    "score": 73.0,
-    "published_at": "2026-12-23T07:02:00+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51019777",
-    "title": "Microsoft's 1.4B Buildings",
-    "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-    "source": "hackernews",
-    "score": 72.0,
-    "published_at": "2026-12-23T07:44:01+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51019482",
-    "title": "Baldur's Gate II",
-    "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-    "source": "hackernews",
-    "score": 104.0,
-    "published_at": "2026-12-23T07:10:24+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51020661",
-    "title": "The PhD System in Mathematics",
-    "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
-    "source": "hackernews",
-    "score": 36.0,
-    "published_at": "2026-12-23T09:36:47+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51018472",
-    "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-    "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-    "source": "hackernews",
-    "score": 209.0,
-    "published_at": "2026-12-23T04:44:21+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51020354",
-    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-    "url": "https://news.ycombinator.com/item?id=51020354",
-    "source": "hackernews",
-    "score": 97.0,
-    "published_at": "2026-12-23T08:57:45+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51019938",
-    "title": "Tell HN: Claude Is Stopping My Everything",
-    "url": "https://news.ycombinator.com/item?id=51019938",
-    "source": "hackernews",
-    "score": 240.0,
-    "published_at": "2026-12-23T08:07:08+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51019176",
-    "title": "Moonshot Kimi 3.2 Flash",
-    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-    "source": "hackernews",
-    "score": 187.0,
-    "published_at": "2026-12-23T06:27:34+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:vvmqgf",
-    "title": "tufazip: Learning to Compress a Billion Bytes of Wikipedia",
-    "url": "https://tufalabs.ai/research/tufazip/",
-    "source": "lobsters",
-    "score": 2.0,
-    "published_at": "2026-12-22T16:25:31.798-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:lixxuc",
-    "title": "Fast ISO Week Date Algorithms",
-    "url": "https://www.benjoffe.com/fast-iso-week-date",
-    "source": "lobsters",
-    "score": 1.0,
-    "published_at": "2026-12-22T21:05:40.539-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:zlmtd2",
-    "title": "Executable PNGs for bare-metal Piet programs",
-    "url": "https://goliath32.com/blog/piet.html",
-    "source": "lobsters",
-    "score": 1.0,
-    "published_at": "2026-12-22T21:02:59.752-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1266585",
-    "title": "支付宝 好医保有点坑啊",
-    "url": "https://www.v2ex.com/t/1266585",
-    "source": "v2ex",
-    "score": 68.0,
-    "published_at": "2026-12-22T03:49:16+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1266716",
-    "title": "visa 买的 99 刀一年的 google pro 被退款了。",
-    "url": "https://www.v2ex.com/t/1266716",
-    "source": "v2ex",
-    "score": 70.0,
-    "published_at": "2026-12-22T09:33:50+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1266598",
-    "title": "想要买一个笔记本用于轻办公",
-    "url": "https://www.v2ex.com/t/1266598",
-    "source": "v2ex",
-    "score": 74.0,
-    "published_at": "2026-12-22T04:20:05+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1266774",
-    "title": "[XLLM 福利] 新人免费领 ￥6，国模自部署无限制无道德无审查模型!",
-    "url": "https://www.v2ex.com/t/1266774",
-    "source": "v2ex",
-    "score": 84.0,
-    "published_at": "2026-12-22T13:39:17+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1266717",
-    "title": "90-94 年出生，没结婚的人还有可能结婚吗",
-    "url": "https://www.v2ex.com/t/1266717",
-    "source": "v2ex",
-    "score": 92.0,
-    "published_at": "2026-12-22T09:34:14+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1266705",
-    "title": "$99 年付 google pro 居然被退款了",
-    "url": "https://www.v2ex.com/t/1266705",
-    "source": "v2ex",
-    "score": 106.0,
-    "published_at": "2026-12-22T08:59:22+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1266707",
-    "title": "黑五订购的 Google AI Pro 突然被退款了",
-    "url": "https://www.v2ex.com/t/1266707",
-    "source": "v2ex",
-    "score": 122.0,
-    "published_at": "2026-12-22T09:01:14+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1266615",
-    "title": "2026 年快结束了，大家今年买到最值的东西是什么？",
-    "url": "https://www.v2ex.com/t/1266615",
-    "source": "v2ex",
-    "score": 172.0,
-    "published_at": "2026-12-22T05:35:59+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1266813",
-    "title": "你们真的分得清 ai 的强弱吗?",
-    "url": "https://www.v2ex.com/t/1266813",
-    "source": "v2ex",
-    "score": 252.0,
-    "published_at": "2026-12-23T00:31:28+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7721562177899954185",
-    "title": "🔥🔥Orca 已经把“AI 代理”做成了开源控制台",
-    "url": "https://juejin.cn/post/7721562177899954185",
-    "source": "juejin",
-    "score": 0.27902594,
-    "published_at": "2026-12-21T07:50:01+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51016989",
-    "title": "2027 will be a pivotal year for Rust",
-    "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
-    "source": "hackernews",
-    "score": 10.0,
-    "published_at": "2026-12-23T01:28:56+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51016262",
-    "title": "What made Bell Labs special? (2012) [pdf]",
-    "url": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
-    "source": "hackernews",
-    "score": 38.0,
-    "published_at": "2026-12-23T00:16:32+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:50991783",
-    "title": "A reconstruction of the 1980s \"Rekursiv\" object-oriented computer, in FPGA",
-    "url": "https://github.com/rdaum/rekursiv",
-    "source": "hackernews",
-    "score": 13.0,
-    "published_at": "2026-12-21T15:17:50+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51016158",
-    "title": "I love you, William Morris",
-    "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
-    "source": "hackernews",
-    "score": 36.0,
-    "published_at": "2026-12-23T00:06:52+00:00",
     "summary": "",
     "key_points": []
   }
