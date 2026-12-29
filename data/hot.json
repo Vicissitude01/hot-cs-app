@@ -1,5 +1,385 @@
 [
   {
+    "id": "lobsters:y8ymjl",
+    "title": "DrawerLLM: Always on local AI Server for the tablets sitting in your drawer",
+    "url": "https://yazlabs.com/case-studies/drawerllm/",
+    "source": "lobsters",
+    "score": 0.0,
+    "published_at": "2026-12-29T04:56:55.754-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:kjgmuk",
+    "title": "I Go to Olympics of 4KB Coding",
+    "url": "https://www.youtube.com/watch?v=PeZNLvD4mds",
+    "source": "lobsters",
+    "score": 2.0,
+    "published_at": "2026-12-29T04:14:51.960-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:cgvwh0",
+    "title": "Lite XL compiled into WebAssembly",
+    "url": "https://lite-xl.com/playground/",
+    "source": "lobsters",
+    "score": 2.0,
+    "published_at": "2026-12-29T04:44:57.996-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:m2bjb4",
+    "title": "Tips for git e-mail patch workflows in meli",
+    "url": "https://meli-email.org/posts/2026-12-28-Patch-workflow.html",
+    "source": "lobsters",
+    "score": 4.0,
+    "published_at": "2026-12-29T02:43:37.105-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:b4ne78",
+    "title": "Why is everyone excited to be unemployed?",
+    "url": "https://foal.neocities.org/post/llm_programming",
+    "source": "lobsters",
+    "score": 8.0,
+    "published_at": "2026-12-29T04:21:24.917-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:jqfali",
+    "title": "HTML Cheat Sheet",
+    "url": "https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html",
+    "source": "lobsters",
+    "score": 9.0,
+    "published_at": "2026-12-28T23:58:05.621-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1268337",
+    "title": "A/ 在其 claude desktop 中植入过木马模块: umber-finch.bin",
+    "url": "https://www.v2ex.com/t/1268337",
+    "source": "v2ex",
+    "score": 134.0,
+    "published_at": "2026-12-28T22:49:55+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1268403",
+    "title": "北京 35+ 前端被裁后的下篇",
+    "url": "https://www.v2ex.com/t/1268403",
+    "source": "v2ex",
+    "score": 154.0,
+    "published_at": "2026-12-29T02:37:00+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1268535",
+    "title": "夫妻异地，过年回哪里过年",
+    "url": "https://www.v2ex.com/t/1268535",
+    "source": "v2ex",
+    "score": 160.0,
+    "published_at": "2026-12-29T08:51:11+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1268382",
+    "title": "大家有没有好看的电视剧推荐，最近或者以前，只要经典的都行",
+    "url": "https://www.v2ex.com/t/1268382",
+    "source": "v2ex",
+    "score": 162.0,
+    "published_at": "2026-12-29T02:08:27+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1268479",
+    "title": "谭秦东医生去世了",
+    "url": "https://www.v2ex.com/t/1268479",
+    "source": "v2ex",
+    "score": 198.0,
+    "published_at": "2026-12-29T06:19:27+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1268435",
+    "title": "花了半年做了个浏览器本地编辑 PDF 的工具，送 20 个终身 License",
+    "url": "https://www.v2ex.com/t/1268435",
+    "source": "v2ex",
+    "score": 306.0,
+    "published_at": "2026-12-29T03:45:26+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7724144925864247350",
+    "title": "AI 说“测试通过”，我凭什么信？前端 Harness 的工程实践",
+    "url": "https://juejin.cn/post/7724144925864247350",
+    "source": "juejin",
+    "score": 0.40755206,
+    "published_at": "2026-12-28T06:25:56+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7724237695069519923",
+    "title": "一个9年程序员的2026年终总结",
+    "url": "https://juejin.cn/post/7724237695069519923",
+    "source": "juejin",
+    "score": 0.86168316,
+    "published_at": "2026-12-29T00:40:22+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7724237695069683763",
+    "title": "OpenAI 宣布可以用手机开发iOS App，不用 Xcode还支持实时交互预览",
+    "url": "https://juejin.cn/post/7724237695069683763",
+    "source": "juejin",
+    "score": 1.51019219,
+    "published_at": "2026-12-29T01:03:03+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7723916565041283135",
+    "title": "AI写给我的一封信 - 2026",
+    "url": "https://juejin.cn/post/7723916565041283135",
+    "source": "juejin",
+    "score": 0.30024801,
+    "published_at": "2026-12-28T03:17:14+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7724231147341643814",
+    "title": "大厂裸辞一整年：背着深圳房贷，我一行代码没写过",
+    "url": "https://juejin.cn/post/7724231147341643814",
+    "source": "juejin",
+    "score": 0.71225149,
+    "published_at": "2026-12-28T14:33:30+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7724231147341430822",
+    "title": "一句想法上线一个全栈网页：我用 AI + EdgeOne Makers 搓了「租房照妖镜」",
+    "url": "https://juejin.cn/post/7724231147341430822",
+    "source": "juejin",
+    "score": 0.60931214,
+    "published_at": "2026-12-28T14:07:10+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "github-trending:NousResearch/hermes-agent",
+    "title": "hermes-agent",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "source": "github-trending",
+    "score": 50.0,
+    "published_at": "",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "github-trending:pbakaus/impeccable",
+    "title": "impeccable",
+    "url": "https://github.com/pbakaus/impeccable",
+    "source": "github-trending",
+    "score": 50.0,
+    "published_at": "",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "github-trending:mattpocock/skills",
+    "title": "skills",
+    "url": "https://github.com/mattpocock/skills",
+    "source": "github-trending",
+    "score": 50.0,
+    "published_at": "",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "github-trending:infiniflow/ragflow",
+    "title": "ragflow",
+    "url": "https://github.com/infiniflow/ragflow",
+    "source": "github-trending",
+    "score": 50.0,
+    "published_at": "",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "github-trending:shinyobjectz/raea",
+    "title": "raea",
+    "url": "https://github.com/shinyobjectz/raea",
+    "source": "github-trending",
+    "score": 50.0,
+    "published_at": "",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "github-trending:Thysrael/Horizon",
+    "title": "Horizon",
+    "url": "https://github.com/Thysrael/Horizon",
+    "source": "github-trending",
+    "score": 50.0,
+    "published_at": "",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51099304",
+    "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+    "url": "https://github.com/JacksonDam/32Silicon",
+    "source": "hackernews",
+    "score": 37.0,
+    "published_at": "2026-12-29T05:21:30+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51101638",
+    "title": "Weight-loss drugs could slow ageing process, say scientists",
+    "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+    "source": "hackernews",
+    "score": 22.0,
+    "published_at": "2026-12-29T10:28:33+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51099356",
+    "title": "rm -rf /usr (2011)",
+    "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+    "source": "hackernews",
+    "score": 108.0,
+    "published_at": "2026-12-29T05:28:12+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51087520",
+    "title": "ESPC386: An ESP32-Powered PC Emulator",
+    "url": "https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/",
+    "source": "hackernews",
+    "score": 40.0,
+    "published_at": "2026-12-28T13:47:54+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51084377",
+    "title": "Milk and Cookies: An Abstract Algebra",
+    "url": "https://xorvoid.com/milk_and_cookies.html",
+    "source": "hackernews",
+    "score": 52.0,
+    "published_at": "2026-12-28T09:13:51+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51071582",
+    "title": "NetBSD: The operating system that refuses to retire",
+    "url": "https://yespress.io/netbsd",
+    "source": "hackernews",
+    "score": 107.0,
+    "published_at": "2026-12-27T08:02:30+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51086682",
+    "title": "Sinclair's Mysterious Japanese Laptop",
+    "url": "https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop",
+    "source": "hackernews",
+    "score": 33.0,
+    "published_at": "2026-12-28T12:41:24+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51098599",
+    "title": "Gratitude in the Time of Private Equity",
+    "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+    "source": "hackernews",
+    "score": 93.0,
+    "published_at": "2026-12-29T03:48:08+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51079151",
+    "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+    "url": "https://github.com/kklemon/gpucc",
+    "source": "hackernews",
+    "score": 75.0,
+    "published_at": "2026-12-27T22:56:12+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51085018",
+    "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+    "url": "https://iamtechartist.com/medical-imaging/",
+    "source": "hackernews",
+    "score": 47.0,
+    "published_at": "2026-12-28T10:18:12+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51046697",
+    "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+    "url": "https://github.com/ReBIOS-Project/ReBIOS",
+    "source": "hackernews",
+    "score": 10.0,
+    "published_at": "2026-12-25T06:22:06+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51101985",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "source": "hackernews",
+    "score": 40.0,
+    "published_at": "2026-12-29T11:12:53+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51101836",
+    "title": "Those times the US military tried to shoot down the planet Venus",
+    "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+    "source": "hackernews",
+    "score": 53.0,
+    "published_at": "2026-12-29T10:54:19+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51102198",
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "source": "hackernews",
+    "score": 66.0,
+    "published_at": "2026-12-29T11:37:46+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:rpiohy",
     "title": "Effective ML Revisited (2011)",
     "url": "https://blog.janestreet.com/effective-ml-revisited/",
@@ -4616,386 +4996,6 @@
     "source": "lobsters",
     "score": 3.0,
     "published_at": "2026-12-24T17:47:34.045-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:aawbfo",
-    "title": "What if I told you Matrix can be 100% metadata private?",
-    "url": "https://matrix.org/blog/2026/12/24/metadata-private-matrix/",
-    "source": "lobsters",
-    "score": 2.0,
-    "published_at": "2026-12-24T16:39:19.840-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:dwk7u1",
-    "title": "Roc is sans-io",
-    "url": "https://arjunbajaj.com/roc-is-sans-io/",
-    "source": "lobsters",
-    "score": 10.0,
-    "published_at": "2026-12-24T17:17:34.887-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:tb7z1m",
-    "title": "I Got an E-Ink Keychain Thing",
-    "url": "https://abhi.now/blog/an-eink-keychain-thing/",
-    "source": "lobsters",
-    "score": 12.0,
-    "published_at": "2026-12-24T16:47:48.600-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1267214",
-    "title": "[Matrix AI] 圣诞来给佬友发鸡蛋！自研 AI 中转站，注册回帖送 20 元 | 最高 80 元",
-    "url": "https://www.v2ex.com/t/1267214",
-    "source": "v2ex",
-    "score": 108.0,
-    "published_at": "2026-12-24T03:29:35+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1267280",
-    "title": "2026 年底，还有人用 intel 的 mac 吗",
-    "url": "https://www.v2ex.com/t/1267280",
-    "source": "v2ex",
-    "score": 144.0,
-    "published_at": "2026-12-24T06:42:36+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1267299",
-    "title": "把这段提示词发给你的 AI，让他吐槽你，心脏小的勿试❌",
-    "url": "https://www.v2ex.com/t/1267299",
-    "source": "v2ex",
-    "score": 148.0,
-    "published_at": "2026-12-24T07:27:07+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1267444",
-    "title": "人一定要结婚吗？",
-    "url": "https://www.v2ex.com/t/1267444",
-    "source": "v2ex",
-    "score": 276.0,
-    "published_at": "2026-12-25T00:58:44+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7722381974254452787",
-    "title": "2026 年度大事件复盘",
-    "url": "https://juejin.cn/post/7722381974254452787",
-    "source": "juejin",
-    "score": 0.49170482,
-    "published_at": "2026-12-23T16:36:20+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7722459361285259307",
-    "title": "Node.js正在逐步取代Go ",
-    "url": "https://juejin.cn/post/7722459361285259307",
-    "source": "juejin",
-    "score": 0.70238024,
-    "published_at": "2026-12-24T05:46:06+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7722675179206705187",
-    "title": "不敢相信，OpenClaw 竟然是今年的事！",
-    "url": "https://juejin.cn/post/7722675179206705187",
-    "source": "juejin",
-    "score": 1.00409908,
-    "published_at": "2026-12-24T09:42:28+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7722423112956592137",
-    "title": "国产编程语言 MoonBit 融资 7000 万，AI 时代为什么还需要新的编程语言？",
-    "url": "https://juejin.cn/post/7722423112956592137",
-    "source": "juejin",
-    "score": 0.70069826,
-    "published_at": "2026-12-24T02:01:00+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51040683",
-    "title": "The App Store and the end of software scarcity",
-    "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
-    "source": "hackernews",
-    "score": 93.0,
-    "published_at": "2026-12-24T17:56:56+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51043296",
-    "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-    "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-    "source": "hackernews",
-    "score": 186.0,
-    "published_at": "2026-12-24T21:58:46+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51044928",
-    "title": "Meta's legal exposure for spammy ads isn't going away quickly",
-    "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
-    "source": "hackernews",
-    "score": 18.0,
-    "published_at": "2026-12-25T01:04:56+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51023662",
-    "title": "I spent three months investigating Pangram's false positives",
-    "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-    "source": "hackernews",
-    "score": 97.0,
-    "published_at": "2026-12-23T14:39:11+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51043148",
-    "title": "A full 0-click AirDrop chain from a TLS bug",
-    "url": "https://calif.io/research/airdrop",
-    "source": "hackernews",
-    "score": 162.0,
-    "published_at": "2026-12-24T21:42:31+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:vzghrd",
-    "title": "AirDrop Me If You Can",
-    "url": "https://calif.io/research/airdrop",
-    "source": "lobsters",
-    "score": 1.0,
-    "published_at": "2026-12-24T16:22:00.264-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:5ndm0d",
-    "title": "AI agents look a lot like malware",
-    "url": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
-    "source": "lobsters",
-    "score": 1.0,
-    "published_at": "2026-12-24T16:23:47.621-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:de2kev",
-    "title": "TheA1200 from a power user's perspective",
-    "url": "https://datagubbe.se/emu1200/",
-    "source": "lobsters",
-    "score": 5.0,
-    "published_at": "2026-12-24T14:23:55.868-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:4fbd1w",
-    "title": "backdoor in upstream anacron since Dec 2025",
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-    "source": "lobsters",
-    "score": 45.0,
-    "published_at": "2026-12-24T14:11:52.458-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51040449",
-    "title": "How A Solar Storm Early Warning System Will Alert Earth",
-    "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
-    "source": "hackernews",
-    "score": 20.0,
-    "published_at": "2026-12-24T17:36:43+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51018893",
-    "title": "Ask HN: Anyone here run A/B tests in physical stores?",
-    "url": "https://news.ycombinator.com/item?id=51018893",
-    "source": "hackernews",
-    "score": 32.0,
-    "published_at": "2026-12-23T05:48:59+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51034656",
-    "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
-    "url": "https://wikimile.com/",
-    "source": "hackernews",
-    "score": 39.0,
-    "published_at": "2026-12-24T07:51:17+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51018510",
-    "title": "Einstein and Gödel, Reversed",
-    "url": "https://mikecaulfield.substack.com/p/einstein-and-godel-reversed",
-    "source": "hackernews",
-    "score": 39.0,
-    "published_at": "2026-12-23T04:50:36+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51019439",
-    "title": "How Paul Dirac Discovered His Famous Equation",
-    "url": "https://physicsespresso.substack.com/p/how-paul-dirac-discovered-his-famous",
-    "source": "hackernews",
-    "score": 44.0,
-    "published_at": "2026-12-23T07:04:44+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51041097",
-    "title": "An Ode to Header Files",
-    "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-    "source": "hackernews",
-    "score": 80.0,
-    "published_at": "2026-12-24T18:33:57+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51031019",
-    "title": "A surgery could help prosthetics feel like a natural extension of the body",
-    "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
-    "source": "hackernews",
-    "score": 38.0,
-    "published_at": "2026-12-24T00:09:53+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51041036",
-    "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
-    "url": "https://github.com/margelo/nitro-ui",
-    "source": "hackernews",
-    "score": 39.0,
-    "published_at": "2026-12-24T18:29:22+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51024401",
-    "title": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
-    "url": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit",
-    "source": "hackernews",
-    "score": 14.0,
-    "published_at": "2026-12-23T15:29:43+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51035762",
-    "title": "I built a live commentator for my kids' table hockey game",
-    "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-    "source": "hackernews",
-    "score": 66.0,
-    "published_at": "2026-12-24T10:33:33+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51032936",
-    "title": "The IBM mainframe: How it runs and why it survives (2023)",
-    "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-    "source": "hackernews",
-    "score": 87.0,
-    "published_at": "2026-12-24T03:58:11+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51021064",
-    "title": "Cutting files is a broken abstraction",
-    "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
-    "source": "hackernews",
-    "score": 31.0,
-    "published_at": "2026-12-23T10:29:11+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51028723",
-    "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-    "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-    "source": "hackernews",
-    "score": 94.0,
-    "published_at": "2026-12-23T20:50:59+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51030842",
-    "title": "The hard problem of consciousness doesn't correlate with anything",
-    "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-    "source": "hackernews",
-    "score": 116.0,
-    "published_at": "2026-12-23T23:50:16+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51028540",
-    "title": "Show HN: Say Sans – see how English sounds",
-    "url": "https://adam.am/saysans/",
-    "source": "hackernews",
-    "score": 127.0,
-    "published_at": "2026-12-23T20:34:29+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51042528",
-    "title": "Roc is sans-io",
-    "url": "https://arjunbajaj.com/roc-is-sans-io/",
-    "source": "hackernews",
-    "score": 55.0,
-    "published_at": "2026-12-24T20:40:16+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51042923",
-    "title": "Tell HN: Merry Christmas",
-    "url": "https://news.ycombinator.com/item?id=51042923",
-    "source": "hackernews",
-    "score": 81.0,
-    "published_at": "2026-12-24T21:21:53+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51041924",
-    "title": "Backdoor in upstream anacron since Dec 2025",
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-    "source": "hackernews",
-    "score": 122.0,
-    "published_at": "2026-12-24T19:48:05+00:00",
     "summary": "",
     "key_points": []
   }
