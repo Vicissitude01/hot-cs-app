@@ -1,5 +1,305 @@
 [
   {
+    "id": "lobsters:zunzoe",
+    "title": "One Year of Contributing to C3",
+    "url": "https://manulinares.github.io/blog/a-year-of-c3/",
+    "source": "lobsters",
+    "score": 1.0,
+    "published_at": "2026-12-29T18:21:01.815-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:nherrd",
+    "title": "The Birth of 386BSD",
+    "url": "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/",
+    "source": "lobsters",
+    "score": 4.0,
+    "published_at": "2026-12-29T14:24:40.504-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:dgxkqb",
+    "title": "BeanDeck: a Z80 SBC \"cyber deck\"",
+    "url": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
+    "source": "lobsters",
+    "score": 8.0,
+    "published_at": "2026-12-29T15:27:00.784-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:0jq2xi",
+    "title": "oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+    "source": "lobsters",
+    "score": 11.0,
+    "published_at": "2026-12-29T16:02:02.004-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:ldpnxo",
+    "title": "glibc local privilege escalation bug",
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "source": "lobsters",
+    "score": 14.0,
+    "published_at": "2026-12-29T14:41:35.320-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1268444",
+    "title": "个人开源的宣发难题",
+    "url": "https://www.v2ex.com/t/1268444",
+    "source": "v2ex",
+    "score": 122.0,
+    "published_at": "2026-12-29T04:24:55+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1268422",
+    "title": "只身一人的香港之旅，和阴差阳错的因果循环",
+    "url": "https://www.v2ex.com/t/1268422",
+    "source": "v2ex",
+    "score": 132.0,
+    "published_at": "2026-12-29T03:20:49+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1268499",
+    "title": "40 岁的职场老狗，我的幸与不幸。",
+    "url": "https://www.v2ex.com/t/1268499",
+    "source": "v2ex",
+    "score": 146.0,
+    "published_at": "2026-12-29T06:59:35+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51112813",
+    "title": "ChatGPT Is Not Your Friend",
+    "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+    "source": "hackernews",
+    "score": 3.0,
+    "published_at": "2026-12-30T01:09:28+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51109285",
+    "title": "How Postgres Gets Developed",
+    "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+    "source": "hackernews",
+    "score": 32.0,
+    "published_at": "2026-12-29T20:16:18+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51112272",
+    "title": "Oooops they did it again",
+    "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+    "source": "hackernews",
+    "score": 15.0,
+    "published_at": "2026-12-30T00:04:58+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51099219",
+    "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+    "url": "https://melb.now/",
+    "source": "hackernews",
+    "score": 67.0,
+    "published_at": "2026-12-29T05:12:17+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51098273",
+    "title": "Using Merkle trees as a final line of defense and a challenge",
+    "url": "https://blog.magnolia-ca.eu/signer/",
+    "source": "hackernews",
+    "score": 71.0,
+    "published_at": "2026-12-29T03:01:36+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51098743",
+    "title": "Scientists turned fish cells into lasers",
+    "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+    "source": "hackernews",
+    "score": 21.0,
+    "published_at": "2026-12-29T04:10:38+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51109261",
+    "title": "5.4M Solar Panels",
+    "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+    "source": "hackernews",
+    "score": 76.0,
+    "published_at": "2026-12-29T20:13:52+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51103251",
+    "title": "Ract is a lightweight, Go in Ruby",
+    "url": "https://github.com/thadeu/ract",
+    "source": "hackernews",
+    "score": 7.0,
+    "published_at": "2026-12-29T13:18:23+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51104864",
+    "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+    "url": "https://john-leitch.github.io/win31.html",
+    "source": "hackernews",
+    "score": 56.0,
+    "published_at": "2026-12-29T15:16:26+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51099258",
+    "title": "EWM – Emacs Wayland Manager",
+    "url": "https://codeberg.org/ezemtsov/ewm",
+    "source": "hackernews",
+    "score": 102.0,
+    "published_at": "2026-12-29T05:16:12+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51102137",
+    "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+    "url": "https://github.com/colombo-77/trapman",
+    "source": "hackernews",
+    "score": 57.0,
+    "published_at": "2026-12-29T11:30:35+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51106701",
+    "title": "TexFont: A font that typesets LaTeX",
+    "url": "https://theblazehen.github.io/texfont/",
+    "source": "hackernews",
+    "score": 59.0,
+    "published_at": "2026-12-29T17:13:12+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51108351",
+    "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+    "url": "https://pentester.ca/blog/troomi",
+    "source": "hackernews",
+    "score": 103.0,
+    "published_at": "2026-12-29T19:11:52+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51110347",
+    "title": "String operations are evil",
+    "url": "https://boppreh.com/strings",
+    "source": "hackernews",
+    "score": 73.0,
+    "published_at": "2026-12-29T21:29:12+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51098506",
+    "title": "A £6 radar motion sensor that detects people through a closed door",
+    "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+    "source": "hackernews",
+    "score": 69.0,
+    "published_at": "2026-12-29T03:36:59+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51109304",
+    "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+    "source": "hackernews",
+    "score": 154.0,
+    "published_at": "2026-12-29T20:17:47+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51105149",
+    "title": "The next wave of software innovation will come from removing layers",
+    "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+    "source": "hackernews",
+    "score": 96.0,
+    "published_at": "2026-12-29T15:33:56+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51100388",
+    "title": "Building a joyful and extensive font-testing machine",
+    "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+    "source": "hackernews",
+    "score": 26.0,
+    "published_at": "2026-12-29T07:39:35+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51106581",
+    "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+    "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+    "source": "hackernews",
+    "score": 151.0,
+    "published_at": "2026-12-29T17:06:32+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51110905",
+    "title": "Why is everyone making the same game?",
+    "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+    "source": "hackernews",
+    "score": 266.0,
+    "published_at": "2026-12-29T22:09:08+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51109767",
+    "title": "Ask HN: Best short but information dense books?",
+    "url": "https://news.ycombinator.com/item?id=51109767",
+    "source": "hackernews",
+    "score": 278.0,
+    "published_at": "2026-12-29T20:50:58+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51111927",
+    "title": "Happy 17th Birthday to Krebsonsecurity.com",
+    "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "source": "hackernews",
+    "score": 95.0,
+    "published_at": "2026-12-29T23:33:38+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:wgkmho",
     "title": "The rising threat of destructive embedded wiper malware against critical infrastructure",
     "url": "https://streaming.media.ccc.de/40c3/relive/54799172-8fe8-5049-854c-e37132393760",
@@ -4696,306 +4996,6 @@
     "source": "hackernews",
     "score": 48.0,
     "published_at": "2026-12-25T20:05:39+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51052051",
-    "title": "Freenet 1.0",
-    "url": "https://freenet.org/about/news/freenet-1-0/",
-    "source": "hackernews",
-    "score": 436.0,
-    "published_at": "2026-12-25T18:01:56+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:oyfp7p",
-    "title": "I built a live commentator for my kids' table hockey game",
-    "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-    "source": "lobsters",
-    "score": 2.0,
-    "published_at": "2026-12-25T05:55:38.455-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:ybywia",
-    "title": "Distrobox 2.0.0 released (rewritten in Go)",
-    "url": "https://www.phoronix.com/news/Distrobox-2.0-Released",
-    "source": "lobsters",
-    "score": 2.0,
-    "published_at": "2026-12-25T06:41:56.281-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:smlvwl",
-    "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
-    "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
-    "source": "lobsters",
-    "score": 2.0,
-    "published_at": "2026-12-25T09:02:41.977-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:fny2xq",
-    "title": "What are you doing this weekend?",
-    "url": "https://lobste.rs/s/fny2xq",
-    "source": "lobsters",
-    "score": 2.0,
-    "published_at": "2026-12-25T10:41:37.992-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:nzyzma",
-    "title": "Ruby 4.1.0 Released",
-    "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-    "source": "lobsters",
-    "score": 7.0,
-    "published_at": "2026-12-25T07:56:29.694-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:uxh33q",
-    "title": "The Grug Brained AI-Developer: An LLM appendix",
-    "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-    "source": "lobsters",
-    "score": 9.0,
-    "published_at": "2026-12-25T09:10:08.055-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1267534",
-    "title": "被告知评优取消，有点难受",
-    "url": "https://www.v2ex.com/t/1267534",
-    "source": "v2ex",
-    "score": 150.0,
-    "published_at": "2026-12-25T04:04:12+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1267571",
-    "title": "Anthropic 收书、又销毁，到底要干嘛？",
-    "url": "https://www.v2ex.com/t/1267571",
-    "source": "v2ex",
-    "score": 154.0,
-    "published_at": "2026-12-25T06:04:09+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7722699410458820608",
-    "title": " 忆鸿洋：鸿洋之后 那些停更的博客，和我们还要自己走的 Android 路",
-    "url": "https://juejin.cn/post/7722699410458820608",
-    "source": "juejin",
-    "score": 0.43047117,
-    "published_at": "2026-12-24T12:28:14+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:0x0funky/agent-sprite-forge",
-    "title": "agent-sprite-forge",
-    "url": "https://github.com/0x0funky/agent-sprite-forge",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:thesysdev/openui",
-    "title": "openui",
-    "url": "https://github.com/thesysdev/openui",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:armanlife/arman-vpn-client",
-    "title": "arman-vpn-client",
-    "url": "https://github.com/armanlife/arman-vpn-client",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:ccch1mneyyy/dsh-TUI",
-    "title": "dsh-TUI",
-    "url": "https://github.com/ccch1mneyyy/dsh-TUI",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:Gamer92000/echo-dot-assist",
-    "title": "echo-dot-assist",
-    "url": "https://github.com/Gamer92000/echo-dot-assist",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:ccch1mneyyy/dsh-Go",
-    "title": "dsh-Go",
-    "url": "https://github.com/ccch1mneyyy/dsh-Go",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51049674",
-    "title": "Cohere and AlephAlpha Merged",
-    "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
-    "source": "hackernews",
-    "score": 11.0,
-    "published_at": "2026-12-25T14:02:10+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51048822",
-    "title": "How Perplexity made sessions faster",
-    "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
-    "source": "hackernews",
-    "score": 31.0,
-    "published_at": "2026-12-25T12:30:48+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51048870",
-    "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
-    "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
-    "source": "hackernews",
-    "score": 54.0,
-    "published_at": "2026-12-25T12:36:02+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51051239",
-    "title": "I think I suffer from what I'd call AGI nihilism",
-    "url": "https://twitter.com/nicbstme/status/2135928039590805633",
-    "source": "hackernews",
-    "score": 14.0,
-    "published_at": "2026-12-25T16:47:52+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51049676",
-    "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
-    "url": "https://github.com/cl3m/swift-native",
-    "source": "hackernews",
-    "score": 32.0,
-    "published_at": "2026-12-25T14:02:29+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51050386",
-    "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
-    "url": "https://news.ycombinator.com/item?id=51050386",
-    "source": "hackernews",
-    "score": 22.0,
-    "published_at": "2026-12-25T15:19:36+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51048950",
-    "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
-    "url": "https://news.ycombinator.com/item?id=51048950",
-    "source": "hackernews",
-    "score": 89.0,
-    "published_at": "2026-12-25T12:47:03+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51049698",
-    "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-    "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
-    "source": "hackernews",
-    "score": 27.0,
-    "published_at": "2026-12-25T14:05:26+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51049880",
-    "title": "Coinbase Hack – $80M+ Stolen",
-    "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-    "source": "hackernews",
-    "score": 141.0,
-    "published_at": "2026-12-25T14:24:43+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51049653",
-    "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
-    "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
-    "source": "hackernews",
-    "score": 36.0,
-    "published_at": "2026-12-25T14:00:12+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51050198",
-    "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-    "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-    "source": "hackernews",
-    "score": 48.0,
-    "published_at": "2026-12-25T14:59:14+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51050983",
-    "title": "Christmas HN Edition?",
-    "url": "https://news.ycombinator.com/item?id=51050983",
-    "source": "hackernews",
-    "score": 33.0,
-    "published_at": "2026-12-25T16:21:43+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51048937",
-    "title": "Opus disagreed with my decisions changed my project and lied about it",
-    "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-    "source": "hackernews",
-    "score": 566.0,
-    "published_at": "2026-12-25T12:45:18+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51048999",
-    "title": "France suspends online fine payments after ANSSI confirms compromise",
-    "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
-    "source": "hackernews",
-    "score": 73.0,
-    "published_at": "2026-12-25T12:52:34+00:00",
     "summary": "",
     "key_points": []
   }
