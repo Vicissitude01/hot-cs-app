@@ -1,5 +1,275 @@
 [
   {
+    "id": "lobsters:ehb0kl",
+    "title": "Experimenting with Place Sets",
+    "url": "https://brevzin.github.io/c++/2026/12/28/place-sets/",
+    "source": "lobsters",
+    "score": 2.0,
+    "published_at": "2026-12-30T11:45:43.976-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:pzxkso",
+    "title": "Ooops they did it again",
+    "url": "https://media.ccc.de/v/40c3-4034-ooops-they-did-it-again",
+    "source": "lobsters",
+    "score": 3.0,
+    "published_at": "2026-12-30T11:06:03.635-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:malllr",
+    "title": "A deep dive into an NSO zero-click iMessage exploit (2021)",
+    "url": "https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html",
+    "source": "lobsters",
+    "score": 6.0,
+    "published_at": "2026-12-30T11:33:10.726-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:fzmi8w",
+    "title": "Fonts can do WHAT?",
+    "url": "https://techiavellian.com/fonts-can-do-what/",
+    "source": "lobsters",
+    "score": 6.0,
+    "published_at": "2026-12-30T11:38:27.910-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:volb7w",
+    "title": "Break or die",
+    "url": "https://fzakaria.com/2026/12/30/break-or-die",
+    "source": "lobsters",
+    "score": 3.0,
+    "published_at": "2026-12-30T14:01:03.931-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51099302",
+    "title": "An Iron Will: The Hidden Risks of Cast Iron Beams (2005)",
+    "url": "https://buildingconservation.com/articles/anironwill/anironwill.htm",
+    "source": "hackernews",
+    "score": 25.0,
+    "published_at": "2026-12-29T05:21:22+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51097614",
+    "title": "Marjorie Rice’s Secret Pentagons (2017)",
+    "url": "https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711/",
+    "source": "hackernews",
+    "score": 27.0,
+    "published_at": "2026-12-29T01:40:34+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51122670",
+    "title": "Ask HN: Which Linux distros are your favs?",
+    "url": "https://news.ycombinator.com/item?id=51122670",
+    "source": "hackernews",
+    "score": 40.0,
+    "published_at": "2026-12-30T19:03:14+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51076460",
+    "title": "Spooky False Sharing at a Distance",
+    "url": "https://orlp.net/blog/spooky-false-sharing/",
+    "source": "hackernews",
+    "score": 51.0,
+    "published_at": "2026-12-27T18:05:04+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51121469",
+    "title": "Withings' reverses banning GrapheneOS after pressure",
+    "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+    "source": "hackernews",
+    "score": 191.0,
+    "published_at": "2026-12-30T17:30:17+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51121955",
+    "title": "SpaceX used Anthropic AI to train Grok",
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "source": "hackernews",
+    "score": 395.0,
+    "published_at": "2026-12-30T18:09:34+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51097477",
+    "title": "Why you can't have more than 2,322,868 similarly‐named files in a Windows dir",
+    "url": "https://dreamstation.systems/personal/win83names.html",
+    "source": "hackernews",
+    "score": 61.0,
+    "published_at": "2026-12-29T01:24:31+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51125217",
+    "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+    "source": "hackernews",
+    "score": 25.0,
+    "published_at": "2026-12-30T22:10:02+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51093009",
+    "title": "The Linux router that ran out of memory without leaking buffers",
+    "url": "https://blog.radix63.dk/posts/router-out-of-memory/",
+    "source": "hackernews",
+    "score": 6.0,
+    "published_at": "2026-12-28T19:42:48+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51122864",
+    "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+    "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+    "source": "hackernews",
+    "score": 42.0,
+    "published_at": "2026-12-30T19:16:35+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51102497",
+    "title": "Why Copenhagen is the coolest place to knit",
+    "url": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027",
+    "source": "hackernews",
+    "score": 19.0,
+    "published_at": "2026-12-29T12:12:20+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51122943",
+    "title": "Past Imperfect: The art of telling the full story",
+    "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
+    "source": "hackernews",
+    "score": 27.0,
+    "published_at": "2026-12-30T19:22:42+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51123381",
+    "title": "Terminal Graphics Kit",
+    "url": "https://www.tgk.dev/",
+    "source": "hackernews",
+    "score": 47.0,
+    "published_at": "2026-12-30T19:51:05+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51122861",
+    "title": "My Dinner with Rasputin (1924)",
+    "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
+    "source": "hackernews",
+    "score": 41.0,
+    "published_at": "2026-12-30T19:16:23+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51125212",
+    "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+    "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+    "source": "hackernews",
+    "score": 9.0,
+    "published_at": "2026-12-30T22:09:49+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51123175",
+    "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+    "url": "https://massr.net/maths/two-synthetic-rh/",
+    "source": "hackernews",
+    "score": 61.0,
+    "published_at": "2026-12-30T19:38:51+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51120843",
+    "title": "Shrooms.md – recreational drugs for your agent",
+    "url": "https://github.com/xraymemory/shrooms.md",
+    "source": "hackernews",
+    "score": 314.0,
+    "published_at": "2026-12-30T16:34:35+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51121362",
+    "title": "Down the USB-C rabbit hole",
+    "url": "https://chuck.is/usb-c/",
+    "source": "hackernews",
+    "score": 255.0,
+    "published_at": "2026-12-30T17:21:28+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51123718",
+    "title": "RSS is the best social media network/platform/protocol, here's why",
+    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+    "source": "hackernews",
+    "score": 226.0,
+    "published_at": "2026-12-30T20:12:23+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51125003",
+    "title": "Cryptography's Main-Character-Syndrome Problem",
+    "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+    "source": "hackernews",
+    "score": 46.0,
+    "published_at": "2026-12-30T21:55:29+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51120884",
+    "title": "How LLMs work, an intuitive and visual guide",
+    "url": "https://www.jonathanlhuang.com/llms/",
+    "source": "hackernews",
+    "score": 580.0,
+    "published_at": "2026-12-30T16:38:29+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51120999",
+    "title": "Ladybird is now available for Windows",
+    "url": "https://ladybird.org/posts/windows-alpha/",
+    "source": "hackernews",
+    "score": 775.0,
+    "published_at": "2026-12-30T16:50:14+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:7lniyd",
     "title": "32 of the top 100 Clojure projects have licensing or provenance gaps",
     "url": "https://tomekw.com/clojure-licensing-gaps/",
@@ -4726,276 +4996,6 @@
     "source": "juejin",
     "score": 0.13311802,
     "published_at": "2026-12-24T01:14:24+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7722767952168484900",
-    "title": "几十个 MCP 工具把上下文吃掉一大截,我写了个工具路由器只留 6 个,召回 96%",
-    "url": "https://juejin.cn/post/7722767952168484900",
-    "source": "juejin",
-    "score": 0.18374629,
-    "published_at": "2026-12-25T02:07:33+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7722774343709769754",
-    "title": "Rstest 1.0 发布：用 Rspack 加速测试",
-    "url": "https://juejin.cn/post/7722774343709769754",
-    "source": "juejin",
-    "score": 0.19580546,
-    "published_at": "2026-12-25T01:19:31+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:opendatalab/MinerU",
-    "title": "MinerU",
-    "url": "https://github.com/opendatalab/MinerU",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:RxinnotRstar/Rxinns-video-museum",
-    "title": "Rxinns-video-museum",
-    "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:meta/astryx",
-    "title": "astryx",
-    "url": "https://github.com/meta/astryx",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:sergebulaev/linkedin-skills",
-    "title": "linkedin-skills",
-    "url": "https://github.com/sergebulaev/linkedin-skills",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:future-agi/future-agi",
-    "title": "future-agi",
-    "url": "https://github.com/future-agi/future-agi",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:anthropics/claude-code-action",
-    "title": "claude-code-action",
-    "url": "https://github.com/anthropics/claude-code-action",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "github-trending:google/or-tools",
-    "title": "or-tools",
-    "url": "https://github.com/google/or-tools",
-    "source": "github-trending",
-    "score": 50.0,
-    "published_at": "",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51061973",
-    "title": "US warship spotted off Cuba as fears of military strike mount",
-    "url": "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/",
-    "source": "hackernews",
-    "score": 52.0,
-    "published_at": "2026-12-26T15:18:05+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51060211",
-    "title": "A Year of GrapheneOS",
-    "url": "https://mossward.li/articles/a-year-of-grapheneos/",
-    "source": "hackernews",
-    "score": 50.0,
-    "published_at": "2026-12-26T12:09:13+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51058956",
-    "title": "Glibc cbrt is not monotonic",
-    "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
-    "source": "hackernews",
-    "score": 49.0,
-    "published_at": "2026-12-26T08:55:13+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51060935",
-    "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
-    "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
-    "source": "hackernews",
-    "score": 60.0,
-    "published_at": "2026-12-26T13:43:39+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51061657",
-    "title": "The Bitter Lesson of Biology",
-    "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-    "source": "hackernews",
-    "score": 27.0,
-    "published_at": "2026-12-26T14:51:39+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51061126",
-    "title": "Ask HN: Why are phone networks not compromised yet?",
-    "url": "https://news.ycombinator.com/item?id=51061126",
-    "source": "hackernews",
-    "score": 48.0,
-    "published_at": "2026-12-26T14:04:54+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51060154",
-    "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
-    "url": "https://9mothers.com/careers",
-    "source": "hackernews",
-    "score": 1.0,
-    "published_at": "2026-12-26T12:00:09+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51060623",
-    "title": "Lost our home in Georgia to eminent domain for a data center",
-    "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
-    "source": "hackernews",
-    "score": 204.0,
-    "published_at": "2026-12-26T13:05:59+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51061295",
-    "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
-    "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
-    "source": "hackernews",
-    "score": 61.0,
-    "published_at": "2026-12-26T14:19:02+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51062162",
-    "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
-    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-    "source": "hackernews",
-    "score": 41.0,
-    "published_at": "2026-12-26T15:33:02+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51059526",
-    "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-    "source": "hackernews",
-    "score": 166.0,
-    "published_at": "2026-12-26T10:26:18+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51062008",
-    "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
-    "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-    "source": "hackernews",
-    "score": 76.0,
-    "published_at": "2026-12-26T15:20:23+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51061881",
-    "title": "Everyone is building something and no one is using anything",
-    "url": "https://news.ycombinator.com/item?id=51061881",
-    "source": "hackernews",
-    "score": 43.0,
-    "published_at": "2026-12-26T15:10:46+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51060641",
-    "title": "Simpler, Faster, Alternative to Nix",
-    "url": "https://namios.dev/#",
-    "source": "hackernews",
-    "score": 161.0,
-    "published_at": "2026-12-26T13:08:10+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51061402",
-    "title": "We are investigating a security incident affecting the Gem platform",
-    "url": "https://status.gem.com",
-    "source": "hackernews",
-    "score": 43.0,
-    "published_at": "2026-12-26T14:28:07+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51062125",
-    "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-    "url": "https://github.com/CyberTofue/Superintelligence-1",
-    "source": "hackernews",
-    "score": 59.0,
-    "published_at": "2026-12-26T15:29:30+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:rxkhqz",
-    "title": "Handwritten Digit Recognition",
-    "url": "https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition",
-    "source": "lobsters",
-    "score": 1.0,
-    "published_at": "2026-12-25T22:51:38.136-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:nwenxs",
-    "title": "Comparing parallel functional array languages: Programming and performance",
-    "url": "https://www.sciencedirect.com/science/article/pii/S074373152600153X",
-    "source": "lobsters",
-    "score": 4.0,
-    "published_at": "2026-12-25T22:50:51.913-06:00",
     "summary": "",
     "key_points": []
   }
