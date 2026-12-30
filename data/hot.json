@@ -1,5 +1,295 @@
 [
   {
+    "id": "lobsters:m1g6ps",
+    "title": "Latch",
+    "url": "https://latch.starlightnet.work/",
+    "source": "lobsters",
+    "score": 3.0,
+    "published_at": "2026-12-29T19:35:53.297-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:hmqabp",
+    "title": "Why I love Julia",
+    "url": "https://blog.ofdisorder.de/blogs/006.html",
+    "source": "lobsters",
+    "score": 1.0,
+    "published_at": "2026-12-30T02:26:57.129-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:6sndty",
+    "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+    "url": "https://kpdyer.com/publications/dualcoll.pdf",
+    "source": "lobsters",
+    "score": 3.0,
+    "published_at": "2026-12-29T16:27:32.778-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:ybhsup",
+    "title": "Modem Citizens: Unleashing Qualcomm's Hidden RF Capabilities",
+    "url": "https://media.ccc.de/v/40c3-3915-modem-citizens-unleashing-qualcomm-s-hidden-rf-capabilities",
+    "source": "lobsters",
+    "score": 5.0,
+    "published_at": "2026-12-29T17:36:59.125-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:li5lgt",
+    "title": "Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice",
+    "url": "https://pentester.ca/blog/troomi",
+    "source": "lobsters",
+    "score": 3.0,
+    "published_at": "2026-12-30T00:40:17.487-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:jyoe2x",
+    "title": "String operations are evil (2025)",
+    "url": "https://boppreh.com/strings",
+    "source": "lobsters",
+    "score": 4.0,
+    "published_at": "2026-12-29T21:20:37.234-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:e7iwsj",
+    "title": "File descriptors with strings attached",
+    "url": "https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/",
+    "source": "lobsters",
+    "score": 6.0,
+    "published_at": "2026-12-29T20:08:21.739-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:yyyevd",
+    "title": "I'm Leaving GitHub, Personally",
+    "url": "https://matthewsanabria.com/posts/leaving-github-personally/",
+    "source": "lobsters",
+    "score": 9.0,
+    "published_at": "2026-12-29T19:32:46.780-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1268635",
+    "title": "新时代乞丐",
+    "url": "https://www.v2ex.com/t/1268635",
+    "source": "v2ex",
+    "score": 108.0,
+    "published_at": "2026-12-30T00:38:33+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1268543",
+    "title": "我非常推荐各位程序员去 X 上运营一下个人的 X 账号,不管是开源还是商业推广都有不错的效果。",
+    "url": "https://www.v2ex.com/t/1268543",
+    "source": "v2ex",
+    "score": 118.0,
+    "published_at": "2026-12-29T09:09:05+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1268651",
+    "title": "一年一度，私企老登的服从性测试，公司群里的信息",
+    "url": "https://www.v2ex.com/t/1268651",
+    "source": "v2ex",
+    "score": 120.0,
+    "published_at": "2026-12-30T01:31:25+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1268725",
+    "title": "小米 YU7，理想 i6，mode Y，最低配三款车怎么选？",
+    "url": "https://www.v2ex.com/t/1268725",
+    "source": "v2ex",
+    "score": 138.0,
+    "published_at": "2026-12-30T03:29:26+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1268544",
+    "title": "虽然我也痛恨 anthropic，但悲观的觉得，A/的地位可能会越来越稳",
+    "url": "https://www.v2ex.com/t/1268544",
+    "source": "v2ex",
+    "score": 166.0,
+    "published_at": "2026-12-29T09:09:25+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1268790",
+    "title": "小孩和谁姓的问题",
+    "url": "https://www.v2ex.com/t/1268790",
+    "source": "v2ex",
+    "score": 186.0,
+    "published_at": "2026-12-30T07:10:46+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1268757",
+    "title": "分享点好消息：要涨工资了！",
+    "url": "https://www.v2ex.com/t/1268757",
+    "source": "v2ex",
+    "score": 208.0,
+    "published_at": "2026-12-30T05:55:45+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1268677",
+    "title": "老婆的 iphone15 pro max 512 只剩下 10g 了",
+    "url": "https://www.v2ex.com/t/1268677",
+    "source": "v2ex",
+    "score": 254.0,
+    "published_at": "2026-12-30T02:08:22+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1268656",
+    "title": "有孩子的家庭，今年冬天你们家仔生病了吗",
+    "url": "https://www.v2ex.com/t/1268656",
+    "source": "v2ex",
+    "score": 260.0,
+    "published_at": "2026-12-30T01:36:26+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "github-trending:0x0funky/agent-sprite-forge",
+    "title": "agent-sprite-forge",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "source": "github-trending",
+    "score": 50.0,
+    "published_at": "",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51103200",
+    "title": "Building a Statically Typed Shell",
+    "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
+    "source": "hackernews",
+    "score": 62.0,
+    "published_at": "2026-12-29T13:15:33+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51099688",
+    "title": "An image diffusion model inside a font",
+    "url": "https://glyphs.maxbridgland.com/",
+    "source": "hackernews",
+    "score": 27.0,
+    "published_at": "2026-12-29T06:07:01+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51114179",
+    "title": "France's National Assembly website defaced",
+    "url": "https://www.assemblee-nationale.fr/",
+    "source": "hackernews",
+    "score": 137.0,
+    "published_at": "2026-12-30T04:01:11+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51092945",
+    "title": "Si4825-A10 Broadcast Mechanical Tuning Am/FM/SW Radio Receiver [pdf]",
+    "url": "https://www.skyworksinc.com/-/media/Skyworks/SL/documents/public/data-sheets/Si4825-A10.pdf",
+    "source": "hackernews",
+    "score": 4.0,
+    "published_at": "2026-12-28T19:37:21+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51091116",
+    "title": "The Usefulness of Useless Knowledge",
+    "url": "https://www.ias.edu/ideas/usefulness-useless-knowledge",
+    "source": "hackernews",
+    "score": 19.0,
+    "published_at": "2026-12-28T17:44:53+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51094394",
+    "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+    "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+    "source": "hackernews",
+    "score": 122.0,
+    "published_at": "2026-12-28T21:12:02+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51115843",
+    "title": "A fast, formally verified, and trustworthy Wasm compiler",
+    "url": "https://arxiv.org/abs/2612.42643",
+    "source": "hackernews",
+    "score": 4.0,
+    "published_at": "2026-12-30T07:55:12+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51114459",
+    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "source": "hackernews",
+    "score": 329.0,
+    "published_at": "2026-12-30T04:39:27+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51115249",
+    "title": "Beating Neural Nets with Code",
+    "url": "https://trinkle23897.github.io/beating-neural-nets/",
+    "source": "hackernews",
+    "score": 64.0,
+    "published_at": "2026-12-30T06:35:19+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51115743",
+    "title": "Surging electricity investment is transforming life in the global south",
+    "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+    "source": "hackernews",
+    "score": 18.0,
+    "published_at": "2026-12-30T07:44:12+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51090202",
+    "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+    "url": "https://news.ycombinator.com/item?id=51090202",
+    "source": "hackernews",
+    "score": 77.0,
+    "published_at": "2026-12-28T16:44:20+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:zunzoe",
     "title": "One Year of Contributing to C3",
     "url": "https://manulinares.github.io/blog/a-year-of-c3/",
@@ -4706,296 +4996,6 @@
     "source": "hackernews",
     "score": 6.0,
     "published_at": "2026-12-26T00:39:14+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51054657",
-    "title": "150 Years of the Telephone",
-    "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-    "source": "hackernews",
-    "score": 52.0,
-    "published_at": "2026-12-25T22:34:07+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51054983",
-    "title": "Evil Attractor States in LLMs",
-    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-    "source": "hackernews",
-    "score": 76.0,
-    "published_at": "2026-12-25T23:17:07+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51053147",
-    "title": "Ask HN: What fiction books have you been reading in 2026?",
-    "url": "https://news.ycombinator.com/item?id=51053147",
-    "source": "hackernews",
-    "score": 177.0,
-    "published_at": "2026-12-25T19:53:20+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51055724",
-    "title": "Dolphin Progress Release 2612",
-    "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-    "source": "hackernews",
-    "score": 38.0,
-    "published_at": "2026-12-26T00:37:41+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:qhu8j9",
-    "title": "What makes a Quantum Programming Language?",
-    "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
-    "source": "lobsters",
-    "score": 2.0,
-    "published_at": "2026-12-25T11:32:22.434-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:psr9vz",
-    "title": "Dev Mystery Hunt",
-    "url": "https://www.youtube.com/watch?v=GLnhonvVacE",
-    "source": "lobsters",
-    "score": 3.0,
-    "published_at": "2026-12-25T12:02:55.971-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7722149196346310710",
-    "title": "Anthropic 不让人研究预训练，7000 个仓库把它拉黑",
-    "url": "https://juejin.cn/post/7722149196346310710",
-    "source": "juejin",
-    "score": 0.13349152,
-    "published_at": "2026-12-23T04:10:00+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51051388",
-    "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-    "url": "https://microsprite.com/",
-    "source": "hackernews",
-    "score": 38.0,
-    "published_at": "2026-12-25T17:03:56+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51049564",
-    "title": "A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker",
-    "url": "https://progklub.si/news/programmable-christmas-tree/",
-    "source": "hackernews",
-    "score": 22.0,
-    "published_at": "2026-12-25T13:50:14+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51047663",
-    "title": "C-Portify: USB-B to USB-C conversion kit",
-    "url": "https://github.com/1c3d1v3r/C-Portify",
-    "source": "hackernews",
-    "score": 72.0,
-    "published_at": "2026-12-25T09:12:35+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51048204",
-    "title": "A V.92 software modem that connects to real modems, plus the BBS",
-    "url": "https://github.com/D-Modem",
-    "source": "hackernews",
-    "score": 23.0,
-    "published_at": "2026-12-25T10:52:14+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51051835",
-    "title": "Leonard Bernstein – What is a Melody? [video]",
-    "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
-    "source": "hackernews",
-    "score": 18.0,
-    "published_at": "2026-12-25T17:44:51+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51052017",
-    "title": "What makes a quantum programming language?",
-    "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
-    "source": "hackernews",
-    "score": 29.0,
-    "published_at": "2026-12-25T17:59:16+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51052794",
-    "title": "Jev 1.16",
-    "url": "https://typesafe.ai/blog/jev-1-16",
-    "source": "hackernews",
-    "score": 101.0,
-    "published_at": "2026-12-25T19:15:02+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51051727",
-    "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-    "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-    "source": "hackernews",
-    "score": 28.0,
-    "published_at": "2026-12-25T17:35:19+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51051252",
-    "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-    "url": "https://rejigged.app/",
-    "source": "hackernews",
-    "score": 51.0,
-    "published_at": "2026-12-25T16:49:28+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51046184",
-    "title": "A proposal for a new KDE design system",
-    "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-    "source": "hackernews",
-    "score": 42.0,
-    "published_at": "2026-12-25T04:38:21+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51052555",
-    "title": "Why does England have green belts?",
-    "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
-    "source": "hackernews",
-    "score": 20.0,
-    "published_at": "2026-12-25T18:49:05+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51053701",
-    "title": "Recreation of the EIM-1 wedding alignment incident",
-    "url": "https://heartofthelake.art/",
-    "source": "hackernews",
-    "score": 11.0,
-    "published_at": "2026-12-25T20:44:57+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51053113",
-    "title": "Hy4.1 Flash",
-    "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-    "source": "hackernews",
-    "score": 70.0,
-    "published_at": "2026-12-25T19:50:33+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51048642",
-    "title": "The Teletext Museum",
-    "url": "https://teletext.mb21.co.uk/",
-    "source": "hackernews",
-    "score": 25.0,
-    "published_at": "2026-12-25T12:03:11+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51051890",
-    "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-    "url": "https://github.com/italianconcerto/roguelm",
-    "source": "hackernews",
-    "score": 46.0,
-    "published_at": "2026-12-25T17:48:18+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51052301",
-    "title": "Challenging projects every programmer should try (2019)",
-    "url": "https://austinhenley.com/blog/challengingprojects.html",
-    "source": "hackernews",
-    "score": 83.0,
-    "published_at": "2026-12-25T18:26:27+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51051998",
-    "title": "World's largest telescope dome perform its first half-turn",
-    "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-    "source": "hackernews",
-    "score": 26.0,
-    "published_at": "2026-12-25T17:57:49+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51053511",
-    "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-    "url": "https://github.com/daedlock/hyperbox",
-    "source": "hackernews",
-    "score": 30.0,
-    "published_at": "2026-12-25T20:26:59+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51052363",
-    "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-    "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-    "source": "hackernews",
-    "score": 51.0,
-    "published_at": "2026-12-25T18:32:19+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51049767",
-    "title": "Post-Millennium Problem 1",
-    "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-    "source": "hackernews",
-    "score": 44.0,
-    "published_at": "2026-12-25T14:11:51+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51053961",
-    "title": "/visualize (open-source skill to visualize anything)",
-    "url": "https://aaryan1524.github.io/Visualize/",
-    "source": "hackernews",
-    "score": 29.0,
-    "published_at": "2026-12-25T21:11:10+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51053272",
-    "title": "I Built a Ruby Compiler",
-    "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-    "source": "hackernews",
-    "score": 48.0,
-    "published_at": "2026-12-25T20:05:39+00:00",
     "summary": "",
     "key_points": []
   }
