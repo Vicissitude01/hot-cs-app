@@ -1,5 +1,445 @@
 [
   {
+    "id": "lobsters:hfeqfj",
+    "title": "Solving Advent of Code “Amplification Circuit” in Co",
+    "url": "https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/",
+    "source": "lobsters",
+    "score": 2.0,
+    "published_at": "2027-01-01T05:47:46.040-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:yfugv7",
+    "title": "A Hash Table for Data-Intensive Work",
+    "url": "https://consurgent.net/blog/2026-12-31-a-hash-table-for-data-intensive-work/",
+    "source": "lobsters",
+    "score": 1.0,
+    "published_at": "2027-01-01T10:26:41.822-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:m0faiw",
+    "title": "Functor, Applicative, Monad",
+    "url": "https://vitez.me/functor-applicative-monad",
+    "source": "lobsters",
+    "score": 7.0,
+    "published_at": "2027-01-01T08:13:39.752-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:gmvfn9",
+    "title": "Qubes virtio-gpu Technical Preview",
+    "url": "https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790",
+    "source": "lobsters",
+    "score": 6.0,
+    "published_at": "2027-01-01T09:49:15.881-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "lobsters:zremyf",
+    "title": "What are you doing this weekend?",
+    "url": "https://lobste.rs/s/zremyf",
+    "source": "lobsters",
+    "score": 8.0,
+    "published_at": "2027-01-01T05:16:13.872-06:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1269230",
+    "title": "这次重置后额度拉了，掉的飞快",
+    "url": "https://www.v2ex.com/t/1269230",
+    "source": "v2ex",
+    "score": 32.0,
+    "published_at": "2027-01-01T04:31:24+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "v2ex:1269256",
+    "title": "即使 AI 和大多数人都认为你错了，你也要坚持自己的判断",
+    "url": "https://www.v2ex.com/t/1269256",
+    "source": "v2ex",
+    "score": 44.0,
+    "published_at": "2027-01-01T07:04:51+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7724651946582114367",
+    "title": "为什么 AI Code Review 的「通过率」不能当质量指标？两台 AI 裁判审 60 个 Diff 分歧过半（附双模型盲审实测）",
+    "url": "https://juejin.cn/post/7724651946582114367",
+    "source": "juejin",
+    "score": 0.11315819,
+    "published_at": "2026-12-30T02:35:09+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7725253849703448602",
+    "title": "让 AI 接管 Blender？用 Codex、MCP 和 Skills 做一段仙侠动画",
+    "url": "https://juejin.cn/post/7725253849703448602",
+    "source": "juejin",
+    "score": 0.22056206,
+    "published_at": "2026-12-31T06:20:13+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7724853367696818212",
+    "title": "前端 AI 编程环境搭建（VSCode+Claude+DS）",
+    "url": "https://juejin.cn/post/7724853367696818212",
+    "source": "juejin",
+    "score": 0.14221925,
+    "published_at": "2026-12-30T06:34:35+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "juejin:7724997416512880678",
+    "title": "Android 系统也要跟进后量子加密了，和 Flutter 一样一个都跑不掉",
+    "url": "https://juejin.cn/post/7724997416512880678",
+    "source": "juejin",
+    "score": 0.24773228,
+    "published_at": "2026-12-31T01:04:23+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "github-trending:DavidHDev/react-bits",
+    "title": "react-bits",
+    "url": "https://github.com/DavidHDev/react-bits",
+    "source": "github-trending",
+    "score": 50.0,
+    "published_at": "",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "github-trending:NVIDIA/SkillEvaluator",
+    "title": "SkillEvaluator",
+    "url": "https://github.com/NVIDIA/SkillEvaluator",
+    "source": "github-trending",
+    "score": 50.0,
+    "published_at": "",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "github-trending:huggingface/speech-to-speech",
+    "title": "speech-to-speech",
+    "url": "https://github.com/huggingface/speech-to-speech",
+    "source": "github-trending",
+    "score": 50.0,
+    "published_at": "",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "github-trending:unslothai/unsloth",
+    "title": "unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "source": "github-trending",
+    "score": 50.0,
+    "published_at": "",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "github-trending:LadybirdBrowser/ladybird",
+    "title": "ladybird",
+    "url": "https://github.com/LadybirdBrowser/ladybird",
+    "source": "github-trending",
+    "score": 50.0,
+    "published_at": "",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "github-trending:google/osv-scanner",
+    "title": "osv-scanner",
+    "url": "https://github.com/google/osv-scanner",
+    "source": "github-trending",
+    "score": 50.0,
+    "published_at": "",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "github-trending:AlexsJones/llmfit",
+    "title": "llmfit",
+    "url": "https://github.com/AlexsJones/llmfit",
+    "source": "github-trending",
+    "score": 50.0,
+    "published_at": "",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "github-trending:t8y2/motty",
+    "title": "motty",
+    "url": "https://github.com/t8y2/motty",
+    "source": "github-trending",
+    "score": 50.0,
+    "published_at": "",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51145835",
+    "title": "Tell HN: You can't ever change your Anthropic email",
+    "url": "https://news.ycombinator.com/item?id=51145835",
+    "source": "hackernews",
+    "score": 352.0,
+    "published_at": "2027-01-01T12:02:37+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51147603",
+    "title": "We exposed customer account details on December 30",
+    "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+    "source": "hackernews",
+    "score": 88.0,
+    "published_at": "2027-01-01T15:11:12+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51145206",
+    "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+    "url": "https://github.com/ianchitdas/Cadence",
+    "source": "hackernews",
+    "score": 82.0,
+    "published_at": "2027-01-01T10:46:35+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51114742",
+    "title": "Lisp Interpreter in SQL (2025)",
+    "url": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+    "source": "hackernews",
+    "score": 56.0,
+    "published_at": "2026-12-30T05:17:55+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51149053",
+    "title": "I Built an Image Forensics Tool. Then It Lost a Boat",
+    "url": "https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/",
+    "source": "hackernews",
+    "score": 6.0,
+    "published_at": "2027-01-01T17:17:01+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51147905",
+    "title": "The frustrations of Show HN in the AI age",
+    "url": "https://timjansen.id/p/feed/post/21",
+    "source": "hackernews",
+    "score": 145.0,
+    "published_at": "2027-01-01T15:42:20+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51118325",
+    "title": "Blood on Z80: Porting a 2026 Systems Language to a 1976 Processor",
+    "url": "https://tinycomputers.io/posts/blood-on-z80-porting-a-systems-language-to-a-retroshield-emulator.html",
+    "source": "hackernews",
+    "score": 36.0,
+    "published_at": "2026-12-30T12:55:45+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51148908",
+    "title": "A list of disposable email domains",
+    "url": "https://github.com/disposable-email-domains/disposable-email-domains",
+    "source": "hackernews",
+    "score": 17.0,
+    "published_at": "2027-01-01T17:06:39+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51147927",
+    "title": "Alternative Firmware for Oasis Mini Sand Tables",
+    "url": "https://thrl.ing/",
+    "source": "hackernews",
+    "score": 20.0,
+    "published_at": "2027-01-01T15:43:45+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51144680",
+    "title": "Welp, my thesis problem is probably solved now",
+    "url": "https://juliptic.github.io/posts/2026/12/welp/",
+    "source": "hackernews",
+    "score": 78.0,
+    "published_at": "2027-01-01T09:35:36+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51147777",
+    "title": "DINO.mp4: A tiny vision model compiled to H.264",
+    "url": "https://github.com/dimentary/dino-mp4",
+    "source": "hackernews",
+    "score": 23.0,
+    "published_at": "2027-01-01T15:29:57+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51146010",
+    "title": "How not to release historic source code (2024)",
+    "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+    "source": "hackernews",
+    "score": 93.0,
+    "published_at": "2027-01-01T12:23:28+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51135410",
+    "title": "Show HN: Big Wide – A social network built on RSS",
+    "url": "https://bigwide.net/",
+    "source": "hackernews",
+    "score": 16.0,
+    "published_at": "2026-12-31T16:57:51+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51146328",
+    "title": "Ask HN: What career will you switch to when AI replaces developers?",
+    "url": "https://news.ycombinator.com/item?id=51146328",
+    "source": "hackernews",
+    "score": 64.0,
+    "published_at": "2027-01-01T13:04:49+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51111830",
+    "title": "The Bell: A Muon Detecting Christmas Ornament",
+    "url": "https://github.com/idlehandsdev/the-bell",
+    "source": "hackernews",
+    "score": 14.0,
+    "published_at": "2026-12-29T23:25:45+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51148557",
+    "title": "Newer Claude seems more willing to implement user tracking",
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "source": "hackernews",
+    "score": 23.0,
+    "published_at": "2027-01-01T16:38:30+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51147543",
+    "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+    "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+    "source": "hackernews",
+    "score": 284.0,
+    "published_at": "2027-01-01T15:04:49+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51148842",
+    "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
+    "url": "https://www.workatastartup.com/jobs/130666",
+    "source": "hackernews",
+    "score": 1.0,
+    "published_at": "2027-01-01T17:00:54+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51148099",
+    "title": "Functor, Applicative, Monad",
+    "url": "https://vitez.me/functor-applicative-monad",
+    "source": "hackernews",
+    "score": 46.0,
+    "published_at": "2027-01-01T16:00:09+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51148479",
+    "title": "Chongqing on Cyberpunk 35mm",
+    "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+    "source": "hackernews",
+    "score": 60.0,
+    "published_at": "2027-01-01T16:32:13+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51147592",
+    "title": "Public Domain Day 2027 in Literature",
+    "url": "https://standardebooks.org/blog/public-domain-day-2027",
+    "source": "hackernews",
+    "score": 91.0,
+    "published_at": "2027-01-01T15:09:29+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51148392",
+    "title": "Crusader Kings III and AI Use",
+    "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+    "source": "hackernews",
+    "score": 47.0,
+    "published_at": "2027-01-01T16:24:32+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51147917",
+    "title": "What if the bottleneck is software demand, not supply?",
+    "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+    "source": "hackernews",
+    "score": 79.0,
+    "published_at": "2027-01-01T15:43:02+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51146184",
+    "title": "localhost has automatic subdomains",
+    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "source": "hackernews",
+    "score": 568.0,
+    "published_at": "2027-01-01T12:46:10+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
+    "id": "hackernews:51148915",
+    "title": "TRELLIS.3",
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "source": "hackernews",
+    "score": 78.0,
+    "published_at": "2027-01-01T17:06:58+00:00",
+    "summary": "",
+    "key_points": []
+  },
+  {
     "id": "lobsters:wptag8",
     "title": "How software development lost its way, and how we can continue to make serious software",
     "url": "https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/",
@@ -4556,446 +4996,6 @@
     "source": "hackernews",
     "score": 50.0,
     "published_at": "2026-12-28T20:36:56+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51090466",
-    "title": "Major breach of Ansible's official registry",
-    "url": "https://lava.security/blog/ansible-galaxy-compromise",
-    "source": "hackernews",
-    "score": 299.0,
-    "published_at": "2026-12-28T17:00:54+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51090336",
-    "title": "Claymation with Three.js",
-    "url": "https://github.com/fournarin/claymation",
-    "source": "hackernews",
-    "score": 434.0,
-    "published_at": "2026-12-28T16:52:49+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51092981",
-    "title": "What will enter the public domain in 2027?",
-    "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-    "source": "hackernews",
-    "score": 110.0,
-    "published_at": "2026-12-28T19:39:32+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51093837",
-    "title": "Time to DeClaude",
-    "url": "https://de-claude.net/",
-    "source": "hackernews",
-    "score": 64.0,
-    "published_at": "2026-12-28T20:36:07+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51093501",
-    "title": "Linux man-pages are no longer maintained due to lack of funding",
-    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-    "source": "hackernews",
-    "score": 132.0,
-    "published_at": "2026-12-28T20:16:25+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:6txmdx",
-    "title": "Abolish AI – There are many who reject the logic of the machine. You are not alone",
-    "url": "https://abolish-ai.net/",
-    "source": "lobsters",
-    "score": 1.0,
-    "published_at": "2026-12-28T03:13:31.962-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:pcfvnq",
-    "title": "cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot",
-    "url": "https://cargo-portable.netlify.app/",
-    "source": "lobsters",
-    "score": 3.0,
-    "published_at": "2026-12-27T21:42:03.404-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:fuaovk",
-    "title": "30 years on Linux, and where I'm going from there",
-    "url": "https://chronicles.mad-scientist.club/tales/xxx/",
-    "source": "lobsters",
-    "score": 8.0,
-    "published_at": "2026-12-27T23:02:39.349-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "lobsters:e4vojc",
-    "title": "FM Radio Cartridge for Game Boy",
-    "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-    "source": "lobsters",
-    "score": 12.0,
-    "published_at": "2026-12-28T00:20:18.423-06:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1268067",
-    "title": "1.2 折 deepseek-v4.1-flash-1214，新号送 5¥测试，首充 10 ¥ 再送 10¥",
-    "url": "https://www.v2ex.com/t/1268067",
-    "source": "v2ex",
-    "score": 118.0,
-    "published_at": "2026-12-28T01:46:28+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1268083",
-    "title": "dsh 桌面版目前如何，比 zcode，minimax code 如何？",
-    "url": "https://www.v2ex.com/t/1268083",
-    "source": "v2ex",
-    "score": 124.0,
-    "published_at": "2026-12-28T02:05:20+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1268056",
-    "title": "请问给父母买手机有推荐的吗？2500 左右",
-    "url": "https://www.v2ex.com/t/1268056",
-    "source": "v2ex",
-    "score": 134.0,
-    "published_at": "2026-12-28T01:26:59+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1268187",
-    "title": "in77 出事了",
-    "url": "https://www.v2ex.com/t/1268187",
-    "source": "v2ex",
-    "score": 152.0,
-    "published_at": "2026-12-28T06:27:55+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1268063",
-    "title": "现在还有纯人工写的技术文章 blog 吗",
-    "url": "https://www.v2ex.com/t/1268063",
-    "source": "v2ex",
-    "score": 152.0,
-    "published_at": "2026-12-28T01:36:08+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1268093",
-    "title": "百度外包岗位是否考虑入职？",
-    "url": "https://www.v2ex.com/t/1268093",
-    "source": "v2ex",
-    "score": 170.0,
-    "published_at": "2026-12-28T02:22:02+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "v2ex:1268069",
-    "title": "忍无可忍，无法沟通，求整治楼上吵闹手段",
-    "url": "https://www.v2ex.com/t/1268069",
-    "source": "v2ex",
-    "score": 200.0,
-    "published_at": "2026-12-28T01:48:24+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7723619048781463594",
-    "title": "栗子前端技术周刊第 160 期 - Rstest 1.0、Rollup 5.0、webpack 5.114...",
-    "url": "https://juejin.cn/post/7723619048781463594",
-    "source": "juejin",
-    "score": 1.19652112,
-    "published_at": "2026-12-28T00:53:49+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7723619048782020650",
-    "title": "AI 写的代码，怎么证明它写对了",
-    "url": "https://juejin.cn/post/7723619048782020650",
-    "source": "juejin",
-    "score": 1.56365305,
-    "published_at": "2026-12-28T02:08:47+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7723052722010964008",
-    "title": "单机 8×H20-3e 部署 DeepSeek-V4.1-Flash-1214：GPUStack + vLLM 0.35.0 启动实录",
-    "url": "https://juejin.cn/post/7723052722010964008",
-    "source": "juejin",
-    "score": 0.04985901,
-    "published_at": "2026-12-25T10:32:31+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7723180993548812324",
-    "title": "AI 都结婚生娃了，怎么你还是单身？",
-    "url": "https://juejin.cn/post/7723180993548812324",
-    "source": "juejin",
-    "score": 0.16933943,
-    "published_at": "2026-12-26T07:43:00+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7723550381817610240",
-    "title": "《HelloGitHub》第 129 期",
-    "url": "https://juejin.cn/post/7723550381817610240",
-    "source": "juejin",
-    "score": 1.17127863,
-    "published_at": "2026-12-28T00:23:24+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7723569355498176538",
-    "title": "元宝搜索登顶 AA 榜，腾讯摊牌了！",
-    "url": "https://juejin.cn/post/7723569355498176538",
-    "source": "juejin",
-    "score": 0.39387977,
-    "published_at": "2026-12-27T13:03:14+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7723581620900610099",
-    "title": "Redis 高并发 + AI Harness工程系列，终章完结！（10 大坑清单、Skill、脚本都分享）",
-    "url": "https://juejin.cn/post/7723581620900610099",
-    "source": "juejin",
-    "score": 0.20249811,
-    "published_at": "2026-12-27T09:10:19+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7723550381817561088",
-    "title": "AI 都开始并行干活了，我才想起来给自己提效 ",
-    "url": "https://juejin.cn/post/7723550381817561088",
-    "source": "juejin",
-    "score": 1.34115484,
-    "published_at": "2026-12-28T00:23:00+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7723835287252336655",
-    "title": "DeepSeek harness + Opencode Go + DeepSeek V4.1 Flash：瞪不完，根本瞪不完",
-    "url": "https://juejin.cn/post/7723835287252336655",
-    "source": "juejin",
-    "score": 1.79088892,
-    "published_at": "2026-12-28T02:49:44+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7723573279244894208",
-    "title": "Flutter 网络栈又有大改动，抽象的我想发国际友好问候，你看完你也想",
-    "url": "https://juejin.cn/post/7723573279244894208",
-    "source": "juejin",
-    "score": 1.82519408,
-    "published_at": "2026-12-28T01:01:51+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7723986923181899802",
-    "title": "2026年个人年度总结",
-    "url": "https://juejin.cn/post/7723986923181899802",
-    "source": "juejin",
-    "score": 2.72811573,
-    "published_at": "2026-12-28T03:38:48+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "juejin:7723798138158809097",
-    "title": "顶，某公司资深测开被裁，发版系统当场停摆了？",
-    "url": "https://juejin.cn/post/7723798138158809097",
-    "source": "juejin",
-    "score": 4.41333001,
-    "published_at": "2026-12-28T01:00:49+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51079241",
-    "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-    "source": "hackernews",
-    "score": 400.0,
-    "published_at": "2026-12-27T23:05:55+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51058395",
-    "title": "The Fate of Classics",
-    "url": "https://acoup.blog/2026/12/04/collections-the-fate-of-classics/",
-    "source": "hackernews",
-    "score": 37.0,
-    "published_at": "2026-12-26T07:25:32+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51080118",
-    "title": "Why people don't use RSS readers",
-    "url": "https://dynomight.net/feed-readers/",
-    "source": "hackernews",
-    "score": 165.0,
-    "published_at": "2026-12-28T01:08:01+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51080492",
-    "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
-    "url": "https://arxiv.org/abs/2612.32252",
-    "source": "hackernews",
-    "score": 117.0,
-    "published_at": "2026-12-28T01:49:16+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51080911",
-    "title": "My Little Software Factory",
-    "url": "https://obryant.dev/p/little-software-factory/",
-    "source": "hackernews",
-    "score": 85.0,
-    "published_at": "2026-12-28T02:42:00+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51024641",
-    "title": "Show HN: Bureau – Write your C++ game UI with React",
-    "url": "https://bureau.tubatuba.net/",
-    "source": "hackernews",
-    "score": 5.0,
-    "published_at": "2026-12-23T15:47:01+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51081936",
-    "title": "FM Radio Cartridge for Game Boy",
-    "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-    "source": "hackernews",
-    "score": 91.0,
-    "published_at": "2026-12-28T04:39:26+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51027024",
-    "title": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
-    "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-    "source": "hackernews",
-    "score": 37.0,
-    "published_at": "2026-12-23T18:38:31+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51080177",
-    "title": "Ask HN: What are you building in your Christmas holidays?",
-    "url": "https://news.ycombinator.com/item?id=51080177",
-    "source": "hackernews",
-    "score": 125.0,
-    "published_at": "2026-12-28T01:14:56+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51084326",
-    "title": "US Has Attacked Cuba",
-    "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-    "source": "hackernews",
-    "score": 44.0,
-    "published_at": "2026-12-28T09:09:05+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51038736",
-    "title": "My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle",
-    "url": "https://fabian-kuebler.com/posts/ambitious-christmas-present/",
-    "source": "hackernews",
-    "score": 21.0,
-    "published_at": "2026-12-24T15:21:47+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51081476",
-    "title": "University of Arizona Systems Down After Cybersecurity Incident",
-    "url": "https://it.arizona.edu/incident",
-    "source": "hackernews",
-    "score": 99.0,
-    "published_at": "2026-12-28T03:45:35+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51080837",
-    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-    "source": "hackernews",
-    "score": 1453.0,
-    "published_at": "2026-12-28T02:32:15+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51083908",
-    "title": "Playing Chess with Astra and Fable",
-    "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
-    "source": "hackernews",
-    "score": 39.0,
-    "published_at": "2026-12-28T08:31:20+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51084032",
-    "title": "Joining Thinking Machines",
-    "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
-    "source": "hackernews",
-    "score": 30.0,
-    "published_at": "2026-12-28T08:42:48+00:00",
-    "summary": "",
-    "key_points": []
-  },
-  {
-    "id": "hackernews:51081074",
-    "title": "Writing Leads to Thinking",
-    "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-    "source": "hackernews",
-    "score": 408.0,
-    "published_at": "2026-12-28T02:59:06+00:00",
     "summary": "",
     "key_points": []
   }
